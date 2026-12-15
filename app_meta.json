@@ -2,11 +2,11 @@
   "global": {
     "storeVersion": "10.10.8",
     "appVersion": "10.10.8",
-    "iconsCounter": "5405",
+    "iconsCounter": "5411",
     "wallpapersCounter": "3403",
-    "newIconsCount": 33,
-    "fixedIconsCount": 0,
-    "changelog": ""
+    "newIconsCount": 39,
+    "fixedIconsCount": 7,
+    "changelog": "• Added 6 new icons (Sky News, Off The Road, eero, Exness, Sound Amplifier, Hily)\n• Fixed 7 app activities (Aurora Store, Red Ball 4, Admin, Health, Music, HP +1 more)"
   },
   "packs": {
     "com.akbon.myd": {
@@ -15,5 +15,5 @@
       "changelog": "• Fixed 14 app activities (Aurora Store, Clona telefono, Red Ball 4, Sky News, Admin, Off The Road +8 more)"
     }
   },
-  "updatedAt": "2026-12-15T16:56:55.153Z"
+  "updatedAt": "2026-12-15T16:57:16.305Z"
 }
