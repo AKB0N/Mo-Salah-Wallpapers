@@ -1,59 +1,60 @@
-﻿{  "Motorola": [
-  {
-    "author": "MotorolaMobilityLLC",
-    "downloadCount": 0,
-    "name": "Motorola P50",
-    "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Motorola/Dropbox/Motorola%20P5031241010100_resize_83.jpg?dl=0",
-    "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Motorola/Dropbox/Motorola%20P5031241010100.png?dl=0",
-    "viewCount": 0
-  },
-  {
-    "author": "MotorolaMobilityLLC",
-    "downloadCount": 0,
-    "name": "Motorola P50",
-    "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Motorola/Dropbox/Motorola%20P5031231010100_resize_60.jpg?dl=0",
-    "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Motorola/Dropbox/Motorola%20P5031231010100.png?dl=0",
-    "viewCount": 0
-  },
-  {
-    "author": "MotorolaMobilityLLC",
-    "downloadCount": 0,
-    "name": "Moto G7",
-    "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Motorola/Dropbox/Motorola%20Moto%20G722101010100_resize_50.jpg?dl=0",
-    "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Motorola/Dropbox/Motorola%20Moto%20G722101010100.png?dl=0",
-    "viewCount": 0
-  },
-  {
-    "author": "MotorolaMobilityLLC",
-    "downloadCount": 0,
-    "name": "Moto G7",
-    "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Motorola/Dropbox/Motorola%20Moto%20G722091010100_resize_40.jpg?dl=0",
-    "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Motorola/Dropbox/Motorola%20Moto%20G722091010100.png?dl=0",
-    "viewCount": 0
-  },
-  {
-    "author": "MotorolaMobilityLLC",
-    "downloadCount": 0,
-    "name": "Motorola P30",
-    "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Motorola/Dropbox/Motorola%20P3023131010100_resize_41.jpg?dl=0",
-    "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Motorola/Dropbox/Motorola%20P3023131010100.png?dl=0",
-    "viewCount": 0
-  },
-  {
-    "author": "MotorolaMobilityLLC",
-    "downloadCount": 0,
-    "name": "Motorola P30",
-    "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Motorola/Dropbox/Motorola%20P3023151010100_resize_7.jpg?dl=0",
-    "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Motorola/Dropbox/Motorola%20P3023151010100.png?dl=0",
-    "viewCount": 0
-  },
-  {
-    "author": "MotorolaMobilityLLC",
-    "downloadCount": 0,
-    "name": "Motorola P30",
-    "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Motorola/Dropbox/Motorola%20P3023161010100_resize_49.jpg?dl=0",
-    "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Motorola/Dropbox/Motorola%20P3023161010100.png?dl=0",
-    "viewCount": 0
-  }
-]
+{
+  "Motorola": [
+    {
+      "author": "MotorolaMobilityLLC",
+      "downloadCount": 0,
+      "name": "Motorola P50",
+      "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Motorola/Dropbox/Motorola%20P5031241010100_resize_83.jpg?dl=0",
+      "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Motorola/Dropbox/Motorola%20P5031241010100.png?dl=0",
+      "viewCount": 0
+    },
+    {
+      "author": "MotorolaMobilityLLC",
+      "downloadCount": 0,
+      "name": "Motorola P50",
+      "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Motorola/Dropbox/Motorola%20P5031231010100_resize_60.jpg?dl=0",
+      "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Motorola/Dropbox/Motorola%20P5031231010100.png?dl=0",
+      "viewCount": 0
+    },
+    {
+      "author": "MotorolaMobilityLLC",
+      "downloadCount": 0,
+      "name": "Moto G7",
+      "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Motorola/Dropbox/Motorola%20Moto%20G722101010100_resize_50.jpg?dl=0",
+      "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Motorola/Dropbox/Motorola%20Moto%20G722101010100.png?dl=0",
+      "viewCount": 0
+    },
+    {
+      "author": "MotorolaMobilityLLC",
+      "downloadCount": 0,
+      "name": "Moto G7",
+      "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Motorola/Dropbox/Motorola%20Moto%20G722091010100_resize_40.jpg?dl=0",
+      "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Motorola/Dropbox/Motorola%20Moto%20G722091010100.png?dl=0",
+      "viewCount": 0
+    },
+    {
+      "author": "MotorolaMobilityLLC",
+      "downloadCount": 0,
+      "name": "Motorola P30",
+      "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Motorola/Dropbox/Motorola%20P3023131010100_resize_41.jpg?dl=0",
+      "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Motorola/Dropbox/Motorola%20P3023131010100.png?dl=0",
+      "viewCount": 0
+    },
+    {
+      "author": "MotorolaMobilityLLC",
+      "downloadCount": 0,
+      "name": "Motorola P30",
+      "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Motorola/Dropbox/Motorola%20P3023151010100_resize_7.jpg?dl=0",
+      "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Motorola/Dropbox/Motorola%20P3023151010100.png?dl=0",
+      "viewCount": 0
+    },
+    {
+      "author": "MotorolaMobilityLLC",
+      "downloadCount": 0,
+      "name": "Motorola P30",
+      "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Motorola/Dropbox/Motorola%20P3023161010100_resize_49.jpg?dl=0",
+      "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Motorola/Dropbox/Motorola%20P3023161010100.png?dl=0",
+      "viewCount": 0
+    }
+  ]
 }
