@@ -11,9 +11,9 @@
   "packs": {
     "com.akbon.myd": {
       "iconsCounter": "8074",
-      "fixedIconsCount": 14,
-      "changelog": "• Fixed 14 app activities (Aurora Store, Clona telefono, Red Ball 4, Sky News, Admin, Off The Road +8 more)"
+      "fixedIconsCount": 15,
+      "changelog": "• Fixed 14 app activities (Aurora Store, Clona telefono, Red Ball 4, Sky News, Admin, Off The Road +8 more)\n• Fixed 1 app activities (Imou Life)"
     }
   },
-  "updatedAt": "2026-12-15T16:57:16.305Z"
+  "updatedAt": "2026-12-15T16:58:18.713Z"
 }
