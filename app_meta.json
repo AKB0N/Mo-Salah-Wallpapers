@@ -10,8 +10,10 @@
   },
   "packs": {
     "com.akbon.myd": {
-      "iconsCounter": "8766"
+      "iconsCounter": "8074",
+      "fixedIconsCount": 14,
+      "changelog": "• Fixed 14 app activities (Aurora Store, Clona telefono, Red Ball 4, Sky News, Admin, Off The Road +8 more)"
     }
   },
-  "updatedAt": "2026-12-15T14:17:50.251Z"
+  "updatedAt": "2026-12-15T16:56:55.153Z"
 }
