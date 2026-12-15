@@ -1,8 +1,8 @@
 {
-  "globalBrandsVersion": 2,
+  "globalBrandsVersion": 3,
   "appMetaVersion": 2,
   "packBrandsVersions": {
-    "com.akbon.coloros": 1
+    "com.akbon.coloros": 2
   },
   "collectionVersions": {
     ".idea": 2,
@@ -16,7 +16,6 @@
     "bloom": 2,
     "cartoon": 2,
     "collections": 2,
-    "color": 2,
     "creative": 2,
     "darkamoled": 2,
     "flower": 2,
@@ -65,7 +64,8 @@
     "wallpapers": 2,
     "xiaomi": 2,
     "xos": 2,
-    "zte": 2
+    "zte": 2,
+    "coloros": 3
   },
-  "updatedAt": "2026-12-15T14:20:05.950Z"
+  "updatedAt": "2026-12-15T14:34:44.960Z"
 }
