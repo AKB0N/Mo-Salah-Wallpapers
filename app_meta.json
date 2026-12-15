@@ -1,0 +1,17 @@
+{
+  "global": {
+    "storeVersion": "10.10.8",
+    "appVersion": "10.10.8",
+    "iconsCounter": "5405",
+    "wallpapersCounter": "3403",
+    "newIconsCount": 33,
+    "fixedIconsCount": 0,
+    "changelog": ""
+  },
+  "packs": {
+    "com.akbon.myd": {
+      "iconsCounter": "8766"
+    }
+  },
+  "updatedAt": "2026-12-15T14:17:50.251Z"
+}
