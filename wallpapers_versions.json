@@ -1,8 +1,8 @@
 {
-  "globalBrandsVersion": 4,
+  "globalBrandsVersion": 5,
   "appMetaVersion": 2,
   "packBrandsVersions": {
-    "com.akbon.coloros": 2
+    "com.akbon.coloros": 3
   },
   "collectionVersions": {
     ".idea": 2,
@@ -65,7 +65,7 @@
     "xiaomi": 2,
     "xos": 2,
     "zte": 2,
-    "coloros": 3
+    "color": 4
   },
-  "updatedAt": "2026-12-15T14:37:03.037Z"
+  "updatedAt": "2026-12-15T15:08:44.567Z"
 }
