@@ -6,7 +6,8 @@
     "wallpapersCounter": "3403",
     "newIconsCount": 40,
     "fixedIconsCount": 7,
-    "changelog": "• Added 6 new icons (Sky News, Off The Road, eero, Exness, Sound Amplifier, Hily)\n• Fixed 7 app activities (Aurora Store, Red Ball 4, Admin, Health, Music, HP +1 more)\n• Added 1 new icons (Imou Life)"
+    "changelog": "• Added 6 new icons (Sky News, Off The Road, eero, Exness, Sound Amplifier, Hily)\n• Fixed 7 app activities (Aurora Store, Red Ball 4, Admin, Health, Music, HP +1 more)\n• Added 1 new icons (Imou Life)",
+    "pinnedPopularKeys": []
   },
   "packs": {
     "com.akbon.myd": {
@@ -15,5 +16,5 @@
       "changelog": "• Fixed 14 app activities (Aurora Store, Clona telefono, Red Ball 4, Sky News, Admin, Off The Road +8 more)\n• Fixed 1 app activities (Imou Life)"
     }
   },
-  "updatedAt": "2026-12-15T16:58:30.620Z"
+  "updatedAt": "2026-12-16T17:42:01.764Z"
 }
