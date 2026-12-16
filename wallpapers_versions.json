@@ -1,6 +1,7 @@
 {
   "globalBrandsVersion": 7,
-  "appMetaVersion": 6,
+  "appMetaVersion": 7,
+  "setupsVersion": 1,
   "packBrandsVersions": {
     "com.akbon.coloros": 3
   },
@@ -67,5 +68,5 @@
     "zte": 3,
     "color": 7
   },
-  "updatedAt": "2026-12-15T17:29:56.089Z"
+  "updatedAt": "2026-12-16T17:42:05.589Z"
 }
