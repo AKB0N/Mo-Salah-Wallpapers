@@ -6,7 +6,14 @@
       "name": "The Night Life",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/amoled_wallpapers/main/jannext%20(4)_resize_3.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/amoled_wallpapers/main/jannext%20(4).jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#111416",
+        "#12348E",
+        "#081C67",
+        "#318ECA",
+        "#51ACD6"
+      ]
     },
     {
       "author": "BuffyWalls",
@@ -14,7 +21,14 @@
       "name": "Night Camp 1",
       "thumbUrl": "https://dl.dropboxusercontent.com/s/yaeuzyqr0wj3fj1/IMG_20210101_142638_097_resize_46.jpg?dl=0",
       "url": "https://dl.dropboxusercontent.com/s/zimnrwbn3acr7bv/IMG_20210101_142638_097.jpg?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#3CABCB",
+        "#87D5EB",
+        "#66BBD3",
+        "#1ABAE7",
+        "#D2E9EF"
+      ]
     },
     {
       "author": "BuffyWalls",
@@ -22,7 +36,14 @@
       "name": "Night Camp 2",
       "thumbUrl": "https://dl.dropboxusercontent.com/s/w7cgb2evl0z7tpr/IMG_20210101_142627_975_resize_75.jpg?dl=0",
       "url": "https://dl.dropboxusercontent.com/s/7anpq1r23nn3fgv/IMG_20210101_142627_975.jpg?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#36154A",
+        "#0F0930",
+        "#47336B",
+        "#695173",
+        "#6B3552"
+      ]
     },
     {
       "author": "BuffyWalls",
@@ -30,7 +51,14 @@
       "name": "Night Camp 4",
       "thumbUrl": "https://dl.dropboxusercontent.com/s/gmepmdv4hbwgoeh/IMG_20210101_142646_087_resize_81.jpg?dl=0",
       "url": "https://dl.dropboxusercontent.com/s/j7ulwqgenas9j4j/IMG_20210101_142646_087.jpg?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#624F49",
+        "#31110A",
+        "#120A7B",
+        "#6E67CC",
+        "#534BB7"
+      ]
     }
   ]
 }
