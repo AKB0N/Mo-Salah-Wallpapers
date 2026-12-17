@@ -6,7 +6,14 @@
       "name": "Comic Book",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/comic_13477-small_thumb.png",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/comic_13477.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#040302",
+        "#03196D",
+        "#037226",
+        "#4D16F5",
+        "#040A32"
+      ]
     },
     {
       "author": "AKB0N",
@@ -14,7 +21,14 @@
       "name": "White GOku",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/white_goku-small_thumb.png",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/white_goku.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#475464",
+        "#F3F7FB",
+        "#313A45",
+        "#CED8E7",
+        "#8897AD"
+      ]
     },
     {
       "author": "AKB0N",
@@ -22,7 +36,14 @@
       "name": "Vegeta",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/vegeta-small_thumb.png",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/vegeta.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#0B1834",
+        "#0DADF9",
+        "#F4F7F8",
+        "#05000B",
+        "#1092D1"
+      ]
     },
     {
       "author": "AKB0N",
@@ -30,7 +51,14 @@
       "name": "Orange GOku",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/orange_goku-small_thumb.png",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/orange_goku.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#FE6505",
+        "#000000",
+        "#F3C6B1",
+        "#133668",
+        "#8F3601"
+      ]
     },
     {
       "author": "AKB0N",
@@ -38,7 +66,15 @@
       "name": "Minimal GOku",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/minimal_goku-small_thumb.png",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/minimal_goku.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#000000",
+        "#E8622D",
+        "#153D6D",
+        "#01BAC9",
+        "#FACFAD"
+      ],
+      "amoled": true
     },
     {
       "author": "AKB0N",
@@ -46,7 +82,14 @@
       "name": "Minimal Ball z",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/minimal_ball_z-small_thumb.png",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/minimal_ball_z.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#88D2FF",
+        "#F4F4F6",
+        "#FDEA03",
+        "#5AC2FF",
+        "#B3CAD5"
+      ]
     },
     {
       "author": "AKB0N",
@@ -54,7 +97,14 @@
       "name": "Goku",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/goku-small_thumb.png",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/goku.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#151515",
+        "#D6A493",
+        "#EFF0F1",
+        "#2F2D2C",
+        "#95756B"
+      ]
     },
     {
       "author": "AKB0N",
@@ -62,7 +112,13 @@
       "name": "Dragon Ball z",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/dragon_ball_z-small_thumb.png",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/dragon_ball_z.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#FF3A14",
+        "#F0E68D",
+        "#F87032",
+        "#F5B766"
+      ]
     },
     {
       "author": "AKB0N",
@@ -70,7 +126,14 @@
       "name": "Blue Goku",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/blue_goku-small_thumb.png",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/blue_goku.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#0E4ECF",
+        "#098FE6",
+        "#C95737",
+        "#000204",
+        "#0F4B95"
+      ]
     },
     {
       "author": "AKB0N",
@@ -78,7 +141,14 @@
       "name": "Among Us",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/8nov_4_resize_86_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/8nov_4.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#100512",
+        "#4C3234",
+        "#500809",
+        "#654A4D",
+        "#71330E"
+      ]
     },
     {
       "author": "AKB0N",
@@ -86,7 +156,14 @@
       "name": "Cool Cartoon",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/8nov_1_resize_30_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/8nov_1.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#FAD746",
+        "#FCEFB0",
+        "#CEB551",
+        "#FDE374",
+        "#D5D3CC"
+      ]
     },
     {
       "author": "AKB0N",
@@ -94,7 +171,14 @@
       "name": "Spiderman",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/spiderman-small_thumb.png",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/spiderman.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#090A11",
+        "#516DAA",
+        "#2C314E",
+        "#374E91",
+        "#758BCD"
+      ]
     },
     {
       "author": "AKB0N",
@@ -102,7 +186,14 @@
       "name": "PUBG Girl",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/pubg_girl-small_thumb.png",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/pubg_girl.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#2E2735",
+        "#723532",
+        "#F07253",
+        "#AF524C",
+        "#CB746A"
+      ]
     },
     {
       "author": "AKB0N",
@@ -110,7 +201,14 @@
       "name": "Gotham",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/gotham-small_thumb.png",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/gotham.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#1B1E23",
+        "#43425A",
+        "#8F73CD",
+        "#665494",
+        "#114C50"
+      ]
     },
     {
       "author": "AKB0N",
@@ -118,7 +216,14 @@
       "name": "2020 PUBG",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/2020_pubg-small_thumb.png",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/2020_pubg.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#120F12",
+        "#724831",
+        "#322726",
+        "#B16837",
+        "#D08851"
+      ]
     },
     {
       "author": "AKB0N",
@@ -126,7 +231,14 @@
       "name": "Warrior Cartoon",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/warrior-cartoon-vs-ghosts-fan-art-j2-1080x2280-small_thumb.png",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/warrior-cartoon-vs-ghosts-fan-art-j2-1080x2280.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#CC5547",
+        "#912B2E",
+        "#300915",
+        "#EBAE93",
+        "#EA8C71"
+      ]
     },
     {
       "author": "AKB0N",
@@ -134,7 +246,14 @@
       "name": "Tom Jerry",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/tom-and-jerry-movie-5k-1h-1080x2160-small_thumb.png",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/tom-and-jerry-movie-5k-1h-1080x2160.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#4EB5C9",
+        "#71D1E4",
+        "#EFFAFB",
+        "#96A8AF",
+        "#587185"
+      ]
     },
     {
       "author": "AKB0N",
@@ -142,7 +261,14 @@
       "name": "Tom Jerry",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/tom-and-jerry-cartoon-movie-10k-4t-1080x2160-small_thumb.png",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/tom-and-jerry-cartoon-movie-10k-4t-1080x2160.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#F0F7FB",
+        "#4A3428",
+        "#B2896E",
+        "#926A52",
+        "#D3AE90"
+      ]
     },
     {
       "author": "AKB0N",
@@ -150,7 +276,14 @@
       "name": "Iron Man",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/iron-man-cartoon-digital-art-4k-l3-1080x2280-small_thumb.png",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/iron-man-cartoon-digital-art-4k-l3-1080x2280.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#FAFCFC",
+        "#010204",
+        "#530503",
+        "#777677",
+        "#B40608"
+      ]
     },
     {
       "author": "AKB0N",
@@ -158,7 +291,14 @@
       "name": "Batmna",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/batman-cartoon-art-4k-zn-1080x2280-small_thumb.png",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/batman-cartoon-art-4k-zn-1080x2280.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#041231",
+        "#090405",
+        "#4F0804",
+        "#092D6B",
+        "#F80701"
+      ]
     },
     {
       "author": "AKB0N",
@@ -166,7 +306,14 @@
       "name": "Bart Simpson",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/bart-simpson-got-high-5k-l4-1080x2160-small_thumb.png",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/bart-simpson-got-high-5k-l4-1080x2160.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#050405",
+        "#FAD10D",
+        "#4F8B8A",
+        "#472D39",
+        "#346F6E"
+      ]
     },
     {
       "author": "AKB0N",
@@ -174,7 +321,14 @@
       "name": "Alien X",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/alien-x-tinction-ben-10-5k-2o-1080x2160-small_thumb.png",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/alien-x-tinction-ben-10-5k-2o-1080x2160.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#090730",
+        "#0E0E6C",
+        "#144E8E",
+        "#1110AE",
+        "#1551CF"
+      ]
     },
     {
       "author": "AKB0N",
@@ -182,7 +336,15 @@
       "name": "Duck Minimal",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/duck-minimal-4k-o8-1080x2280-small_thumb.png",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/duck-minimal-4k-o8-1080x2280.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#040404",
+        "#B47111",
+        "#965210",
+        "#6E450B",
+        "#331104"
+      ],
+      "amoled": true
     },
     {
       "author": "AKB0N",
@@ -190,7 +352,14 @@
       "name": "Courage The Cow",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/courage-the-cowardly-dog-minimal-4k-4g-1080x2280-small_thumb.png",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/courage-the-cowardly-dog-minimal-4k-4g-1080x2280.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#FC7998",
+        "#F8B8CA",
+        "#CF7289",
+        "#FAFBFB",
+        "#D095A7"
+      ]
     },
     {
       "author": "Cartoon",
@@ -198,7 +367,14 @@
       "name": "Cartoon 113",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/cartoon_113_resize_8_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/comic_hero_wallpapers_8.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#70322C",
+        "#AE544A",
+        "#2F0B0A",
+        "#4D3548",
+        "#714A4F"
+      ]
     },
     {
       "author": "Cartoon",
@@ -206,7 +382,14 @@
       "name": "Cartoon 112",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/cartoon_112_resize_27_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/comic_hero_wallpapers_4.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#33312F",
+        "#110E0E",
+        "#6C4C75",
+        "#ABA9B6",
+        "#F7CEAB"
+      ]
     },
     {
       "author": "Cartoon",
@@ -214,7 +397,14 @@
       "name": "Cartoon 111",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/cartoon_111_resize_54_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/comic_hero_wallpapers_5.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#383048",
+        "#584C66",
+        "#4D722F",
+        "#394C28",
+        "#689248"
+      ]
     },
     {
       "author": "Cartoon",
@@ -222,7 +412,14 @@
       "name": "Cartoon 110",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/cartoon_110_resize_1_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/comic_hero_wallpapers_6.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#2B4A57",
+        "#476674",
+        "#112D39",
+        "#F3F6F9",
+        "#8D292E"
+      ]
     },
     {
       "author": "Cartoon",
@@ -230,7 +427,14 @@
       "name": "Cartoon 109",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/cartoon_109_resize_57_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/comic_hero_wallpapers_7.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#AE9073",
+        "#8C7056",
+        "#CDAC8C",
+        "#574635",
+        "#120702"
+      ]
     },
     {
       "author": "Cartoon",
@@ -238,7 +442,14 @@
       "name": "Cartoon 108",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/cartoon_108_resize_22_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/super_6.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#161313",
+        "#302C2C",
+        "#4D4A4A",
+        "#711A13",
+        "#6F6C6B"
+      ]
     },
     {
       "author": "Cartoon",
@@ -246,7 +457,14 @@
       "name": "Cartoon 107",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/cartoon_107_resize_80_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/super_9.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#010D21",
+        "#083548",
+        "#0C556A",
+        "#326778",
+        "#334656"
+      ]
     },
     {
       "author": "Cartoon",
@@ -254,7 +472,14 @@
       "name": "Cartoon 105",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/cartoon_105_resize_70_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/super_1.jpeg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#910C1D",
+        "#07080A",
+        "#4F0D13",
+        "#E8C4AA",
+        "#312E2D"
+      ]
     },
     {
       "author": "Cartoon",
@@ -262,7 +487,14 @@
       "name": "Cartoon 104",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/cartoon_104_resize_41_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/super_2.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#912E2E",
+        "#B14D4C",
+        "#6F1413",
+        "#CD6E6E",
+        "#D58C8C"
+      ]
     },
     {
       "author": "Cartoon",
@@ -270,7 +502,15 @@
       "name": "Cartoon 103",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/cartoon_103_resize_4_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/super_3.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#0C0A0D",
+        "#292C2F",
+        "#D2ECF3",
+        "#344B51",
+        "#ACD9E8"
+      ],
+      "amoled": true
     },
     {
       "author": "Cartoon",
@@ -278,7 +518,14 @@
       "name": "Cartoon 102",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/cartoon_102_resize_47_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/cartoon_funny4813.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#F6E804",
+        "#FAFDF9",
+        "#FDF34D",
+        "#E8DA2C",
+        "#F2EFD0"
+      ]
     },
     {
       "author": "Cartoon",
@@ -286,7 +533,14 @@
       "name": "Cartoon 101",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/cartoon_101_resize_86_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/cartoon2708.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#E7B7DD",
+        "#D7CCB3",
+        "#B08FB1",
+        "#B3D06F",
+        "#CEB590"
+      ]
     },
     {
       "author": "Cartoon",
@@ -294,7 +548,14 @@
       "name": "Cartoon 100",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/the_boss_baby2741.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/the_boss_baby2741.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#9CA6AF",
+        "#E9B192",
+        "#292A2C",
+        "#D08C71",
+        "#7D878F"
+      ]
     },
     {
       "author": "Cartoon",
@@ -302,7 +563,14 @@
       "name": "Cartoon 99",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/yummy-e182a6a2-7fc1-452f-b74e-54640c3e71216616.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/yummy-e182a6a2-7fc1-452f-b74e-54640c3e71216616.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#F6D509",
+        "#D5AC0A",
+        "#F0F0EF",
+        "#0E0504",
+        "#EBD14E"
+      ]
     },
     {
       "author": "Cartoon",
@@ -310,7 +578,14 @@
       "name": "Cartoon 98",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/cartoon_98_resize_6_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/frozen-2-8k-lh-1080x23407797.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#B5D0E7",
+        "#96B1CC",
+        "#7590AB",
+        "#372730",
+        "#4F576E"
+      ]
     },
     {
       "author": "Cartoon",
@@ -318,7 +593,14 @@
       "name": "Cartoon 97",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/cartoon_97_resize_46_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/hotel-transylvania-3-summer-vacation-8k-6j-1080x23407811.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#036BC9",
+        "#0E2F52",
+        "#4ECBEC",
+        "#4F72AE",
+        "#17B0E5"
+      ]
     },
     {
       "author": "Cartoon",
@@ -326,7 +608,14 @@
       "name": "Cartoon 96",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/cartoon_96_resize_82_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/rick-and-morty-fan-art-kj-1080x23406959.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#035451",
+        "#712D08",
+        "#06CCB3",
+        "#04A998",
+        "#904D0C"
+      ]
     },
     {
       "author": "Cartoon",
@@ -334,7 +623,14 @@
       "name": "Cartoon 95",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/cartoon_95_resize_4_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/sonic-the-hedgehog-4k-2020-movie-93-1080x23408099.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#04308F",
+        "#0550AE",
+        "#058CD5",
+        "#08122C",
+        "#7090B0"
+      ]
     },
     {
       "author": "Cartoon",
@@ -342,7 +638,14 @@
       "name": "Cartoon 94",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/cartoon_94_resize_54_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/super-mario-nintendo-4k-ek-1080x23408152.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#2D1E53",
+        "#ADF7F8",
+        "#08356E",
+        "#096C96",
+        "#182C12"
+      ]
     },
     {
       "author": "Cartoon",
@@ -350,7 +653,14 @@
       "name": "Cartoon 93",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/cartoon_93_resize_91_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/the-spongebob-movie-sponge-on-the-run-4k-2k-1080x23407700.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#13CFEF",
+        "#072655",
+        "#4FE6F2",
+        "#F56B56",
+        "#112D0D"
+      ]
     },
     {
       "author": "Cartoon",
@@ -358,7 +668,14 @@
       "name": "Cartoon 91",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/cartoon_91_resize_78_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/4_6048337035452744909.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#4E5052",
+        "#313130",
+        "#686E73",
+        "#F2F2F5",
+        "#AEADB2"
+      ]
     },
     {
       "author": "Cartoon",
@@ -366,7 +683,14 @@
       "name": "Cartoon 90",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/cartoon_90_resize_74_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/4_6050588835266430701.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#030305",
+        "#F3F7F9",
+        "#122731",
+        "#CDDAE6",
+        "#2E4855"
+      ]
     },
     {
       "author": "Cartoon",
@@ -374,7 +698,14 @@
       "name": "Cartoon 89",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/cartoon_89_resize_24_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/4_6050939532231050674.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#0D252F",
+        "#436C6E",
+        "#F1F7FA",
+        "#CDD6DD",
+        "#8D969B"
+      ]
     },
     {
       "author": "Cartoon",
@@ -382,7 +713,14 @@
       "name": "Cartoon 88",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/cartoon_88_resize_78_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/5_6314323995021803627.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#090E11",
+        "#2D2C30",
+        "#4B4B50",
+        "#07344A",
+        "#AC9191"
+      ]
     },
     {
       "author": "Cartoon",
@@ -390,7 +728,14 @@
       "name": "Cartoon 87",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/cartoon_87_resize_40_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/img_4181.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#222323",
+        "#8B776D",
+        "#AE968A",
+        "#524A47",
+        "#CAB4A8"
+      ]
     },
     {
       "author": "Cartoon",
@@ -398,7 +743,14 @@
       "name": "Cartoon 86",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/cartoon_86_resize_71_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/img_4182.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#D4D4D4",
+        "#060404",
+        "#B1B2B2",
+        "#8E8E8E",
+        "#373737"
+      ]
     },
     {
       "author": "Cartoon",
@@ -406,7 +758,14 @@
       "name": "Cartoon 85",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/cartoon_85_resize_4_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/img_4183.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#C2C2C2",
+        "#040404",
+        "#939293",
+        "#737272",
+        "#515151"
+      ]
     },
     {
       "author": "Cartoon",
@@ -414,7 +773,14 @@
       "name": "Cartoon 84",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/cartoon_84_resize_37_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/b.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#0E0C0D",
+        "#4E1411",
+        "#702F2C",
+        "#90524D",
+        "#6F6C6F"
+      ]
     },
     {
       "author": "Cartoon",
@@ -422,7 +788,14 @@
       "name": "Cartoon 83",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/cartoon_83_resize_87_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/bbbbb.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#534952",
+        "#322C2F",
+        "#916C51",
+        "#724C33",
+        "#AF8B72"
+      ]
     },
     {
       "author": "Cartoon",
@@ -430,7 +803,14 @@
       "name": "Cartoon 82",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/cartoon_82_resize_33_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/bh_mkkk.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#E84C3D",
+        "#C2392B",
+        "#150F0D",
+        "#F4C78D",
+        "#F7D3EE"
+      ]
     },
     {
       "author": "Cartoon",
@@ -438,7 +818,14 @@
       "name": "Cartoon 81",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/cartoon_81_resize_60_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/bhu.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#E4E3E9",
+        "#AFB1B0",
+        "#72716D",
+        "#90908E",
+        "#524F4C"
+      ]
     },
     {
       "author": "Cartoon",
@@ -446,7 +833,14 @@
       "name": "Cartoon 80",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/cartoon_80_resize_98_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/c.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#6F0707",
+        "#330302",
+        "#A9100D",
+        "#F7F7F4",
+        "#D36D31"
+      ]
     },
     {
       "author": "Cartoon",
@@ -454,7 +848,14 @@
       "name": "Cartoon 79",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/cartoon_79_resize_25_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/hbhj.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#B42F1E",
+        "#F7ACAE",
+        "#FBCDCF",
+        "#140D12",
+        "#90180E"
+      ]
     },
     {
       "author": "Cartoon",
@@ -462,7 +863,14 @@
       "name": "Cartoon 78",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/cartoon_78_resize_80_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/ii.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#444344",
+        "#D5D5D4",
+        "#B2B1B1",
+        "#7589B4",
+        "#384672"
+      ]
     },
     {
       "author": "Cartoon",
@@ -470,7 +878,14 @@
       "name": "Cartoon 77",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/cartoon_77_resize_90_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/jiqn.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#2878AF",
+        "#710E0E",
+        "#B21717",
+        "#330B10",
+        "#4C6B93"
+      ]
     },
     {
       "author": "Cartoon",
@@ -478,7 +893,14 @@
       "name": "Cartoon 76",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/cartoon_76_resize_52_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/comic_hero_wallpapers_9.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#926938",
+        "#B0844F",
+        "#513211",
+        "#FBEB73",
+        "#F3D44E"
+      ]
     },
     {
       "author": "Cartoon",
@@ -486,7 +908,14 @@
       "name": "Cartoon 75",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/cartoon_75_resize_92_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/comic_hero_wallpapers_10.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#526E30",
+        "#72924B",
+        "#344D16",
+        "#050E01",
+        "#6D746E"
+      ]
     },
     {
       "author": "Cartoon",
@@ -494,7 +923,14 @@
       "name": "Cartoon 74",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/cartoon_74_resize_53_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/comic_hero_wallpapers_11.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#6F162A",
+        "#32060E",
+        "#B2ABB3",
+        "#938B92",
+        "#D1CED1"
+      ]
     },
     {
       "author": "Cartoon",
@@ -502,7 +938,14 @@
       "name": "Cartoon 72",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/cartoon_72_resize_44_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/comic_hero_wallpapers_13.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#658EB5",
+        "#4A7198",
+        "#2E557A",
+        "#D1B18E",
+        "#B19070"
+      ]
     },
     {
       "author": "Cartoon",
@@ -510,7 +953,14 @@
       "name": "Cartoon 71",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/cartoon_71_resize_43_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/comic_hero_wallpapers_14.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#53524E",
+        "#72706C",
+        "#383733",
+        "#F8ED4F",
+        "#706B32"
+      ]
     },
     {
       "author": "Cartoon",
@@ -518,7 +968,14 @@
       "name": "Cartoon 70",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/cartoon_70_resize_80_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/comic_hero_wallpapers_15.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#748E71",
+        "#550407",
+        "#0A142E",
+        "#5C745A",
+        "#FAE6D9"
+      ]
     },
     {
       "author": "Cartoon",
@@ -526,7 +983,14 @@
       "name": "Cartoon 69",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/cartoon_69_resize_87_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/comic_hero_wallpapers_16.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#11100F",
+        "#302F2B",
+        "#544B2F",
+        "#756B4B",
+        "#D5B12E"
+      ]
     },
     {
       "author": "Cartoon",
@@ -534,7 +998,14 @@
       "name": "Cartoon 68",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/cartoon_68_resize_78_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/comic_hero_wallpapers_17.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#B9A9C6",
+        "#FAF9F8",
+        "#9B8CA9",
+        "#D2CED3",
+        "#EAA6B5"
+      ]
     },
     {
       "author": "Cartoon",
@@ -542,7 +1013,14 @@
       "name": "Cartoon 67",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/cartoon_67_resize_87_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/comic_hero_wallpapers_18.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#545454",
+        "#363434",
+        "#281A10",
+        "#314772",
+        "#E7B893"
+      ]
     },
     {
       "author": "Cartoon",
@@ -550,7 +1028,14 @@
       "name": "Cartoon 66",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/cartoon_66_resize_91_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/comic_hero_wallpapers_19.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#919296",
+        "#727376",
+        "#CBCED3",
+        "#F9F9FA",
+        "#4D4E51"
+      ]
     },
     {
       "author": "Cartoon",
@@ -558,7 +1043,14 @@
       "name": "Cartoon 65",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/cartoon_65_resize_93_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/comic_hero_wallpapers_20.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#556877",
+        "#6E8291",
+        "#4B79AF",
+        "#AC88AE",
+        "#55D1F8"
+      ]
     },
     {
       "author": "Cartoon",
@@ -566,7 +1058,14 @@
       "name": "Cartoon 64",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/cartoon_64_resize_87_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/comic_hero_wallpapers_21.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#565565",
+        "#393848",
+        "#FDC867",
+        "#1A1A29",
+        "#EEB5A9"
+      ]
     },
     {
       "author": "Cartoon",
@@ -574,7 +1073,14 @@
       "name": "Cartoon 63",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/cartoon_63_resize_4_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/comic_hero_wallpapers_22.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#986951",
+        "#774931",
+        "#080303",
+        "#F3D5C6",
+        "#4C342F"
+      ]
     },
     {
       "author": "Cartoon",
@@ -582,7 +1088,14 @@
       "name": "Cartoon 62",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/cartoon_62_resize_26_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/comic_hero_wallpapers_23.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#374F66",
+        "#93080A",
+        "#556C83",
+        "#0B376E",
+        "#6C3348"
+      ]
     },
     {
       "author": "Cartoon",
@@ -590,7 +1103,14 @@
       "name": "Cartoon 61",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/cartoon_61_resize_44_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/comic_hero_wallpapers_24.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#A79774",
+        "#F3B42D",
+        "#8C7A57",
+        "#F6D06D",
+        "#B28931"
+      ]
     },
     {
       "author": "Cartoon",
@@ -598,7 +1118,14 @@
       "name": "Cartoon 60",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/cartoon_60_resize_54_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/comic_hero_wallpapers_25.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#2F2F2F",
+        "#505050",
+        "#131313",
+        "#6E6E6E",
+        "#8E8E8E"
+      ]
     },
     {
       "author": "Cartoon",
@@ -606,7 +1133,14 @@
       "name": "Cartoon 59",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/cartoon_59_resize_74_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/comic_hero_wallpapers_26.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#2C1818",
+        "#453232",
+        "#927311",
+        "#B05052",
+        "#6F110E"
+      ]
     },
     {
       "author": "Cartoon",
@@ -614,7 +1148,14 @@
       "name": "Cartoon 58",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/cartoon_58_resize_98_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/comic_hero_wallpapers_27.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#F18D32",
+        "#D67218",
+        "#06ACEC",
+        "#FBF8F2",
+        "#B46A31"
+      ]
     },
     {
       "author": "Cartoon",
@@ -622,7 +1163,14 @@
       "name": "Cartoon 57",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/cartoon_57_resize_23_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/comic_hero_wallpapers_28.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#716E55",
+        "#918D6A",
+        "#D6CF8E",
+        "#F2EAA7",
+        "#FBD42B"
+      ]
     },
     {
       "author": "Cartoon",
@@ -630,7 +1178,14 @@
       "name": "Cartoon 56",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/cartoon_56_resize_54_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/comic_hero_wallpapers_29.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#F1ABAF",
+        "#D89396",
+        "#0C0202",
+        "#EED6C9",
+        "#F3F2F2"
+      ]
     },
     {
       "author": "Cartoon",
@@ -638,7 +1193,14 @@
       "name": "Cartoon 55",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/cartoon_55_resize_81_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/comic_hero_wallpapers_30.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#585858",
+        "#2C1111",
+        "#F4383B",
+        "#AE2A2F",
+        "#4B2D2F"
+      ]
     },
     {
       "author": "Cartoon",
@@ -646,7 +1208,14 @@
       "name": "Cartoon 54",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/cartoon_54_resize_9_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/comic_hero_wallpapers_31.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#518BB3",
+        "#367097",
+        "#F8FDFC",
+        "#07ACEC",
+        "#6F8990"
+      ]
     },
     {
       "author": "Cartoon",
@@ -654,7 +1223,14 @@
       "name": "Cartoon 53",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/cartoon_53_resize_41_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/comic_hero_wallpapers_1.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#C53C44",
+        "#0C0201",
+        "#922D30",
+        "#F2E4CD",
+        "#E7B14B"
+      ]
     },
     {
       "author": "Cartoon",
@@ -662,7 +1238,14 @@
       "name": "Cartoon 52",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/cartoon_52_resize_88_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/comic_hero_wallpapers_2.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#50556A",
+        "#30334C",
+        "#0F152D",
+        "#F6DAC7",
+        "#CFB8AB"
+      ]
     },
     {
       "author": "Cartoon",
@@ -670,7 +1253,14 @@
       "name": "Cartoon 51",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/cartoon_51_resize_47_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/comic_hero_wallpapers_3.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#A9C9D6",
+        "#FDF6F8",
+        "#F5D4D2",
+        "#90AEBB",
+        "#D14E53"
+      ]
     },
     {
       "author": "Cartoon",
@@ -678,7 +1268,14 @@
       "name": "Cartoon 50",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/cartoon_50_resize_26_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/6.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#FDF790",
+        "#AF7468",
+        "#FCF055",
+        "#F2D271",
+        "#F1D5CE"
+      ]
     },
     {
       "author": "Cartoon",
@@ -686,7 +1283,14 @@
       "name": "Cartoon 49",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/cartoon_49_resize_95_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/7.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#070404",
+        "#2A2A34",
+        "#4F0F0A",
+        "#912E0C",
+        "#F1F7F9"
+      ]
     },
     {
       "author": "Cartoon",
@@ -694,7 +1298,14 @@
       "name": "Cartoon 48",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/cartoon_48_resize_1_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/8.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#308CD2",
+        "#2D3B46",
+        "#D1864C",
+        "#8F9590",
+        "#8ED0F4"
+      ]
     },
     {
       "author": "Cartoon",
@@ -702,7 +1313,14 @@
       "name": "Cartoon 46",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/cartoon_46_resize_44_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/10.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#F2FAFA",
+        "#2B3137",
+        "#040F0F",
+        "#30726B",
+        "#D4C6AF"
+      ]
     },
     {
       "author": "Cartoon",
@@ -710,7 +1328,14 @@
       "name": "Cartoon 45",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/cartoon_45_resize_78_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/1.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#FEFEFC",
+        "#D4944C",
+        "#F1CE93",
+        "#E8B36E",
+        "#FAEAD3"
+      ]
     },
     {
       "author": "Cartoon",
@@ -718,7 +1343,14 @@
       "name": "Cartoon 44",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/cartoon_44_resize_96_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/2.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#060D12",
+        "#122E2E",
+        "#2F4E4A",
+        "#EEE9D7",
+        "#8C978A"
+      ]
     },
     {
       "author": "Cartoon",
@@ -726,7 +1358,14 @@
       "name": "Cartoon 43",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/cartoon_43_resize_88_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/3.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#0F0507",
+        "#FBF4AF",
+        "#FDF36F",
+        "#F0B131",
+        "#912F09"
+      ]
     },
     {
       "author": "Cartoon",
@@ -734,7 +1373,14 @@
       "name": "Cartoon 42",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/cartoon_42_resize_82_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/4.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#0F050D",
+        "#D0B1CD",
+        "#F4E8F4",
+        "#CF522D",
+        "#EF906D"
+      ]
     },
     {
       "author": "Cartoon",
@@ -742,7 +1388,14 @@
       "name": "Cartoon 41",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/cartoon_41_resize_9_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/5.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#0B0302",
+        "#F5D7CE",
+        "#D0AD90",
+        "#F0CE6F",
+        "#8F512D"
+      ]
     },
     {
       "author": "Cartoon",
@@ -750,7 +1403,14 @@
       "name": "Cartoon 40",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/cartoon_40_resize_16_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/19.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#697289",
+        "#ECEBEA",
+        "#D13234",
+        "#53596C",
+        "#2E090D"
+      ]
     },
     {
       "author": "Cartoon",
@@ -758,7 +1418,14 @@
       "name": "Cartoon 39",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/cartoon_39_resize_30_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/20.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#F4F1F0",
+        "#EECEB1",
+        "#ECA831",
+        "#4469A9",
+        "#CFAF90"
+      ]
     },
     {
       "author": "Cartoon",
@@ -766,7 +1433,14 @@
       "name": "Cartoon 38",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/cartoon_38_resize_15_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/23.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#546A90",
+        "#EFECEC",
+        "#0F0E10",
+        "#E59338",
+        "#395173"
+      ]
     },
     {
       "author": "Cartoon",
@@ -774,7 +1448,14 @@
       "name": "Cartoon 37",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/cartoon_37_resize_21_1_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/24.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#262833",
+        "#ECECEC",
+        "#D15333",
+        "#0A0B12",
+        "#CFD4D5"
+      ]
     },
     {
       "author": "Cartoon",
@@ -782,7 +1463,14 @@
       "name": "Cartoon 36",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/cartoon_36_resize_37_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/27.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#282D4B",
+        "#EDECE9",
+        "#4F2C33",
+        "#B0574C",
+        "#D6D4CC"
+      ]
     },
     {
       "author": "Cartoon",
@@ -790,7 +1478,14 @@
       "name": "Cartoon 35",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/cartoon_35_resize_24_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/3_1.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#303033",
+        "#48668E",
+        "#CD4F48",
+        "#B38C49",
+        "#2C0D10"
+      ]
     },
     {
       "author": "Cartoon",
@@ -798,7 +1493,14 @@
       "name": "Cartoon 34",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/cartoon_34_resize_33_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/4_1.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#B48445",
+        "#AD524C",
+        "#91312E",
+        "#CA9073",
+        "#E8B292"
+      ]
     },
     {
       "author": "Cartoon",
@@ -806,7 +1508,14 @@
       "name": "Cartoon 33",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/cartoon_33_resize_58_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/15.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#131514",
+        "#D59231",
+        "#325595",
+        "#8FB869",
+        "#CBD596"
+      ]
     },
     {
       "author": "Cartoon",
@@ -814,7 +1523,14 @@
       "name": "Cartoon 32",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/cartoon_32_resize_58_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/17.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#E8C7AC",
+        "#D4904B",
+        "#685971",
+        "#EDECEC",
+        "#867692"
+      ]
     },
     {
       "author": "Cartoon",
@@ -822,7 +1538,14 @@
       "name": "Cartoon 31",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/cartoon_31_resize_71_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/18.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#141516",
+        "#396690",
+        "#EBC9AE",
+        "#D0AF94",
+        "#B08D70"
+      ]
     },
     {
       "author": "Cartoon",
@@ -830,7 +1553,14 @@
       "name": "Cartoon 30",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/cartoon_30_resize_83_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/21.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#B3AFAE",
+        "#D0CECD",
+        "#151312",
+        "#8D4837",
+        "#949190"
+      ]
     },
     {
       "author": "Cartoon",
@@ -838,7 +1568,14 @@
       "name": "Cartoon 29",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/cartoon_29_resize_59_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/22.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#4AAAD2",
+        "#10080A",
+        "#4D5590",
+        "#714A32",
+        "#AF744D"
+      ]
     },
     {
       "author": "Cartoon",
@@ -846,7 +1583,14 @@
       "name": "Cartoon 28",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/cartoon_28_resize_30_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/11.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#D56559",
+        "#E9C7AB",
+        "#D48F4A",
+        "#B36B31",
+        "#120B0A"
+      ]
     },
     {
       "author": "Cartoon",
@@ -854,7 +1598,14 @@
       "name": "Cartoon 27",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/cartoon_27_resize_25_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/12.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#FC9127",
+        "#0C0202",
+        "#922A11",
+        "#D78C4D",
+        "#D06F2F"
+      ]
     },
     {
       "author": "Cartoon",
@@ -862,7 +1613,14 @@
       "name": "Cartoon 26",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/cartoon_26_resize_37_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/9_1.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#5BAB38",
+        "#EFCEB3",
+        "#030801",
+        "#336E2A",
+        "#CFAE90"
+      ]
     },
     {
       "author": "Cartoon",
@@ -870,7 +1628,14 @@
       "name": "Cartoon 25",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/cartoon_25_resize_26_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/10_1.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#528CAD",
+        "#D0D2D3",
+        "#90C5D0",
+        "#2F2C35",
+        "#ADB0B4"
+      ]
     },
     {
       "author": "Cartoon",
@@ -878,7 +1643,14 @@
       "name": "Cartoon 24",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/cartoon_24_resize_34_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/28.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#48A7D1",
+        "#ABCAD2",
+        "#145A93",
+        "#353636",
+        "#378AB5"
+      ]
     },
     {
       "author": "Cartoon",
@@ -886,7 +1658,14 @@
       "name": "Cartoon 23",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/cartoon_23_resize_62_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/6_1.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#AF3623",
+        "#752912",
+        "#F2D68A",
+        "#B2724D",
+        "#F2D6C7"
+      ]
     },
     {
       "author": "Cartoon",
@@ -894,7 +1673,14 @@
       "name": "Cartoon 22",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/cartoon_22_resize_85_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/7_1.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#83ACF7",
+        "#040308",
+        "#F4D1B1",
+        "#7592CF",
+        "#5345B5"
+      ]
     },
     {
       "author": "Cartoon",
@@ -902,7 +1688,14 @@
       "name": "Cartoon 21",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/cartoon_21_resize_67_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/5_1.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#B16623",
+        "#0C0704",
+        "#D0B091",
+        "#735130",
+        "#AF916C"
+      ]
     },
     {
       "author": "Cartoon",
@@ -910,7 +1703,14 @@
       "name": "Cartoon 20",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/cartoon_20_resize_77_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/8_1.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#B48445",
+        "#0C0503",
+        "#8E512E",
+        "#522D16",
+        "#CA946D"
+      ]
     },
     {
       "author": "Cartoon",
@@ -918,7 +1718,14 @@
       "name": "Cartoon 19",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/cartoon_19_resize_74_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/14.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#4F3565",
+        "#92B969",
+        "#CED0D1",
+        "#EBEBEB",
+        "#B4CA8E"
+      ]
     },
     {
       "author": "Cartoon",
@@ -926,7 +1733,14 @@
       "name": "Cartoon 18",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/cartoon_18_resize_71_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/13.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#632973",
+        "#F5F2F6",
+        "#D0CED2",
+        "#481554",
+        "#B2AFB3"
+      ]
     },
     {
       "author": "Cartoon",
@@ -934,7 +1748,14 @@
       "name": "Cartoon 17",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/cartoon_17_resize_83_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/1_1.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#94534B",
+        "#383734",
+        "#D3D0D1",
+        "#CEB5AC",
+        "#B0948C"
+      ]
     },
     {
       "author": "Cartoon",
@@ -942,7 +1763,14 @@
       "name": "Cartoon 16",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/cartoon_16_resize_5_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/2_1.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#B48444",
+        "#F2EA52",
+        "#EBCB32",
+        "#110A07",
+        "#CFB34A"
+      ]
     },
     {
       "author": "Cartoon",
@@ -950,7 +1778,14 @@
       "name": "Cartoon 14",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/cartoon_14_resize_94_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/cartoon_5.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#110B0D",
+        "#4E120E",
+        "#2F2A2F",
+        "#712F2A",
+        "#4F4B4F"
+      ]
     },
     {
       "author": "Cartoon",
@@ -958,7 +1793,14 @@
       "name": "Cartoon 13",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/cartoon_13_resize_29_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/cartoon_6.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#090A0E",
+        "#2B2F35",
+        "#485056",
+        "#75888E",
+        "#95A7AF"
+      ]
     },
     {
       "author": "Cartoon",
@@ -966,7 +1808,14 @@
       "name": "Cartoon 12",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/cartoon_12_resize_92_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/cartoon_7.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#EDEDED",
+        "#0C0A07",
+        "#313131",
+        "#4C4C4C",
+        "#F8E82D"
+      ]
     },
     {
       "author": "Cartoon",
@@ -974,7 +1823,14 @@
       "name": "Cartoon 11",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/cartoon_11_resize_6_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/cartoon_8.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#120404",
+        "#4B1613",
+        "#6E312D",
+        "#90514B",
+        "#F4A971"
+      ]
     },
     {
       "author": "Cartoon",
@@ -982,7 +1838,14 @@
       "name": "Cartoon 10",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/cartoon_10_resize_79_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/cartoon_9.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#2D3132",
+        "#111617",
+        "#4A514A",
+        "#6B8D51",
+        "#677070"
+      ]
     },
     {
       "author": "Cartoon",
@@ -990,7 +1853,14 @@
       "name": "Cartoon 08",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/cartoon_08_resize_4_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/cartoon_11.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#131110",
+        "#084F8E",
+        "#072952",
+        "#2E2A2C",
+        "#096FAD"
+      ]
     },
     {
       "author": "Cartoon",
@@ -998,7 +1868,14 @@
       "name": "Cartoon 07",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/cartoon_07_resize_60_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/cartoon_12.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#283134",
+        "#0C1413",
+        "#4A4F50",
+        "#6C6F6F",
+        "#722B33"
+      ]
     },
     {
       "author": "Cartoon",
@@ -1006,7 +1883,14 @@
       "name": "Cartoon 06",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/cartoon_06_resize_84_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/cartoon_13.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#C9D0D8",
+        "#566876",
+        "#B0AFB3",
+        "#918B8F",
+        "#0B152D"
+      ]
     },
     {
       "author": "Cartoon",
@@ -1014,7 +1898,14 @@
       "name": "Cartoon 05",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/cartoon_05_resize_16_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/cartoon_14.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#2D354A",
+        "#1A1C2B",
+        "#97876D",
+        "#6E544F",
+        "#D0B1AE"
+      ]
     },
     {
       "author": "Cartoon",
@@ -1022,7 +1913,14 @@
       "name": "Cartoon 03",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/cartoon_03_resize_70_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/cartoon_1.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#29122A",
+        "#2F2C4D",
+        "#6F1430",
+        "#EC334B",
+        "#B02F4F"
+      ]
     },
     {
       "author": "Cartoon",
@@ -1030,7 +1928,14 @@
       "name": "Cartoon 01",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/cartoon_01_resize_79_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/cartoon/cartoon_3.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#090A0C",
+        "#292D31",
+        "#E7EDEC",
+        "#4B5053",
+        "#CBD5D6"
+      ]
     }
   ]
 }
