@@ -6,7 +6,15 @@
       "name": "The Galaxy Pattern",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/29%20nov%20(15)%20small.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/29%20nov%20(15).png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#030203",
+        "#2D061A",
+        "#181450",
+        "#4B1A72",
+        "#2F2C30"
+      ],
+      "amoled": true
     },
     {
       "author": "AKB0N",
@@ -14,7 +22,14 @@
       "name": "Space Man",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/29%20nov%20(6)%20small.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/29%20nov%20(6).png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#D28F95",
+        "#302534",
+        "#3095B5",
+        "#6F7194",
+        "#4E374D"
+      ]
     },
     {
       "author": "AKB0N",
@@ -22,7 +37,14 @@
       "name": "Bird Eye View",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/29%20nov%20(2)%20small.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/29%20nov%20(2).png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#0B2F50",
+        "#532B16",
+        "#322832",
+        "#09528F",
+        "#73482E"
+      ]
     },
     {
       "author": "AKB0N",
@@ -30,7 +52,14 @@
       "name": "Earth in Hand",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/amoled_wallpapers/main/27feb%20(9).jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/amoled_wallpapers/main/27%20feb%20original%20(9).png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#010710",
+        "#F7F1F9",
+        "#034ECD",
+        "#083070",
+        "#0E154B"
+      ]
     },
     {
       "author": "AKB0N",
@@ -38,7 +67,14 @@
       "name": "FireVerse",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/amoled_wallpapers/main/12%20Dec%20(4)_resize_57.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/amoled_wallpapers/main/12%20Dec%20(4).jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#0B070D",
+        "#2C2551",
+        "#4C1812",
+        "#F2952A",
+        "#8B3616"
+      ]
     },
     {
       "author": "AKB0N",
@@ -46,7 +82,14 @@
       "name": "The Search",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/SCi%20fi/Oct%2014/the-search-5k-qg-1080x2280-small.png",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/SCi%20fi/Oct%2014/the-search-5k-qg-1080x2280.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#12030A",
+        "#4E4652",
+        "#2D1728",
+        "#6B2B3A",
+        "#92304E"
+      ]
     },
     {
       "author": "AKB0N",
@@ -54,7 +97,14 @@
       "name": "Scifi",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/SCi%20fi/Oct%2014/scifi-vehicles-ve-1080x2280-small.png",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/SCi%20fi/Oct%2014/scifi-vehicles-ve-1080x2280.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#14162A",
+        "#2A2F51",
+        "#394576",
+        "#5067B3",
+        "#4F74EB"
+      ]
     },
     {
       "author": "AKB0N",
@@ -62,7 +112,14 @@
       "name": "SCifi CIty",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/SCi%20fi/Oct%2014/scifi-city-robot-4k-m0-1080x2280-small.png",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/SCi%20fi/Oct%2014/scifi-city-robot-4k-m0-1080x2280.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#04040E",
+        "#16154D",
+        "#2E2A6C",
+        "#903070",
+        "#B34D8D"
+      ]
     },
     {
       "author": "AKB0N",
@@ -70,7 +127,14 @@
       "name": "PowerGirls",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/SCi%20fi/Oct%2014/power-girls-vs-scifi-4k-6q-1080x2160-small.png",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/SCi%20fi/Oct%2014/power-girls-vs-scifi-4k-6q-1080x2160.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#D08A8E",
+        "#987C84",
+        "#F1D1CD",
+        "#EBAEAD",
+        "#8F5A67"
+      ]
     },
     {
       "author": "AKB0N",
@@ -78,7 +142,14 @@
       "name": "HyperLoop",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/SCi%20fi/Oct%2014/hyper-loop-drive-4k-yo-1080x2280-small.png",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/SCi%20fi/Oct%2014/hyper-loop-drive-4k-yo-1080x2280.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#151928",
+        "#318AAE",
+        "#917589",
+        "#4F2E2F",
+        "#1A314E"
+      ]
     },
     {
       "author": "AKB0N",
@@ -86,7 +157,14 @@
       "name": "Anthro",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/SCi%20fi/Oct%2014/anthro-scifi-gun-4k-de-1080x2280-small.png",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/SCi%20fi/Oct%2014/anthro-scifi-gun-4k-de-1080x2280.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#0A090E",
+        "#2C324F",
+        "#696F94",
+        "#4B4F71",
+        "#2F152C"
+      ]
     },
     {
       "author": "Sci-fi",
@@ -94,7 +172,14 @@
       "name": "Sci-fi 89",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/SCi%20fi/Dropbox/Break-out%20Space%20%281%29_resize_55.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/SCi%20fi/Dropbox/Break-out%20Space%20%281%29.jpg?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#080810",
+        "#2C1231",
+        "#322C71",
+        "#15274F",
+        "#4C516F"
+      ]
     },
     {
       "author": "Sci-fi",
@@ -102,7 +187,15 @@
       "name": "Sci-fi 88",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/SCi%20fi/Dropbox/Break-out%20Space%20%282%29.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/SCi%20fi/Dropbox/Break-out%20Space%20%282%29.jpg?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#04040B",
+        "#152D4D",
+        "#2F4D70",
+        "#4E6D8D",
+        "#4C8FD0"
+      ],
+      "amoled": true
     },
     {
       "author": "Sci-fi",
@@ -110,7 +203,15 @@
       "name": "Sci-fi 87",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/SCi%20fi/Dropbox/Break-out%20Space%20%283%29.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/SCi%20fi/Dropbox/Break-out%20Space%20%283%29.jpg?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#060505",
+        "#292926",
+        "#DAAD6B",
+        "#93724D",
+        "#715334"
+      ],
+      "amoled": true
     },
     {
       "author": "Sci-fi",
@@ -118,7 +219,15 @@
       "name": "Sci-fi 86",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/SCi%20fi/Dropbox/Break-out%20Space%20%284%29_resize_98.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/SCi%20fi/Dropbox/Break-out%20Space%20%284%29.jpg?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#080606",
+        "#535149",
+        "#34322D",
+        "#8E8777",
+        "#B2A893"
+      ],
+      "amoled": true
     },
     {
       "author": "Sci-fi",
@@ -126,7 +235,14 @@
       "name": "Sci-fi 85",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/SCi%20fi/Dropbox/Break-out%20Space%20%285%29_resize_42.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/SCi%20fi/Dropbox/Break-out%20Space%20%285%29.jpg?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#0B090F",
+        "#342A28",
+        "#695854",
+        "#12274E",
+        "#2C4878"
+      ]
     },
     {
       "author": "Sci-fi",
@@ -134,7 +250,14 @@
       "name": "Sci-fi 84",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/SCi%20fi/Dropbox/Break-out%20Space%20%2810%29.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/SCi%20fi/Dropbox/Break-out%20Space%20%2810%29.jpg?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#140A2C",
+        "#4E263C",
+        "#904B50",
+        "#F0B18D",
+        "#F4D2AD"
+      ]
     },
     {
       "author": "Sci-fi",
@@ -142,7 +265,15 @@
       "name": "Sci-fi 83",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/SCi%20fi/Dropbox/Break-out%20Space%20%286%29.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/SCi%20fi/Dropbox/Break-out%20Space%20%286%29.jpg?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#020203",
+        "#0D6FF6",
+        "#070830",
+        "#2D92FC",
+        "#084FCF"
+      ],
+      "amoled": true
     },
     {
       "author": "Sci-fi",
@@ -150,7 +281,15 @@
       "name": "Sci-fi 82",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/SCi%20fi/Dropbox/Break-out%20Space%20%287%29.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/SCi%20fi/Dropbox/Break-out%20Space%20%287%29.jpg?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#050404",
+        "#331213",
+        "#312F4D",
+        "#534B6E",
+        "#D5CCF5"
+      ],
+      "amoled": true
     },
     {
       "author": "Sci-fi",
@@ -158,7 +297,14 @@
       "name": "Sci-fi 81",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/SCi%20fi/Dropbox/Break-out%20Space%20%288%29_resize_69.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/SCi%20fi/Dropbox/Break-out%20Space%20%288%29.jpg?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#281C23",
+        "#6996D7",
+        "#6F6D72",
+        "#8E8C91",
+        "#535055"
+      ]
     },
     {
       "author": "Sci-fi",
@@ -166,7 +312,14 @@
       "name": "Sci-fi 80",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/SCi%20fi/Dropbox/Break-out%20Space%20%289%29_resize_17.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/SCi%20fi/Dropbox/Break-out%20Space%20%289%29.jpg?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#090714",
+        "#172650",
+        "#4A3155",
+        "#4E538C",
+        "#966FA7"
+      ]
     },
     {
       "author": "Sci-fi",
@@ -174,7 +327,14 @@
       "name": "Sci-fi 79",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/SCi%20fi/Dropbox/Break-out%20Space%20%2811%29.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/SCi%20fi/Dropbox/Break-out%20Space%20%2811%29.jpg?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#0E0A04",
+        "#0A0D2E",
+        "#14116E",
+        "#172D90",
+        "#30270C"
+      ]
     },
     {
       "author": "Sci-fi",
@@ -182,7 +342,15 @@
       "name": "Sci-fi 78",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/SCi%20fi/Dropbox/Break-out%20Space%20%2812%29.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/SCi%20fi/Dropbox/Break-out%20Space%20%2812%29.jpg?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#020101",
+        "#2F1602",
+        "#6D3505",
+        "#A7760B",
+        "#B14710"
+      ],
+      "amoled": true
     },
     {
       "author": "Sci-fi",
@@ -190,7 +358,14 @@
       "name": "Sci-fi 77",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/SCi%20fi/Dropbox/Break-out%20Space%20%2813%29.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/SCi%20fi/Dropbox/Break-out%20Space%20%2813%29.jpg?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#0C172C",
+        "#18376C",
+        "#245092",
+        "#306FCF",
+        "#4E748D"
+      ]
     },
     {
       "author": "Sci-fi",
@@ -198,7 +373,14 @@
       "name": "Sci-fi 76",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/SCi%20fi/Dropbox/Break-out%20Space%20%2814%29.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/SCi%20fi/Dropbox/Break-out%20Space%20%2814%29.jpg?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#0B152A",
+        "#183669",
+        "#4E1C18",
+        "#25538D",
+        "#4E6F86"
+      ]
     },
     {
       "author": "Sci-fi",
@@ -206,7 +388,14 @@
       "name": "Sci-fi 75",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/SCi%20fi/Dropbox/Break-out%20Space%20%2815%29.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/SCi%20fi/Dropbox/Break-out%20Space%20%2815%29.jpg?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#12070F",
+        "#2E132D",
+        "#502854",
+        "#703435",
+        "#8A356A"
+      ]
     },
     {
       "author": "Sci-fi",
@@ -214,7 +403,15 @@
       "name": "Sci-fi 74",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/SCi%20fi/Dropbox/2_%26_4f4d070c-92ef-42ef-a95f-a032f598c9bd.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/SCi%20fi/Dropbox/2_%26_4f4d070c-92ef-42ef-a95f-a032f598c9bd.jpg?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#0A0A06",
+        "#F3F2EF",
+        "#D8D2CB",
+        "#4C3529",
+        "#BCB3A6"
+      ],
+      "amoled": true
     },
     {
       "author": "Sci-fi",
@@ -222,7 +419,15 @@
       "name": "Sci-fi 73",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/SCi%20fi/Dropbox/3_%26_4ac21844-934b-4d62-a92c-029394908b82.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/SCi%20fi/Dropbox/3_%26_4ac21844-934b-4d62-a92c-029394908b82.jpg?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#04020A",
+        "#2D1233",
+        "#6E2E4D",
+        "#934A51",
+        "#6F181B"
+      ],
+      "amoled": true
     },
     {
       "author": "Sci-fi",
@@ -230,7 +435,14 @@
       "name": "Sci-fi 72",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/SCi%20fi/Dropbox/4_%26_5c233149-b7b7-46fb-88ff-ab613f4c56f2.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/SCi%20fi/Dropbox/4_%26_5c233149-b7b7-46fb-88ff-ab613f4c56f2.jpg?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#090A14",
+        "#253050",
+        "#F8FBFC",
+        "#364870",
+        "#4F6890"
+      ]
     },
     {
       "author": "Sci-fi",
@@ -238,7 +450,14 @@
       "name": "Sci-fi 71",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/SCi%20fi/Dropbox/5_%26_91e1d023-1dcb-4ce0-a330-df8dc04120f5.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/SCi%20fi/Dropbox/5_%26_91e1d023-1dcb-4ce0-a330-df8dc04120f5.jpg?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#F8F8FD",
+        "#19306B",
+        "#6C578A",
+        "#324FAF",
+        "#D5CDF7"
+      ]
     },
     {
       "author": "Sci-fi",
@@ -246,7 +465,15 @@
       "name": "Sci-fi 70",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/SCi%20fi/Dropbox/6_%26_5bce4ae4-1e03-49d1-a932-f65658654fd8_resize_55.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/SCi%20fi/Dropbox/6_%26_5bce4ae4-1e03-49d1-a932-f65658654fd8.jpg?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#0A0202",
+        "#471A07",
+        "#6A3411",
+        "#905625",
+        "#AD7236"
+      ],
+      "amoled": true
     },
     {
       "author": "Sci-fi",
@@ -254,7 +481,14 @@
       "name": "Sci-fi 69",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/SCi%20fi/Dropbox/7_%26_c4b78dc1-5cd2-424e-b498-92d73a399706_resize_61.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/SCi%20fi/Dropbox/7_%26_c4b78dc1-5cd2-424e-b498-92d73a399706.jpg?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#324EB2",
+        "#300F71",
+        "#502D6E",
+        "#2F2E8E",
+        "#6F6ECD"
+      ]
     },
     {
       "author": "Sci-fi",
@@ -262,7 +496,14 @@
       "name": "Sci-fi 68",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/SCi%20fi/Dropbox/aerial-view-astronomy-clouds-71116_%26_14056902-5ce4-4dea-8202-22a69dbff300_resize_26.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/SCi%20fi/Dropbox/aerial-view-astronomy-clouds-71116_%26_14056902-5ce4-4dea-8202-22a69dbff300.jpg?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#0F0307",
+        "#8995CC",
+        "#4D68D6",
+        "#6A77B0",
+        "#A6B4E7"
+      ]
     },
     {
       "author": "Sci-fi",
@@ -270,7 +511,14 @@
       "name": "Sci-fi 67",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/SCi%20fi/Dropbox/apollo-astronaut-landing-41162_%26_9769a6e4-c37b-4c92-b110-dcbf555647cb_resize_0.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/SCi%20fi/Dropbox/apollo-astronaut-landing-41162_%26_9769a6e4-c37b-4c92-b110-dcbf555647cb.jpg?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#0D0C0D",
+        "#312C31",
+        "#514A51",
+        "#726B71",
+        "#8F8C92"
+      ]
     },
     {
       "author": "Sci-fi",
@@ -278,7 +526,14 @@
       "name": "Sci-fi 66",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/SCi%20fi/Dropbox/arches-national-park-dark-formation-33688_%26_f04250a6-e8eb-4f8c-9cec-deccb49c6ec4_resize_98.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/SCi%20fi/Dropbox/arches-national-park-dark-formation-33688_%26_f04250a6-e8eb-4f8c-9cec-deccb49c6ec4.jpg?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#0B0507",
+        "#2D272E",
+        "#54464A",
+        "#8D7170",
+        "#B0918F"
+      ]
     },
     {
       "author": "Sci-fi",
@@ -286,7 +541,15 @@
       "name": "Sci-fi 65",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/SCi%20fi/Dropbox/astrology-astronomy-celestial-1114900_%26_e26a5c7a-6f0b-4663-924c-11057af17d7d.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/SCi%20fi/Dropbox/astrology-astronomy-celestial-1114900_%26_e26a5c7a-6f0b-4663-924c-11057af17d7d.jpg?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#000000",
+        "#371208",
+        "#6B320D",
+        "#8E4E16",
+        "#AF6C2F"
+      ],
+      "amoled": true
     },
     {
       "author": "Sci-fi",
@@ -294,7 +557,14 @@
       "name": "Sci-fi 64",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/SCi%20fi/Dropbox/astronomy-background-bright-544268_%26_1810d2a6-f42d-4818-aa07-d5b0a65923a1_resize_88.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/SCi%20fi/Dropbox/astronomy-background-bright-544268_%26_1810d2a6-f42d-4818-aa07-d5b0a65923a1.jpg?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#0E070E",
+        "#50158C",
+        "#9027AF",
+        "#310F6F",
+        "#190B4A"
+      ]
     },
     {
       "author": "Sci-fi",
@@ -302,7 +572,14 @@
       "name": "Sci-fi 63",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/SCi%20fi/Dropbox/astronomy-color-cosmos-41951_%26_ea8f9b65-fcc4-449b-86c3-a041a8e4319e_resize_5.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/SCi%20fi/Dropbox/astronomy-color-cosmos-41951_%26_ea8f9b65-fcc4-449b-86c3-a041a8e4319e.jpg?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#110503",
+        "#732F26",
+        "#914B2F",
+        "#4A1B12",
+        "#B16835"
+      ]
     },
     {
       "author": "Sci-fi",
@@ -310,7 +587,14 @@
       "name": "Sci-fi 62",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/SCi%20fi/Dropbox/astronomy-dark-evening-240014_%26_8f392099-8d56-40e4-a753-99bea990d282_resize_69.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/SCi%20fi/Dropbox/astronomy-dark-evening-240014_%26_8f392099-8d56-40e4-a753-99bea990d282.jpg?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#080F10",
+        "#063052",
+        "#09518C",
+        "#2B4C54",
+        "#144A10"
+      ]
     },
     {
       "author": "Sci-fi",
@@ -318,7 +602,14 @@
       "name": "Sci-fi 61",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/SCi%20fi/Dropbox/bright-clouds-cloudy-sky-783944_%26_801ef4d9-97fe-479a-a006-9bfdc8ecbf14_resize_69.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/SCi%20fi/Dropbox/bright-clouds-cloudy-sky-783944_%26_801ef4d9-97fe-479a-a006-9bfdc8ecbf14.jpg?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#D1AAA5",
+        "#114C69",
+        "#938890",
+        "#F8C1AC",
+        "#4E667C"
+      ]
     },
     {
       "author": "Sci-fi",
@@ -326,7 +617,14 @@
       "name": "Sci-fi 60",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/SCi%20fi/Dropbox/camp-camping-night-868306_%26_ad18a413-4889-4391-b540-1f6c89cd2952_resize_63.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/SCi%20fi/Dropbox/camp-camping-night-868306_%26_ad18a413-4889-4391-b540-1f6c89cd2952.jpg?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#292E32",
+        "#4F251F",
+        "#8D4F27",
+        "#AF6D2F",
+        "#444D4F"
+      ]
     },
     {
       "author": "Sci-fi",
@@ -334,7 +632,14 @@
       "name": "Sci-fi 59",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/SCi%20fi/Dropbox/Iphone_xs-8a3a44a5-be7e-4eb5-9ed2-eca3d58ff86a_%26_ce9e6d89-37f2-46f3-9c6d-e8b5b5bfd1a4_resize_45.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/SCi%20fi/Dropbox/Iphone_xs-8a3a44a5-be7e-4eb5-9ed2-eca3d58ff86a_%26_ce9e6d89-37f2-46f3-9c6d-e8b5b5bfd1a4.jpg?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#030102",
+        "#2E070C",
+        "#D2512B",
+        "#EDD0EB",
+        "#ED8F2A"
+      ]
     },
     {
       "author": "Sci-fi",
@@ -342,7 +647,14 @@
       "name": "Sci-fi 58",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/SCi%20fi/Dropbox/cosmos-dark-evening-934964_%26_215e5374-e7ad-4046-a93f-524e11188419_resize_95.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/SCi%20fi/Dropbox/cosmos-dark-evening-934964_%26_215e5374-e7ad-4046-a93f-524e11188419.jpg?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#0E1016",
+        "#0A354C",
+        "#0E526D",
+        "#106E8E",
+        "#312C2E"
+      ]
     },
     {
       "author": "Sci-fi",
@@ -350,7 +662,14 @@
       "name": "Sci-fi 57",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/SCi%20fi/Dropbox/dark-night-space-796206_%26_64caad1b-f0b5-4bf7-9491-9220ba89567e_resize_42.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/SCi%20fi/Dropbox/dark-night-space-796206_%26_64caad1b-f0b5-4bf7-9491-9220ba89567e.jpg?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#071932",
+        "#305172",
+        "#4B698B",
+        "#758DA6",
+        "#AEB8C4"
+      ]
     },
     {
       "author": "Sci-fi",
@@ -358,7 +677,14 @@
       "name": "Sci-fi 56",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/SCi%20fi/Dropbox/S%2001_resize_23.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/SCi%20fi/Dropbox/S%2001.jpg?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#04080A",
+        "#072C2F",
+        "#116F90",
+        "#0F4E6F",
+        "#19D0FB"
+      ]
     },
     {
       "author": "Sci-fi",
@@ -366,7 +692,14 @@
       "name": "Sci-fi 55",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/SCi%20fi/Dropbox/S%2002_resize_98.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/SCi%20fi/Dropbox/S%2002.jpg?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#0D1528",
+        "#18284C",
+        "#324B6E",
+        "#4F6A8E",
+        "#91ADD4"
+      ]
     },
     {
       "author": "Sci-fi",
@@ -374,7 +707,14 @@
       "name": "Sci-fi 54",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/SCi%20fi/Dropbox/S%2003_resize_67.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/SCi%20fi/Dropbox/S%2003.jpg?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#03070C",
+        "#0F314F",
+        "#144872",
+        "#2B93CC",
+        "#4ECBF0"
+      ]
     },
     {
       "author": "Sci-fi",
@@ -382,7 +722,14 @@
       "name": "Sci-fi 53",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/SCi%20fi/Dropbox/S%2004_resize_33.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/SCi%20fi/Dropbox/S%2004.jpg?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#010106",
+        "#061433",
+        "#102E6F",
+        "#2657AF",
+        "#6FD1EA"
+      ]
     },
     {
       "author": "Sci-fi",
@@ -390,7 +737,14 @@
       "name": "Sci-fi 52",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/SCi%20fi/Dropbox/S%2005_resize_92.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/SCi%20fi/Dropbox/S%2005.jpg?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#140E1B",
+        "#4F2728",
+        "#8B4B38",
+        "#AE6C50",
+        "#CE9071"
+      ]
     },
     {
       "author": "Sci-fi",
@@ -398,7 +752,15 @@
       "name": "Sci-fi 51",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/SCi%20fi/Dropbox/S%2006_resize_58.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/SCi%20fi/Dropbox/S%2006.jpg?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#030405",
+        "#2B2C2E",
+        "#0A2851",
+        "#0D50B0",
+        "#4B4C4E"
+      ],
+      "amoled": true
     },
     {
       "author": "Sci-fi",
@@ -406,7 +768,14 @@
       "name": "Sci-fi 50",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/SCi%20fi/Dropbox/S%2007_resize_17.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/SCi%20fi/Dropbox/S%2007.jpg?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#040506",
+        "#4E7272",
+        "#354F4F",
+        "#699491",
+        "#89B6AF"
+      ]
     },
     {
       "author": "Sci-fi",
@@ -414,7 +783,14 @@
       "name": "Sci-fi 49",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/SCi%20fi/Dropbox/S%2008_resize_64.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/SCi%20fi/Dropbox/S%2008.jpg?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#302A2D",
+        "#534749",
+        "#8B716D",
+        "#AB9092",
+        "#CFACAF"
+      ]
     },
     {
       "author": "Sci-fi",
@@ -422,7 +798,14 @@
       "name": "Sci-fi 48",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/SCi%20fi/Dropbox/S%2009_resize_15.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/SCi%20fi/Dropbox/S%2009.jpg?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#07162C",
+        "#11334A",
+        "#2F6B6A",
+        "#49534C",
+        "#6D8852"
+      ]
     },
     {
       "author": "Sci-fi",
@@ -430,7 +813,14 @@
       "name": "Sci-fi 47",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/SCi%20fi/Dropbox/S%2010_resize_71.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/SCi%20fi/Dropbox/S%2010.jpg?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#040612",
+        "#161945",
+        "#4A324B",
+        "#2D356D",
+        "#505471"
+      ]
     },
     {
       "author": "Sci-fi",
@@ -438,7 +828,14 @@
       "name": "Sci-fi 46",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/SCi%20fi/Dropbox/S%2011_resize_31.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/SCi%20fi/Dropbox/S%2011.jpg?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#090100",
+        "#F1D6CD",
+        "#4C0A02",
+        "#8B3A2E",
+        "#D06B53"
+      ]
     },
     {
       "author": "Sci-fi",
@@ -446,7 +843,14 @@
       "name": "Sci-fi 45",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/SCi%20fi/Dropbox/S%2012_resize_76.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/SCi%20fi/Dropbox/S%2012.jpg?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#09020D",
+        "#0B0950",
+        "#2D0C30",
+        "#35156B",
+        "#10168E"
+      ]
     },
     {
       "author": "Sci-fi",
@@ -454,7 +858,14 @@
       "name": "Sci-fi 44",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/SCi%20fi/Dropbox/S%2013_resize_34.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/SCi%20fi/Dropbox/S%2013.jpg?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#14160B",
+        "#702E29",
+        "#D5948B",
+        "#4A1B16",
+        "#AF544D"
+      ]
     },
     {
       "author": "Sci-fi",
@@ -462,7 +873,14 @@
       "name": "Sci-fi 43",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/SCi%20fi/Dropbox/S%2014_resize_86.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/SCi%20fi/Dropbox/S%2014.jpg?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#020B0B",
+        "#082B30",
+        "#0D4B51",
+        "#156A71",
+        "#324738"
+      ]
     },
     {
       "author": "Sci-fi",
@@ -470,7 +888,14 @@
       "name": "Sci-fi 42",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/SCi%20fi/Dropbox/S%2015_resize_56.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/SCi%20fi/Dropbox/S%2015.jpg?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#0C1111",
+        "#263330",
+        "#4D91AE",
+        "#4C7271",
+        "#1A6692"
+      ]
     },
     {
       "author": "Sci-fi",
@@ -478,7 +903,15 @@
       "name": "Sci-fi 41",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/SCi%20fi/Dropbox/S%2016_resize_8.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/SCi%20fi/Dropbox/S%2016.jpg?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#0D0C08",
+        "#480B13",
+        "#AA728A",
+        "#6D2E4C",
+        "#8E4C70"
+      ],
+      "amoled": true
     },
     {
       "author": "Sci-fi",
@@ -486,7 +919,14 @@
       "name": "Sci-fi 40",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/SCi%20fi/Dropbox/S%2018.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/SCi%20fi/Dropbox/S%2017.jpg?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#140D10",
+        "#50242A",
+        "#192C49",
+        "#8B342D",
+        "#2A4971"
+      ]
     },
     {
       "author": "Sci-fi",
@@ -494,7 +934,14 @@
       "name": "Sci-fi 39",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/SCi%20fi/Dropbox/S%2018_resize_0.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/SCi%20fi/Dropbox/S%2018.jpg?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#140E10",
+        "#502429",
+        "#192C48",
+        "#8B352C",
+        "#2A4870"
+      ]
     },
     {
       "author": "Sci-fi",
@@ -502,7 +949,14 @@
       "name": "Sci-fi 38",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/SCi%20fi/Dropbox/S%2019_resize_57.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/SCi%20fi/Dropbox/S%2019.jpg?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#03132D",
+        "#0A2853",
+        "#0F4D8C",
+        "#516B8E",
+        "#2F71AC"
+      ]
     },
     {
       "author": "Sci-fi",
@@ -510,7 +964,14 @@
       "name": "Sci-fi 37",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/SCi%20fi/Dropbox/S%2019_resize_57.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/SCi%20fi/Dropbox/S%2020.jpg?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#03132D",
+        "#0A2853",
+        "#0F4D8C",
+        "#516B8E",
+        "#2F71AC"
+      ]
     },
     {
       "author": "Sci-fi",
@@ -518,7 +979,14 @@
       "name": "Sci-fi 36",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/SCi%20fi/Dropbox/S%2020_resize_23.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/SCi%20fi/Dropbox/S%2020_resize_23.jpg?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#0A0C0D",
+        "#19272C",
+        "#324A51",
+        "#4C6A72",
+        "#AECCD5"
+      ]
     },
     {
       "author": "Sci-fi",
@@ -526,7 +994,14 @@
       "name": "Sci-fi 35",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/SCi%20fi/Dropbox/spa%20%281%29_resize_3.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/SCi%20fi/Dropbox/spa%20%281%29.jpg?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#0F192A",
+        "#29516F",
+        "#25384B",
+        "#448CB4",
+        "#596674"
+      ]
     },
     {
       "author": "Sci-fi",
@@ -534,7 +1009,15 @@
       "name": "Sci-fi 34",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/SCi%20fi/Dropbox/spa%20%281%29_resize_78.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/SCi%20fi/Dropbox/spa%20%281%29.png?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#010101",
+        "#313131",
+        "#6A6A6A",
+        "#8F8F8F",
+        "#B2B2B2"
+      ],
+      "amoled": true
     },
     {
       "author": "Sci-fi",
@@ -542,7 +1025,14 @@
       "name": "Sci-fi 33",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/SCi%20fi/Dropbox/spa%20%282%29_resize_69.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/SCi%20fi/Dropbox/spa%20%282%29.png?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#050A0F",
+        "#112733",
+        "#2E4657",
+        "#326576",
+        "#528794"
+      ]
     },
     {
       "author": "Sci-fi",
@@ -550,7 +1040,14 @@
       "name": "Sci-fi 32",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/SCi%20fi/Dropbox/spa%20%282%29_resize_95.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/SCi%20fi/Dropbox/spa%20%282%29.jpg?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#101828",
+        "#192E4C",
+        "#2F4770",
+        "#4B3952",
+        "#4B5A8A"
+      ]
     },
     {
       "author": "Sci-fi",
@@ -558,7 +1055,14 @@
       "name": "Sci-fi 31",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/SCi%20fi/Dropbox/spa%20%283%29_resize_4.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/SCi%20fi/Dropbox/spa%20%283%29.jpg?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#0C1227",
+        "#F7FAF8",
+        "#283548",
+        "#2D6F48",
+        "#6C7372"
+      ]
     },
     {
       "author": "Sci-fi",
@@ -566,7 +1070,15 @@
       "name": "Sci-fi 30",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/SCi%20fi/Dropbox/spa%20%283%29_resize_51.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/SCi%20fi/Dropbox/spa%20%283%29.png?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#000001",
+        "#2A2936",
+        "#4E4753",
+        "#776871",
+        "#9D8386"
+      ],
+      "amoled": true
     },
     {
       "author": "Sci-fi",
@@ -574,7 +1086,14 @@
       "name": "Sci-fi 29",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/SCi%20fi/Dropbox/spa%20%284%29_resize_93.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/SCi%20fi/Dropbox/spa%20%284%29.jpg?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#12141A",
+        "#4C312C",
+        "#B04F31",
+        "#4F4D4C",
+        "#F5914C"
+      ]
     },
     {
       "author": "Sci-fi",
@@ -582,7 +1101,14 @@
       "name": "Sci-fi 28",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/SCi%20fi/Dropbox/spa%20%285%29_resize_38.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/SCi%20fi/Dropbox/spa%20%285%29.jpg?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#151316",
+        "#6EB0D5",
+        "#2E2F4E",
+        "#4C88B8",
+        "#90CBE7"
+      ]
     },
     {
       "author": "Sci-fi",
@@ -590,7 +1116,14 @@
       "name": "Sci-fi 27",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/SCi%20fi/Dropbox/spa%20%286%29_resize_0.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/SCi%20fi/Dropbox/spa%20%286%29.jpg?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#121213",
+        "#2E2C2F",
+        "#4E4F50",
+        "#6E7070",
+        "#8E918F"
+      ]
     },
     {
       "author": "Sci-fi",
@@ -598,7 +1131,14 @@
       "name": "Sci-fi 26",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/SCi%20fi/Dropbox/spa%20%287%29_resize_57.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/SCi%20fi/Dropbox/spa%20%287%29.jpg?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#2F2830",
+        "#50526D",
+        "#706C8B",
+        "#191114",
+        "#908DAB"
+      ]
     },
     {
       "author": "Sci-fi",
@@ -606,7 +1146,14 @@
       "name": "Sci-fi 25",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/SCi%20fi/Dropbox/Mi%20Space%20%281%29_%26_d84f6e7b-fd07-4f91-a365-a21df2acd611_resize_39.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/SCi%20fi/Dropbox/Mi%20Space%20%281%29_%26_d84f6e7b-fd07-4f91-a365-a21df2acd611.jpg?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#03274E",
+        "#131A1C",
+        "#0A4572",
+        "#46586D",
+        "#2B394D"
+      ]
     },
     {
       "author": "Sci-fi",
@@ -614,7 +1161,14 @@
       "name": "Sci-fi 24",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/SCi%20fi/Dropbox/Mi%20Space%20%282%29_%26_ca6260c2-d158-48b0-8329-c4edd525a731_resize_84.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/SCi%20fi/Dropbox/Mi%20Space%20%282%29_%26_ca6260c2-d158-48b0-8329-c4edd525a731.jpg?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#4D6B8E",
+        "#929298",
+        "#D0AA92",
+        "#8B6856",
+        "#B88B6E"
+      ]
     },
     {
       "author": "Sci-fi",
@@ -622,7 +1176,14 @@
       "name": "Sci-fi 23",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/SCi%20fi/Dropbox/Mi%20Space%20%283%29_%26_2618cf13-a1a3-40e9-9ef3-77c0bac199b1_resize_31.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/SCi%20fi/Dropbox/Mi%20Space%20%283%29_%26_2618cf13-a1a3-40e9-9ef3-77c0bac199b1.jpg?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#023752",
+        "#AF9885",
+        "#03192A",
+        "#8B7969",
+        "#67584A"
+      ]
     },
     {
       "author": "Sci-fi",
@@ -630,7 +1191,14 @@
       "name": "Sci-fi 22",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/SCi%20fi/Dropbox/Mi%20Space%20%284%29_%26_36d69eea-f0a7-421e-a153-eccf9561cc8e.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/SCi%20fi/Dropbox/Mi%20Space%20%284%29_%26_36d69eea-f0a7-421e-a153-eccf9561cc8e.jpg?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#2B5770",
+        "#4F748D",
+        "#131310",
+        "#8F99A9",
+        "#0D3A50"
+      ]
     },
     {
       "author": "Sci-fi",
@@ -638,7 +1206,15 @@
       "name": "Sci-fi 21",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/SCi%20fi/Dropbox/Mi%20Space%20%285%29_%26_8285c68c-f323-43b3-b17f-4601acb9322a_resize_74.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/SCi%20fi/Dropbox/Mi%20Space%20%285%29_%26_8285c68c-f323-43b3-b17f-4601acb9322a.jpg?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#010001",
+        "#94A4B5",
+        "#031829",
+        "#5E88A5",
+        "#295B86"
+      ],
+      "amoled": true
     },
     {
       "author": "Sci-fi",
@@ -646,7 +1222,14 @@
       "name": "Sci-fi 20",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/SCi%20fi/Dropbox/Mi%20Space%20%2810%29_%26_af0558af-f4b0-48d4-8b22-7d3fff924d36_resize_87.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/SCi%20fi/Dropbox/Mi%20Space%20%2810%29_%26_af0558af-f4b0-48d4-8b22-7d3fff924d36_resize_87.jpg?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#030202",
+        "#554F49",
+        "#34302B",
+        "#A9958F",
+        "#89776F"
+      ]
     },
     {
       "author": "Sci-fi",
@@ -654,7 +1237,14 @@
       "name": "Sci-fi 19",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/SCi%20fi/Dropbox/Mi%20Space%20%286%29_%26_3f79f2cd-5cbd-432b-999b-081e7e9952be_resize_4.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/SCi%20fi/Dropbox/Mi%20Space%20%286%29_%26_3f79f2cd-5cbd-432b-999b-081e7e9952be.jpg?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#102C30",
+        "#0F4A54",
+        "#0D758A",
+        "#50524C",
+        "#1293AB"
+      ]
     },
     {
       "author": "Sci-fi",
@@ -662,7 +1252,14 @@
       "name": "Sci-fi 18",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/SCi%20fi/Dropbox/Mi%20Space%20%287%29_%26_2d8986f3-2e4c-4487-a70a-8dfb83697162_resize_93.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/SCi%20fi/Dropbox/Mi%20Space%20%287%29_%26_2d8986f3-2e4c-4487-a70a-8dfb83697162.jpg?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#273434",
+        "#495455",
+        "#6B7173",
+        "#8C8F93",
+        "#AEACAF"
+      ]
     },
     {
       "author": "Sci-fi",
@@ -670,7 +1267,14 @@
       "name": "Sci-fi 17",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/SCi%20fi/Dropbox/Mi%20Space%20%288%29_%26_28e8a6b0-cf25-4d5a-918e-63443ccc5034_resize_98.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/SCi%20fi/Dropbox/Mi%20Space%20%288%29_%26_28e8a6b0-cf25-4d5a-918e-63443ccc5034.jpg?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#02000F",
+        "#04174F",
+        "#700F15",
+        "#320314",
+        "#AA3426"
+      ]
     },
     {
       "author": "Sci-fi",
@@ -678,7 +1282,13 @@
       "name": "Sci-fi 16",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/SCi%20fi/Dropbox/Mi%20Space%20%289%29_%26_5be3f8b8-caa1-431f-b2cf-863f2181968d_resize_34.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/SCi%20fi/Dropbox/Mi%20Space%20%289%29_%26_5be3f8b8-caa1-431f-b2cf-863f2181968d.jpg?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#121212",
+        "#2F2F2F",
+        "#4A4A4A",
+        "#666666"
+      ]
     },
     {
       "author": "Sci-fi",
@@ -686,7 +1296,15 @@
       "name": "Sci-fi 15",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/SCi%20fi/Dropbox/Mi%20Space%20%2811%29_%26_472ef5c1-bb20-40f0-b2d7-4e906849b838_resize_58.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/SCi%20fi/Dropbox/Mi%20Space%20%2811%29_%26_472ef5c1-bb20-40f0-b2d7-4e906849b838.jpg?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#030202",
+        "#2C130F",
+        "#FDFCF4",
+        "#8D4C36",
+        "#4C3633"
+      ],
+      "amoled": true
     },
     {
       "author": "Sci-fi",
@@ -694,7 +1312,15 @@
       "name": "Sci-fi 14",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/SCi%20fi/Dropbox/Mi%20Space%20%2812%29_%26_4b7eba57-d8ad-4df7-8dd4-39005e5ed908_resize_55.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/SCi%20fi/Dropbox/Mi%20Space%20%2812%29_%26_4b7eba57-d8ad-4df7-8dd4-39005e5ed908_resize_55.jpg?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#010001",
+        "#ADB2B0",
+        "#90918F",
+        "#4E4C4B",
+        "#727271"
+      ],
+      "amoled": true
     },
     {
       "author": "Sci-fi",
@@ -702,7 +1328,14 @@
       "name": "Sci-fi 13",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/SCi%20fi/Dropbox/Mi%20Space%20%2813%29_%26_c2de7e99-be98-4f60-b389-a3b60279ab17_resize_41.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/SCi%20fi/Dropbox/Mi%20Space%20%2813%29_%26_c2de7e99-be98-4f60-b389-a3b60279ab17.jpg?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#06040D",
+        "#05164B",
+        "#044F8F",
+        "#04306D",
+        "#0270AE"
+      ]
     },
     {
       "author": "Sci-fi",
@@ -710,7 +1343,14 @@
       "name": "Sci-fi 12",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/SCi%20fi/Dropbox/Mi%20Space%20%2814%29_%26_a6aa8d76-05cc-4741-b5e3-e6582445ee90_resize_56.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/SCi%20fi/Dropbox/Mi%20Space%20%2814%29_%26_a6aa8d76-05cc-4741-b5e3-e6582445ee90.jpg?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#EEF2F2",
+        "#AEAEAF",
+        "#92918F",
+        "#736F6D",
+        "#CED0D0"
+      ]
     },
     {
       "author": "Sci-fi",
@@ -718,7 +1358,15 @@
       "name": "Sci-fi 11",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/SCi%20fi/Dropbox/Mi%20Space_%26_974eeca0-c477-4e01-bbe5-51ccb2be6769_resize_94.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/SCi%20fi/Dropbox/Mi%20Space_%26_974eeca0-c477-4e01-bbe5-51ccb2be6769.jpg?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#010001",
+        "#05112F",
+        "#49322A",
+        "#AD8B59",
+        "#755748"
+      ],
+      "amoled": true
     },
     {
       "author": "Sci-fi",
@@ -726,7 +1374,14 @@
       "name": "Sci-fi 10",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/SCi%20fi/Dropbox/Planet%20%282%29_resize_15.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/SCi%20fi/Dropbox/Planet%20%282%29.jpg?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#0C012E",
+        "#330347",
+        "#042C32",
+        "#076F72",
+        "#044D4F"
+      ]
     },
     {
       "author": "Sci-fi",
@@ -734,7 +1389,14 @@
       "name": "Sci-fi 09",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/SCi%20fi/Dropbox/Planet%20%283%29_resize_96.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/SCi%20fi/Dropbox/Planet%20%283%29.jpg?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#03000C",
+        "#12044E",
+        "#2F076D",
+        "#4C0591",
+        "#690E70"
+      ]
     },
     {
       "author": "Sci-fi",
@@ -742,7 +1404,15 @@
       "name": "Sci-fi 08",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/SCi%20fi/Dropbox/Planet%20%284%29_resize_47.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/SCi%20fi/Dropbox/Planet%20%284%29.png?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#020000",
+        "#2E0410",
+        "#6F052F",
+        "#8D5535",
+        "#B18E4C"
+      ],
+      "amoled": true
     },
     {
       "author": "Sci-fi",
@@ -750,7 +1420,14 @@
       "name": "Sci-fi 07",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/SCi%20fi/Dropbox/Planet%20%285%29_resize_84.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/SCi%20fi/Dropbox/Planet%20%285%29.png?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#000001",
+        "#010336",
+        "#05516C",
+        "#0B738A",
+        "#022C57"
+      ]
     },
     {
       "author": "Sci-fi",
@@ -758,7 +1435,15 @@
       "name": "Sci-fi 06",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/SCi%20fi/Dropbox/Planet%20%286%29_resize_34.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/SCi%20fi/Dropbox/Planet%20%286%29.png?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#060608",
+        "#2B2D31",
+        "#4A4C51",
+        "#6A6C70",
+        "#8A8B8F"
+      ],
+      "amoled": true
     },
     {
       "author": "Sci-fi",
@@ -766,7 +1451,14 @@
       "name": "Sci-fi 05",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/SCi%20fi/Dropbox/Planet%20%281%29_resize_37.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/SCi%20fi/Dropbox/Planet%20%281%29.png?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#00000B",
+        "#014973",
+        "#021648",
+        "#026B94",
+        "#018CAF"
+      ]
     },
     {
       "author": "Sci-fi",
@@ -774,7 +1466,14 @@
       "name": "Sci-fi 04",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/SCi%20fi/Dropbox/Planet%20%2810%29_resize_78.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/SCi%20fi/Dropbox/Planet%20%2810%29.jpg?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#06091A",
+        "#18304C",
+        "#2A4F6F",
+        "#2C1924",
+        "#6A2B29"
+      ]
     },
     {
       "author": "Sci-fi",
@@ -782,7 +1481,14 @@
       "name": "Sci-fi 03",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/SCi%20fi/Dropbox/Planet%20%287%29_resize_43.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/SCi%20fi/Dropbox/Planet%20%287%29.jpg?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#2C1852",
+        "#4E2C6B",
+        "#914E77",
+        "#33288C",
+        "#524CAD"
+      ]
     },
     {
       "author": "Sci-fi",
@@ -790,7 +1496,15 @@
       "name": "Sci-fi 02",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/SCi%20fi/Dropbox/Planet%20%288%29_resize_11.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/SCi%20fi/Dropbox/Planet%20%288%29.png?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#070001",
+        "#8C5234",
+        "#B19049",
+        "#490C17",
+        "#6B332A"
+      ],
+      "amoled": true
     },
     {
       "author": "Sci-fi",
@@ -798,7 +1512,15 @@
       "name": "Sci-fi 01",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/SCi%20fi/Dropbox/Planet%20%289%29_resize_51.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/SCi%20fi/Dropbox/Planet%20%289%29.png?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#000002",
+        "#051249",
+        "#0474AC",
+        "#014C73",
+        "#01ADD1"
+      ],
+      "amoled": true
     }
   ]
 }
