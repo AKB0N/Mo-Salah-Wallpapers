@@ -6,7 +6,14 @@
       "name": "1",
       "thumbUrl": "https://akb0n.imgix.net/hios/1.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/hios/1.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#282D34",
+        "#2F0509",
+        "#C9CED8",
+        "#484D55",
+        "#ECEDEE"
+      ]
     },
     {
       "author": "Transsion",
@@ -14,7 +21,15 @@
       "name": "2",
       "thumbUrl": "https://akb0n.imgix.net/hios/2.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/hios/2.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#030304",
+        "#2D2930",
+        "#52546B",
+        "#9193AC",
+        "#72758C"
+      ],
+      "amoled": true
     },
     {
       "author": "Transsion",
@@ -22,7 +37,15 @@
       "name": "3",
       "thumbUrl": "https://akb0n.imgix.net/hios/3.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/hios/3.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#040302",
+        "#281914",
+        "#4C362C",
+        "#D4B48E",
+        "#E7D2AE"
+      ],
+      "amoled": true
     },
     {
       "author": "Transsion",
@@ -30,7 +53,15 @@
       "name": "4",
       "thumbUrl": "https://akb0n.imgix.net/hios/4.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/hios/4.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#020202",
+        "#2C1714",
+        "#4E322E",
+        "#6F514F",
+        "#8F706D"
+      ],
+      "amoled": true
     },
     {
       "author": "Transsion",
@@ -38,7 +69,14 @@
       "name": "5",
       "thumbUrl": "https://akb0n.imgix.net/hios/5.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/hios/5.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#A5C4F7",
+        "#77A9F4",
+        "#708DD5",
+        "#4F73D0",
+        "#6C72AE"
+      ]
     },
     {
       "author": "Transsion",
@@ -46,7 +84,14 @@
       "name": "6",
       "thumbUrl": "https://akb0n.imgix.net/hios/6.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/hios/6.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#000415",
+        "#001748",
+        "#0E2F6D",
+        "#4E6F8F",
+        "#222A33"
+      ]
     },
     {
       "author": "Transsion",
@@ -54,7 +99,15 @@
       "name": "7",
       "thumbUrl": "https://akb0n.imgix.net/hios/7.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/hios/7.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#010101",
+        "#2D2D2D",
+        "#4C4C4C",
+        "#B0B0B0",
+        "#6F6F6F"
+      ],
+      "amoled": true
     },
     {
       "author": "Transsion",
@@ -62,7 +115,14 @@
       "name": "8",
       "thumbUrl": "https://akb0n.imgix.net/hios/8.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/hios/8.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#262D37",
+        "#0A0E14",
+        "#454C57",
+        "#05ADFC",
+        "#0271AF"
+      ]
     },
     {
       "author": "Transsion",
@@ -70,7 +130,14 @@
       "name": "9",
       "thumbUrl": "https://akb0n.imgix.net/hios/9.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/hios/9.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#18A9D0",
+        "#EBE8CC",
+        "#B2C9D1",
+        "#71B3D9",
+        "#4FB5B8"
+      ]
     },
     {
       "author": "Transsion",
@@ -78,7 +145,14 @@
       "name": "10",
       "thumbUrl": "https://akb0n.imgix.net/hios/10.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/hios/10.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#F1D8F0",
+        "#8E95D9",
+        "#CFB2D4",
+        "#484676",
+        "#687ECF"
+      ]
     },
     {
       "author": "Transsion",
@@ -86,7 +160,14 @@
       "name": "11",
       "thumbUrl": "https://akb0n.imgix.net/hios/11.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/hios/11.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#B2CCFF",
+        "#18154F",
+        "#02071A",
+        "#2F2F8F",
+        "#D7E4FF"
+      ]
     },
     {
       "author": "Transsion",
@@ -94,7 +175,14 @@
       "name": "12",
       "thumbUrl": "https://akb0n.imgix.net/hios/12.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/hios/12.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#F1B234",
+        "#AF4E0A",
+        "#912802",
+        "#EA8C0D",
+        "#4DD5E5"
+      ]
     },
     {
       "author": "Transsion",
@@ -102,7 +190,14 @@
       "name": "13",
       "thumbUrl": "https://akb0n.imgix.net/hios/13.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/hios/13.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#6DD9AB",
+        "#256B52",
+        "#2C8D70",
+        "#184935",
+        "#51AB95"
+      ]
     },
     {
       "author": "Transsion",
@@ -110,7 +205,14 @@
       "name": "14",
       "thumbUrl": "https://akb0n.imgix.net/hios/14.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/hios/14.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#0E114A",
+        "#ABAAA8",
+        "#E48D6A",
+        "#EB4F10",
+        "#51A5CD"
+      ]
     },
     {
       "author": "Transsion",
@@ -118,7 +220,14 @@
       "name": "15",
       "thumbUrl": "https://akb0n.imgix.net/hios/15.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/hios/15.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#112650",
+        "#EDAC8F",
+        "#D3BBB0",
+        "#4EA7FA",
+        "#0F52C7"
+      ]
     },
     {
       "author": "Transsion",
@@ -126,7 +235,14 @@
       "name": "16",
       "thumbUrl": "https://akb0n.imgix.net/hios/16.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/hios/16.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#E95710",
+        "#F8B547",
+        "#D5722F",
+        "#EF932E",
+        "#4EC9EF"
+      ]
     },
     {
       "author": "Transsion",
@@ -134,7 +250,14 @@
       "name": "17",
       "thumbUrl": "https://akb0n.imgix.net/hios/17.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/hios/17.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#0B0B13",
+        "#262D4C",
+        "#6D74FB",
+        "#72A5FB",
+        "#AA96FD"
+      ]
     },
     {
       "author": "Transsion",
@@ -142,7 +265,14 @@
       "name": "18",
       "thumbUrl": "https://akb0n.imgix.net/hios/18.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/hios/18.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#86B0DC",
+        "#0753FD",
+        "#A9CEED",
+        "#EC4A19",
+        "#CAECFE"
+      ]
     },
     {
       "author": "Transsion",
@@ -150,7 +280,14 @@
       "name": "19",
       "thumbUrl": "https://akb0n.imgix.net/hios/19.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/hios/19.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#BBD6FF",
+        "#0E70FD",
+        "#4AE9FB",
+        "#FFAE2D",
+        "#06AFFF"
+      ]
     },
     {
       "author": "Transsion",
@@ -158,7 +295,14 @@
       "name": "20",
       "thumbUrl": "https://akb0n.imgix.net/hios/20.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/hios/20.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#6F89FE",
+        "#1728B5",
+        "#6FD3D4",
+        "#2EB5F9",
+        "#3955EA"
+      ]
     },
     {
       "author": "Transsion",
@@ -166,7 +310,14 @@
       "name": "21",
       "thumbUrl": "https://akb0n.imgix.net/hios/21.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/hios/21.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#9BACC9",
+        "#697BAD",
+        "#C8D9E6",
+        "#CAD3B0",
+        "#D7C70A"
+      ]
     },
     {
       "author": "Transsion",
@@ -174,7 +325,14 @@
       "name": "22",
       "thumbUrl": "https://akb0n.imgix.net/hios/22.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/hios/22.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#9DCBBA",
+        "#C9D5CB",
+        "#D4B38F",
+        "#E7924D",
+        "#6E13B3"
+      ]
     },
     {
       "author": "Transsion",
@@ -182,7 +340,14 @@
       "name": "23",
       "thumbUrl": "https://akb0n.imgix.net/hios/23.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/hios/23.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#0291E2",
+        "#96ADB9",
+        "#497298",
+        "#6D92AA",
+        "#4FAFDB"
+      ]
     },
     {
       "author": "Transsion",
@@ -190,7 +355,14 @@
       "name": "24",
       "thumbUrl": "https://akb0n.imgix.net/hios/24.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/hios/24.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#7786B8",
+        "#A8B0DA",
+        "#6AD1FE",
+        "#25348C",
+        "#2F4FAF"
+      ]
     },
     {
       "author": "Transsion",
@@ -198,7 +370,14 @@
       "name": "25",
       "thumbUrl": "https://akb0n.imgix.net/hios/25.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/hios/25.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#90CAF5",
+        "#AECBD4",
+        "#11324D",
+        "#F3CE95",
+        "#D2CEB6"
+      ]
     },
     {
       "author": "Transsion",
@@ -206,7 +385,14 @@
       "name": "26",
       "thumbUrl": "https://akb0n.imgix.net/hios/26.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/hios/26.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#91D8F4",
+        "#D34E32",
+        "#0697AF",
+        "#B12E32",
+        "#D6B2B0"
+      ]
     },
     {
       "author": "Transsion",
@@ -214,7 +400,14 @@
       "name": "27",
       "thumbUrl": "https://akb0n.imgix.net/hios/27.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/hios/27.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#D9756F",
+        "#D1CBCE",
+        "#E2928D",
+        "#AEB4B6",
+        "#E3B0AE"
+      ]
     },
     {
       "author": "Transsion",
@@ -222,7 +415,14 @@
       "name": "28",
       "thumbUrl": "https://akb0n.imgix.net/hios/28.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/hios/28.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#AEB0AF",
+        "#929391",
+        "#C8C9C8",
+        "#6F726F",
+        "#744930"
+      ]
     },
     {
       "author": "Transsion",
@@ -230,7 +430,14 @@
       "name": "29",
       "thumbUrl": "https://akb0n.imgix.net/hios/29.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/hios/29.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#344C68",
+        "#1A2734",
+        "#716A72",
+        "#4F6C8C",
+        "#918A91"
+      ]
     },
     {
       "author": "Transsion",
@@ -238,7 +445,14 @@
       "name": "30",
       "thumbUrl": "https://akb0n.imgix.net/hios/30.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/hios/30.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#CAD4D8",
+        "#128E6B",
+        "#374B47",
+        "#EDEFEC",
+        "#001813"
+      ]
     },
     {
       "author": "Transsion",
@@ -246,7 +460,14 @@
       "name": "31",
       "thumbUrl": "https://akb0n.imgix.net/hios/31.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/hios/31.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#B3CDFC",
+        "#4F90EC",
+        "#70AFF8",
+        "#336FD5",
+        "#C53039"
+      ]
     },
     {
       "author": "Transsion",
@@ -254,7 +475,14 @@
       "name": "32",
       "thumbUrl": "https://akb0n.imgix.net/hios/32.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/hios/32.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#EAEFF5",
+        "#ADD7F1",
+        "#B0BAC7",
+        "#0D71B2",
+        "#2E94CD"
+      ]
     },
     {
       "author": "Transsion",
@@ -262,7 +490,14 @@
       "name": "33",
       "thumbUrl": "https://akb0n.imgix.net/hios/33.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/hios/33.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#AAADB4",
+        "#8B8E96",
+        "#CDCFD3",
+        "#686B77",
+        "#494D58"
+      ]
     },
     {
       "author": "Transsion",
@@ -270,7 +505,14 @@
       "name": "34",
       "thumbUrl": "https://akb0n.imgix.net/hios/34.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/hios/34.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#050603",
+        "#172B0E",
+        "#CDD6CB",
+        "#324B14",
+        "#536C2E"
+      ]
     },
     {
       "author": "Transsion",
@@ -278,7 +520,14 @@
       "name": "35",
       "thumbUrl": "https://akb0n.imgix.net/hios/35.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/hios/35.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#040304",
+        "#CFDAE7",
+        "#0B152D",
+        "#07336E",
+        "#074E8F"
+      ]
     },
     {
       "author": "Transsion",
@@ -286,7 +535,14 @@
       "name": "36",
       "thumbUrl": "https://akb0n.imgix.net/hios/36.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/hios/36.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#060402",
+        "#2C1707",
+        "#50300E",
+        "#D5C8B2",
+        "#946930"
+      ]
     },
     {
       "author": "Transsion",
@@ -294,7 +550,14 @@
       "name": "37",
       "thumbUrl": "https://akb0n.imgix.net/hios/37.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/hios/37.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#D2F1E8",
+        "#AED7CD",
+        "#87BAAC",
+        "#659B8B",
+        "#517D70"
+      ]
     },
     {
       "author": "Transsion",
@@ -302,7 +565,14 @@
       "name": "38",
       "thumbUrl": "https://akb0n.imgix.net/hios/38.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/hios/38.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#B2C8ED",
+        "#6D94D2",
+        "#EDF1FE",
+        "#4773BA",
+        "#05348D"
+      ]
     },
     {
       "author": "Transsion",
@@ -310,7 +580,14 @@
       "name": "39",
       "thumbUrl": "https://akb0n.imgix.net/hios/39.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/hios/39.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#C7D8E7",
+        "#EFF8FF",
+        "#90A6B9",
+        "#6E8798",
+        "#546879"
+      ]
     },
     {
       "author": "Transsion",
@@ -318,7 +595,14 @@
       "name": "40",
       "thumbUrl": "https://akb0n.imgix.net/hios/40.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/hios/40.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#304D6E",
+        "#0C172A",
+        "#B2CFCE",
+        "#18304B",
+        "#8FB2B5"
+      ]
     },
     {
       "author": "Transsion",
@@ -326,7 +610,14 @@
       "name": "41",
       "thumbUrl": "https://akb0n.imgix.net/hios/41.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/hios/41.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#D2EAED",
+        "#B0D0D5",
+        "#72ACB1",
+        "#538B91",
+        "#2D4E57"
+      ]
     },
     {
       "author": "Transsion",
@@ -334,7 +625,14 @@
       "name": "42",
       "thumbUrl": "https://akb0n.imgix.net/hios/42.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/hios/42.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#CEEBF2",
+        "#B2C8D3",
+        "#90D8E7",
+        "#90A9B5",
+        "#708B96"
+      ]
     },
     {
       "author": "Transsion",
@@ -342,7 +640,14 @@
       "name": "43",
       "thumbUrl": "https://akb0n.imgix.net/hios/43.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/hios/43.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#111B24",
+        "#263846",
+        "#075071",
+        "#116D8F",
+        "#32506A"
+      ]
     },
     {
       "author": "Transsion",
@@ -350,7 +655,14 @@
       "name": "44",
       "thumbUrl": "https://akb0n.imgix.net/hios/44.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/hios/44.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#152733",
+        "#304555",
+        "#0A5769",
+        "#0C748D",
+        "#3294AC"
+      ]
     },
     {
       "author": "Transsion",
@@ -358,7 +670,14 @@
       "name": "45",
       "thumbUrl": "https://akb0n.imgix.net/hios/45.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/hios/45.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#0B0B0B",
+        "#2C2B2C",
+        "#4D4C4C",
+        "#8B6F54",
+        "#AD8F6E"
+      ]
     },
     {
       "author": "Transsion",
@@ -366,7 +685,14 @@
       "name": "46",
       "thumbUrl": "https://akb0n.imgix.net/hios/46.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/hios/46.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#000101",
+        "#F8AF70",
+        "#F8914F",
+        "#032D2F",
+        "#F97107"
+      ]
     },
     {
       "author": "Transsion",
@@ -374,7 +700,15 @@
       "name": "47",
       "thumbUrl": "https://akb0n.imgix.net/hios/47.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/hios/47.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#000003",
+        "#F4CFAF",
+        "#F2B68B",
+        "#31192F",
+        "#FAECD1"
+      ],
+      "amoled": true
     },
     {
       "author": "Transsion",
@@ -382,7 +716,14 @@
       "name": "48",
       "thumbUrl": "https://akb0n.imgix.net/hios/48.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/hios/48.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#010001",
+        "#0D062D",
+        "#CEACB1",
+        "#322D71",
+        "#6F6AAF"
+      ]
     },
     {
       "author": "Transsion",
@@ -390,7 +731,14 @@
       "name": "49",
       "thumbUrl": "https://akb0n.imgix.net/hios/49.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/hios/49.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#040E2B",
+        "#092853",
+        "#124577",
+        "#2F6998",
+        "#508CB3"
+      ]
     },
     {
       "author": "Transsion",
@@ -398,7 +746,14 @@
       "name": "50",
       "thumbUrl": "https://akb0n.imgix.net/hios/50.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/hios/50.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#7BA4C2",
+        "#102A4D",
+        "#B0D2ED",
+        "#2A4B71",
+        "#4F78A6"
+      ]
     },
     {
       "author": "Transsion",
@@ -406,7 +761,14 @@
       "name": "51",
       "thumbUrl": "https://akb0n.imgix.net/hios/51.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/hios/51.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#0A3448",
+        "#B1C7DA",
+        "#155169",
+        "#356E8B",
+        "#4FB3D1"
+      ]
     },
     {
       "author": "Transsion",
@@ -414,7 +776,14 @@
       "name": "52",
       "thumbUrl": "https://akb0n.imgix.net/hios/52.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/hios/52.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#0B918C",
+        "#E9EBF0",
+        "#C8D0D9",
+        "#92B0B4",
+        "#4FB4AF"
+      ]
     },
     {
       "author": "Transsion",
@@ -422,7 +791,14 @@
       "name": "53",
       "thumbUrl": "https://akb0n.imgix.net/hios/53.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/hios/53.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#262D35",
+        "#D2D9E4",
+        "#2F0207",
+        "#8F1214",
+        "#474D56"
+      ]
     },
     {
       "author": "Transsion",
@@ -430,7 +806,14 @@
       "name": "54",
       "thumbUrl": "https://akb0n.imgix.net/hios/54.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/hios/54.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#D4D3D1",
+        "#2C2D30",
+        "#111214",
+        "#B2B0B0",
+        "#4D4D51"
+      ]
     }
   ]
 }
