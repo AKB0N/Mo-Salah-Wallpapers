@@ -6,7 +6,15 @@
       "name": "1",
       "thumbUrl": "https://akbon.imgix.net/amoled/1.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/amoled/1.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#000000",
+        "#D38ECF",
+        "#2D0808",
+        "#F591AE",
+        "#AF71D4"
+      ],
+      "amoled": true
     },
     {
       "author": "Viztushar",
@@ -14,7 +22,15 @@
       "name": "2",
       "thumbUrl": "https://akbon.imgix.net/amoled/2.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/amoled/2.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#0A0A0A",
+        "#EFCED0",
+        "#E59290",
+        "#E9AFB0",
+        "#D15350"
+      ],
+      "amoled": true
     },
     {
       "author": "Viztushar",
@@ -22,7 +38,15 @@
       "name": "3",
       "thumbUrl": "https://akbon.imgix.net/amoled/3.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/amoled/3.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#000000",
+        "#15102F",
+        "#2E294D",
+        "#4C2E6E",
+        "#6D308C"
+      ],
+      "amoled": true
     },
     {
       "author": "Viztushar",
@@ -30,7 +54,14 @@
       "name": "4",
       "thumbUrl": "https://akbon.imgix.net/amoled/4.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/amoled/4.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#0F0F0F",
+        "#522735",
+        "#8C4F6E",
+        "#713050",
+        "#AB7174"
+      ]
     },
     {
       "author": "Viztushar",
@@ -38,7 +69,15 @@
       "name": "5",
       "thumbUrl": "https://akbon.imgix.net/amoled/5.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/amoled/5.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#000000",
+        "#4F0C4D",
+        "#920553",
+        "#4F2A6E",
+        "#6D3390"
+      ],
+      "amoled": true
     },
     {
       "author": "Viztushar",
@@ -46,7 +85,15 @@
       "name": "6",
       "thumbUrl": "https://akbon.imgix.net/amoled/6.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/amoled/6.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#090909",
+        "#EC6D72",
+        "#ED8F8F",
+        "#EFD3D3",
+        "#EEACB0"
+      ],
+      "amoled": true
     },
     {
       "author": "Viztushar",
@@ -54,7 +101,15 @@
       "name": "7",
       "thumbUrl": "https://akbon.imgix.net/amoled/7.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/amoled/7.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#000000",
+        "#004FAF",
+        "#00AEEC",
+        "#033070",
+        "#026E8F"
+      ],
+      "amoled": true
     },
     {
       "author": "Viztushar",
@@ -62,7 +117,15 @@
       "name": "8",
       "thumbUrl": "https://akbon.imgix.net/amoled/8.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/amoled/8.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#0B0B0A",
+        "#F29350",
+        "#F3B171",
+        "#F1E7CC",
+        "#EBABB0"
+      ],
+      "amoled": true
     },
     {
       "author": "Viztushar",
@@ -70,7 +133,15 @@
       "name": "9",
       "thumbUrl": "https://akbon.imgix.net/amoled/9.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/amoled/9.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#000000",
+        "#110D2B",
+        "#4B3171",
+        "#8B57CF",
+        "#AB73EE"
+      ],
+      "amoled": true
     },
     {
       "author": "Viztushar",
@@ -78,7 +149,15 @@
       "name": "10",
       "thumbUrl": "https://akbon.imgix.net/amoled/10.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/amoled/10.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#020001",
+        "#2A0112",
+        "#6E0114",
+        "#2F0048",
+        "#AA0519"
+      ],
+      "amoled": true
     },
     {
       "author": "Viztushar",
@@ -86,7 +165,15 @@
       "name": "11",
       "thumbUrl": "https://akbon.imgix.net/amoled/11.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/amoled/11.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#000000",
+        "#11132F",
+        "#B38FF5",
+        "#2F2F4D",
+        "#516ED2"
+      ],
+      "amoled": true
     },
     {
       "author": "Viztushar",
@@ -94,7 +181,15 @@
       "name": "12",
       "thumbUrl": "https://akbon.imgix.net/amoled/12.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/amoled/12.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#000000",
+        "#0E2C2D",
+        "#0C70D0",
+        "#075291",
+        "#0A4654"
+      ],
+      "amoled": true
     },
     {
       "author": "Viztushar",
@@ -102,7 +197,15 @@
       "name": "13",
       "thumbUrl": "https://akbon.imgix.net/amoled/13.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/amoled/13.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#010102",
+        "#004DB7",
+        "#018CEA",
+        "#0D162C",
+        "#70B6EE"
+      ],
+      "amoled": true
     },
     {
       "author": "Viztushar",
@@ -110,7 +213,15 @@
       "name": "14",
       "thumbUrl": "https://akbon.imgix.net/amoled/14.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/amoled/14.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#000000",
+        "#FDD1C8",
+        "#EF8F70",
+        "#D18E8F",
+        "#F7AE91"
+      ],
+      "amoled": true
     },
     {
       "author": "Viztushar",
@@ -118,7 +229,15 @@
       "name": "15",
       "thumbUrl": "https://akbon.imgix.net/amoled/15.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/amoled/15.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#000000",
+        "#026EAD",
+        "#FCAD91",
+        "#2E0303",
+        "#FD9551"
+      ],
+      "amoled": true
     },
     {
       "author": "Viztushar",
@@ -126,7 +245,15 @@
       "name": "16",
       "thumbUrl": "https://akbon.imgix.net/amoled/16.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/amoled/16.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#000000",
+        "#EE6F31",
+        "#D13034",
+        "#B80931",
+        "#8E0C2B"
+      ],
+      "amoled": true
     },
     {
       "author": "Viztushar",
@@ -134,7 +261,15 @@
       "name": "17",
       "thumbUrl": "https://akbon.imgix.net/amoled/17.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/amoled/17.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#000000",
+        "#F1D0B4",
+        "#2F0708",
+        "#F48E6F",
+        "#F4AE8D"
+      ],
+      "amoled": true
     },
     {
       "author": "Viztushar",
@@ -142,7 +277,15 @@
       "name": "18",
       "thumbUrl": "https://akbon.imgix.net/amoled/18.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/amoled/18.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#000000",
+        "#ECAF90",
+        "#CE776D",
+        "#2D0B0E",
+        "#B3534D"
+      ],
+      "amoled": true
     },
     {
       "author": "Viztushar",
@@ -150,7 +293,15 @@
       "name": "19",
       "thumbUrl": "https://akbon.imgix.net/amoled/19.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/amoled/19.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#000000",
+        "#F89450",
+        "#F8712F",
+        "#2E0607",
+        "#FCCF90"
+      ],
+      "amoled": true
     },
     {
       "author": "Viztushar",
@@ -158,7 +309,15 @@
       "name": "20",
       "thumbUrl": "https://akbon.imgix.net/amoled/20.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/amoled/20.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#000000",
+        "#4E006D",
+        "#8E0373",
+        "#F20392",
+        "#AF038D"
+      ],
+      "amoled": true
     },
     {
       "author": "Viztushar",
@@ -166,7 +325,15 @@
       "name": "21",
       "thumbUrl": "https://akbon.imgix.net/amoled/21.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/amoled/21.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#000000",
+        "#331129",
+        "#542C49",
+        "#8E7589",
+        "#73506B"
+      ],
+      "amoled": true
     },
     {
       "author": "Viztushar",
@@ -174,7 +341,15 @@
       "name": "22",
       "thumbUrl": "https://akbon.imgix.net/amoled/22.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/amoled/22.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#000000",
+        "#331129",
+        "#542C49",
+        "#8E7589",
+        "#73506B"
+      ],
+      "amoled": true
     },
     {
       "author": "Viztushar",
@@ -182,7 +357,15 @@
       "name": "23",
       "thumbUrl": "https://akbon.imgix.net/amoled/23.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/amoled/23.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#000000",
+        "#D38ECF",
+        "#2D0808",
+        "#F591AE",
+        "#AF71D4"
+      ],
+      "amoled": true
     },
     {
       "author": "Viztushar",
@@ -190,7 +373,15 @@
       "name": "24",
       "thumbUrl": "https://akbon.imgix.net/amoled/24.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/amoled/24.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#000000",
+        "#300A0F",
+        "#AD302F",
+        "#6C1012",
+        "#502C2F"
+      ],
+      "amoled": true
     },
     {
       "author": "Viztushar",
@@ -198,7 +389,15 @@
       "name": "25",
       "thumbUrl": "https://akbon.imgix.net/amoled/25.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/amoled/25.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#000000",
+        "#364D6A",
+        "#091529",
+        "#546D8C",
+        "#768DAA"
+      ],
+      "amoled": true
     },
     {
       "author": "Viztushar",
@@ -206,7 +405,15 @@
       "name": "26",
       "thumbUrl": "https://akbon.imgix.net/amoled/26.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/amoled/26.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#000000",
+        "#F06F50",
+        "#300D0D",
+        "#D0534D",
+        "#4D2A2E"
+      ],
+      "amoled": true
     },
     {
       "author": "Viztushar",
@@ -214,7 +421,15 @@
       "name": "27",
       "thumbUrl": "https://akbon.imgix.net/amoled/27.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/amoled/27.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#040001",
+        "#F56F8E",
+        "#EB50AF",
+        "#F08CAD",
+        "#D03656"
+      ],
+      "amoled": true
     },
     {
       "author": "Viztushar",
@@ -222,7 +437,15 @@
       "name": "28",
       "thumbUrl": "https://akbon.imgix.net/amoled/28.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/amoled/28.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#000000",
+        "#F0B56F",
+        "#CC7030",
+        "#6F2A10",
+        "#D39150"
+      ],
+      "amoled": true
     },
     {
       "author": "Viztushar",
@@ -230,7 +453,15 @@
       "name": "29",
       "thumbUrl": "https://akbon.imgix.net/amoled/29.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/amoled/29.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#000000",
+        "#EF6FAE",
+        "#D24EAC",
+        "#038DAF",
+        "#8F0D6F"
+      ],
+      "amoled": true
     },
     {
       "author": "Viztushar",
@@ -238,7 +469,15 @@
       "name": "30",
       "thumbUrl": "https://akbon.imgix.net/amoled/30.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/amoled/30.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#000000",
+        "#FBAF92",
+        "#EE6F53",
+        "#F38E72",
+        "#AD080C"
+      ],
+      "amoled": true
     },
     {
       "author": "Viztushar",
@@ -246,7 +485,15 @@
       "name": "31",
       "thumbUrl": "https://akbon.imgix.net/amoled/31.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/amoled/31.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#000000",
+        "#6F1150",
+        "#8D2E49",
+        "#B04E33",
+        "#CE6C35"
+      ],
+      "amoled": true
     },
     {
       "author": "Viztushar",
@@ -254,7 +501,15 @@
       "name": "32",
       "thumbUrl": "https://akbon.imgix.net/amoled/32.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/amoled/32.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#000000",
+        "#F50891",
+        "#300809",
+        "#904F6E",
+        "#F12F71"
+      ],
+      "amoled": true
     },
     {
       "author": "Viztushar",
@@ -262,7 +517,15 @@
       "name": "33",
       "thumbUrl": "https://akbon.imgix.net/amoled/33.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/amoled/33.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#000000",
+        "#04B2D0",
+        "#EA92CB",
+        "#024E92",
+        "#CB4EB0"
+      ],
+      "amoled": true
     },
     {
       "author": "Viztushar",
@@ -270,7 +533,15 @@
       "name": "34",
       "thumbUrl": "https://akbon.imgix.net/amoled/34.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/amoled/34.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#000000",
+        "#F0906F",
+        "#F2AF8C",
+        "#EB5271",
+        "#F6CFAD"
+      ],
+      "amoled": true
     },
     {
       "author": "Viztushar",
@@ -278,7 +549,15 @@
       "name": "35",
       "thumbUrl": "https://akbon.imgix.net/amoled/35.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/amoled/35.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#000000",
+        "#FDAC03",
+        "#2F0802",
+        "#F70701",
+        "#F25003"
+      ],
+      "amoled": true
     },
     {
       "author": "Viztushar",
@@ -286,7 +565,15 @@
       "name": "36",
       "thumbUrl": "https://akbon.imgix.net/amoled/36.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/amoled/36.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#000000",
+        "#500C08",
+        "#CD3207",
+        "#8E1006",
+        "#762D2E"
+      ],
+      "amoled": true
     },
     {
       "author": "Viztushar",
@@ -294,7 +581,15 @@
       "name": "37",
       "thumbUrl": "https://akbon.imgix.net/amoled/37.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/amoled/37.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#000000",
+        "#F8AC90",
+        "#F4756E",
+        "#FACEB0",
+        "#F0534F"
+      ],
+      "amoled": true
     },
     {
       "author": "Viztushar",
@@ -302,7 +597,15 @@
       "name": "38",
       "thumbUrl": "https://akbon.imgix.net/amoled/38.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/amoled/38.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#000000",
+        "#088D93",
+        "#0B4D52",
+        "#0BAEAE",
+        "#096A72"
+      ],
+      "amoled": true
     },
     {
       "author": "Viztushar",
@@ -310,7 +613,15 @@
       "name": "39",
       "thumbUrl": "https://akbon.imgix.net/amoled/39.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/amoled/39.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#000000",
+        "#310508",
+        "#6E0E2E",
+        "#AF322B",
+        "#D26F72"
+      ],
+      "amoled": true
     },
     {
       "author": "Viztushar",
@@ -318,7 +629,15 @@
       "name": "40",
       "thumbUrl": "https://akbon.imgix.net/amoled/40.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/amoled/40.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#000000",
+        "#EC8DAE",
+        "#6DACB3",
+        "#090F2E",
+        "#AF72AF"
+      ],
+      "amoled": true
     },
     {
       "author": "Viztushar",
@@ -326,7 +645,15 @@
       "name": "41",
       "thumbUrl": "https://akbon.imgix.net/amoled/41.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/amoled/41.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#000000",
+        "#02CDF6",
+        "#92054E",
+        "#4F072D",
+        "#CD0468"
+      ],
+      "amoled": true
     },
     {
       "author": "Viztushar",
@@ -334,7 +661,15 @@
       "name": "42",
       "thumbUrl": "https://akbon.imgix.net/amoled/42.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/amoled/42.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#000001",
+        "#E87110",
+        "#EF8B31",
+        "#F6B06F",
+        "#AF4F2C"
+      ],
+      "amoled": true
     },
     {
       "author": "Viztushar",
@@ -342,7 +677,15 @@
       "name": "43",
       "thumbUrl": "https://akbon.imgix.net/amoled/43.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/amoled/43.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#000000",
+        "#F0D106",
+        "#FB8C09",
+        "#2D060B",
+        "#8E0A0C"
+      ],
+      "amoled": true
     },
     {
       "author": "Viztushar",
@@ -350,7 +693,15 @@
       "name": "44",
       "thumbUrl": "https://akbon.imgix.net/amoled/44.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/amoled/44.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#000000",
+        "#026BD4",
+        "#FFEBB2",
+        "#0453B1",
+        "#300A03"
+      ],
+      "amoled": true
     },
     {
       "author": "Viztushar",
@@ -358,7 +709,15 @@
       "name": "45",
       "thumbUrl": "https://akbon.imgix.net/amoled/45.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/amoled/45.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#090001",
+        "#4F0515",
+        "#8B0288",
+        "#00CAFC",
+        "#6E064E"
+      ],
+      "amoled": true
     },
     {
       "author": "Viztushar",
@@ -366,7 +725,15 @@
       "name": "46",
       "thumbUrl": "https://akbon.imgix.net/amoled/46.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/amoled/46.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#000000",
+        "#F8B06E",
+        "#D18D71",
+        "#B0A7AF",
+        "#FECB8E"
+      ],
+      "amoled": true
     },
     {
       "author": "Viztushar",
@@ -374,7 +741,15 @@
       "name": "47",
       "thumbUrl": "https://akbon.imgix.net/amoled/47.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/amoled/47.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#000000",
+        "#E8918C",
+        "#D26F6F",
+        "#B20A2C",
+        "#D34E2F"
+      ],
+      "amoled": true
     },
     {
       "author": "Viztushar",
@@ -382,7 +757,15 @@
       "name": "48",
       "thumbUrl": "https://akbon.imgix.net/amoled/48.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/amoled/48.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#000000",
+        "#FBFA03",
+        "#020A2F",
+        "#010870",
+        "#0102CF"
+      ],
+      "amoled": true
     },
     {
       "author": "Viztushar",
@@ -390,7 +773,15 @@
       "name": "49",
       "thumbUrl": "https://akbon.imgix.net/amoled/49.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/amoled/49.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#000001",
+        "#E87110",
+        "#EF8B31",
+        "#F6B06F",
+        "#AF4F2C"
+      ],
+      "amoled": true
     },
     {
       "author": "Viztushar",
@@ -398,7 +789,15 @@
       "name": "50",
       "thumbUrl": "https://akbon.imgix.net/amoled/50.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/amoled/50.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#000000",
+        "#02CDF6",
+        "#92054E",
+        "#4F072D",
+        "#CD0468"
+      ],
+      "amoled": true
     },
     {
       "author": "Viztushar",
@@ -406,7 +805,15 @@
       "name": "51",
       "thumbUrl": "https://akbon.imgix.net/amoled/51.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/amoled/51.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#000000",
+        "#2D0E2D",
+        "#0C0C4B",
+        "#053170",
+        "#4F1410"
+      ],
+      "amoled": true
     },
     {
       "author": "Viztushar",
@@ -414,7 +821,15 @@
       "name": "52",
       "thumbUrl": "https://akbon.imgix.net/amoled/52.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/amoled/52.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#010103",
+        "#90300B",
+        "#CE4E0E",
+        "#30080B",
+        "#F49070"
+      ],
+      "amoled": true
     },
     {
       "author": "Viztushar",
@@ -422,7 +837,15 @@
       "name": "53",
       "thumbUrl": "https://akbon.imgix.net/amoled/53.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/amoled/53.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#000000",
+        "#CF0CED",
+        "#0C0CB0",
+        "#9108F1",
+        "#2F0A71"
+      ],
+      "amoled": true
     },
     {
       "author": "Viztushar",
@@ -430,7 +853,15 @@
       "name": "54",
       "thumbUrl": "https://akbon.imgix.net/amoled/54.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/amoled/54.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#000000",
+        "#0371AE",
+        "#FEAA90",
+        "#350205",
+        "#8D0708"
+      ],
+      "amoled": true
     },
     {
       "author": "Viztushar",
@@ -438,7 +869,15 @@
       "name": "55",
       "thumbUrl": "https://akbon.imgix.net/amoled/55.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/amoled/55.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#000000",
+        "#AD0551",
+        "#D00C71",
+        "#EC7051",
+        "#F5906F"
+      ],
+      "amoled": true
     },
     {
       "author": "Viztushar",
@@ -446,7 +885,15 @@
       "name": "56",
       "thumbUrl": "https://akbon.imgix.net/amoled/56.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/amoled/56.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#000000",
+        "#F1AECF",
+        "#FAD2E5",
+        "#D16FB1",
+        "#2C0709"
+      ],
+      "amoled": true
     },
     {
       "author": "Viztushar",
@@ -454,7 +901,15 @@
       "name": "57",
       "thumbUrl": "https://akbon.imgix.net/amoled/57.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/amoled/57.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#000000",
+        "#2F01AA",
+        "#7001AE",
+        "#D401B0",
+        "#930291"
+      ],
+      "amoled": true
     },
     {
       "author": "Viztushar",
@@ -462,7 +917,15 @@
       "name": "58",
       "thumbUrl": "https://akbon.imgix.net/amoled/58.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/amoled/58.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#000000",
+        "#09112B",
+        "#094C92",
+        "#D170D5",
+        "#4C50AF"
+      ],
+      "amoled": true
     },
     {
       "author": "Viztushar",
@@ -470,7 +933,15 @@
       "name": "59",
       "thumbUrl": "https://akbon.imgix.net/amoled/59.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/amoled/59.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#000001",
+        "#0A0E2E",
+        "#072D4D",
+        "#FBEBDA",
+        "#F6B6AB"
+      ],
+      "amoled": true
     },
     {
       "author": "Viztushar",
@@ -478,7 +949,15 @@
       "name": "60",
       "thumbUrl": "https://akbon.imgix.net/amoled/60.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/amoled/60.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#000000",
+        "#EC8DAE",
+        "#6DACB3",
+        "#090F2E",
+        "#AF72AF"
+      ],
+      "amoled": true
     },
     {
       "author": "Viztushar",
@@ -486,7 +965,15 @@
       "name": "61",
       "thumbUrl": "https://akbon.imgix.net/amoled/61.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/amoled/61.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#000000",
+        "#70068F",
+        "#04052E",
+        "#AE098F",
+        "#704FB0"
+      ],
+      "amoled": true
     },
     {
       "author": "Viztushar",
@@ -494,7 +981,15 @@
       "name": "62",
       "thumbUrl": "https://akbon.imgix.net/amoled/62.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/amoled/62.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#000000",
+        "#AE0F6D",
+        "#720875",
+        "#F56E2D",
+        "#FFB209"
+      ],
+      "amoled": true
     },
     {
       "author": "Viztushar",
@@ -502,7 +997,15 @@
       "name": "63",
       "thumbUrl": "https://akbon.imgix.net/amoled/63.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/amoled/63.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#000000",
+        "#50096F",
+        "#700D8D",
+        "#33054D",
+        "#9514AC"
+      ],
+      "amoled": true
     },
     {
       "author": "Viztushar",
@@ -510,7 +1013,15 @@
       "name": "64",
       "thumbUrl": "https://akbon.imgix.net/amoled/64.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/amoled/64.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#000000",
+        "#03052B",
+        "#70068E",
+        "#AF038E",
+        "#05146F"
+      ],
+      "amoled": true
     },
     {
       "author": "Viztushar",
@@ -518,7 +1029,15 @@
       "name": "65",
       "thumbUrl": "https://akbon.imgix.net/amoled/65.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/amoled/65.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#000000",
+        "#B103AB",
+        "#72048F",
+        "#EAAC6A",
+        "#4B0572"
+      ],
+      "amoled": true
     },
     {
       "author": "Viztushar",
@@ -526,7 +1045,15 @@
       "name": "66",
       "thumbUrl": "https://akbon.imgix.net/amoled/66.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/amoled/66.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#000000",
+        "#06062D",
+        "#8E066F",
+        "#F50B34",
+        "#0032CE"
+      ],
+      "amoled": true
     },
     {
       "author": "Viztushar",
@@ -534,7 +1061,15 @@
       "name": "67",
       "thumbUrl": "https://akbon.imgix.net/amoled/67.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/amoled/67.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#000000",
+        "#FDECEC",
+        "#54FCEF",
+        "#06F8F8",
+        "#FDF536"
+      ],
+      "amoled": true
     },
     {
       "author": "Viztushar",
@@ -542,7 +1077,15 @@
       "name": "68",
       "thumbUrl": "https://akbon.imgix.net/amoled/68.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/amoled/68.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#000000",
+        "#0E2851",
+        "#10CDF2",
+        "#194F8E",
+        "#1993D0"
+      ],
+      "amoled": true
     },
     {
       "author": "Viztushar",
@@ -550,7 +1093,15 @@
       "name": "69",
       "thumbUrl": "https://akbon.imgix.net/amoled/69.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/amoled/69.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#000000",
+        "#07336C",
+        "#074E8E",
+        "#061131",
+        "#066ECC"
+      ],
+      "amoled": true
     },
     {
       "author": "Viztushar",
@@ -558,7 +1109,15 @@
       "name": "70",
       "thumbUrl": "https://akbon.imgix.net/amoled/70.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/amoled/70.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#000000",
+        "#F50891",
+        "#300809",
+        "#904F6E",
+        "#F12F71"
+      ],
+      "amoled": true
     },
     {
       "author": "Viztushar",
@@ -566,7 +1125,15 @@
       "name": "71",
       "thumbUrl": "https://akbon.imgix.net/amoled/71.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/amoled/71.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#000000",
+        "#04B2D0",
+        "#EA92CB",
+        "#024E92",
+        "#CB4EB0"
+      ],
+      "amoled": true
     },
     {
       "author": "Viztushar",
@@ -574,7 +1141,15 @@
       "name": "72",
       "thumbUrl": "https://akbon.imgix.net/amoled/72.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/amoled/72.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#000000",
+        "#300A0F",
+        "#AD302F",
+        "#6C1012",
+        "#502C2F"
+      ],
+      "amoled": true
     },
     {
       "author": "Viztushar",
@@ -582,7 +1157,15 @@
       "name": "73",
       "thumbUrl": "https://akbon.imgix.net/amoled/73.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/amoled/73.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#000000",
+        "#364D6A",
+        "#091529",
+        "#546D8C",
+        "#768DAA"
+      ],
+      "amoled": true
     },
     {
       "author": "Viztushar",
@@ -590,7 +1173,15 @@
       "name": "74",
       "thumbUrl": "https://akbon.imgix.net/amoled/74.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/amoled/74.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#000000",
+        "#F06F50",
+        "#300D0D",
+        "#D0534D",
+        "#4D2A2E"
+      ],
+      "amoled": true
     },
     {
       "author": "Viztushar",
@@ -598,7 +1189,15 @@
       "name": "75",
       "thumbUrl": "https://akbon.imgix.net/amoled/75.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/amoled/75.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#040001",
+        "#F56F8E",
+        "#EB50AF",
+        "#F08CAD",
+        "#D03656"
+      ],
+      "amoled": true
     },
     {
       "author": "Viztushar",
@@ -606,7 +1205,15 @@
       "name": "76",
       "thumbUrl": "https://akbon.imgix.net/amoled/76.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/amoled/76.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#000000",
+        "#F0B56F",
+        "#CC7030",
+        "#6F2A10",
+        "#D39150"
+      ],
+      "amoled": true
     },
     {
       "author": "Viztushar",
@@ -614,7 +1221,15 @@
       "name": "77",
       "thumbUrl": "https://akbon.imgix.net/amoled/77.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/amoled/77.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#000000",
+        "#EF6FAE",
+        "#D24EAC",
+        "#038DAF",
+        "#8F0D6F"
+      ],
+      "amoled": true
     },
     {
       "author": "Viztushar",
@@ -622,7 +1237,15 @@
       "name": "78",
       "thumbUrl": "https://akbon.imgix.net/amoled/78.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/amoled/78.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#000000",
+        "#FBAF92",
+        "#EE6F53",
+        "#F38E72",
+        "#AD080C"
+      ],
+      "amoled": true
     },
     {
       "author": "Viztushar",
@@ -630,7 +1253,15 @@
       "name": "79",
       "thumbUrl": "https://akbon.imgix.net/amoled/79.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/amoled/79.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#000000",
+        "#6F1150",
+        "#8D2E49",
+        "#B04E33",
+        "#CE6C35"
+      ],
+      "amoled": true
     },
     {
       "author": "Viztushar",
@@ -638,7 +1269,15 @@
       "name": "80",
       "thumbUrl": "https://akbon.imgix.net/amoled/80.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/amoled/80.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#000000",
+        "#310508",
+        "#6E0E2E",
+        "#AF322B",
+        "#D26F72"
+      ],
+      "amoled": true
     },
     {
       "author": "Viztushar",
@@ -646,7 +1285,15 @@
       "name": "81",
       "thumbUrl": "https://akbon.imgix.net/amoled/81.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/amoled/81.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#000000",
+        "#088D93",
+        "#0B4D52",
+        "#0BAEAE",
+        "#096A72"
+      ],
+      "amoled": true
     },
     {
       "author": "Viztushar",
@@ -654,7 +1301,15 @@
       "name": "82",
       "thumbUrl": "https://akbon.imgix.net/amoled/82.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/amoled/82.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#000000",
+        "#F0906F",
+        "#F2AF8C",
+        "#EB5271",
+        "#F6CFAD"
+      ],
+      "amoled": true
     },
     {
       "author": "Viztushar",
@@ -662,7 +1317,15 @@
       "name": "83",
       "thumbUrl": "https://akbon.imgix.net/amoled/83.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/amoled/83.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#000000",
+        "#FDAC03",
+        "#2F0802",
+        "#F70701",
+        "#F25003"
+      ],
+      "amoled": true
     },
     {
       "author": "Viztushar",
@@ -670,7 +1333,15 @@
       "name": "84",
       "thumbUrl": "https://akbon.imgix.net/amoled/84.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/amoled/84.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#000000",
+        "#500C08",
+        "#CD3207",
+        "#8E1006",
+        "#762D2E"
+      ],
+      "amoled": true
     },
     {
       "author": "Viztushar",
@@ -678,7 +1349,15 @@
       "name": "85",
       "thumbUrl": "https://akbon.imgix.net/amoled/85.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/amoled/85.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#000000",
+        "#F8AC90",
+        "#F4756E",
+        "#FACEB0",
+        "#F0534F"
+      ],
+      "amoled": true
     }
   ]
 }
