@@ -6,7 +6,14 @@
       "name": "1",
       "thumbUrl": "https://akbon.imgix.net/realmeui/Wallpaper_01.jpg?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/realmeui/Wallpaper_01.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#010706",
+        "#94CF8F",
+        "#4EAD4F",
+        "#A4CC5A",
+        "#034F30"
+      ]
     },
     {
       "author": "OPPO",
@@ -14,7 +21,14 @@
       "name": "2",
       "thumbUrl": "https://akbon.imgix.net/realmeui/Wallpaper_02.jpg?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/realmeui/Wallpaper_02.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#C8D2F2",
+        "#CF91D3",
+        "#7092EA",
+        "#96A9E6",
+        "#8F71D1"
+      ]
     },
     {
       "author": "OPPO",
@@ -22,7 +36,14 @@
       "name": "3",
       "thumbUrl": "https://akbon.imgix.net/realmeui/Wallpaper_03.jpg?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/realmeui/Wallpaper_03.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#061C2A",
+        "#304858",
+        "#516777",
+        "#768694",
+        "#98A4AF"
+      ]
     },
     {
       "author": "OPPO",
@@ -30,7 +51,14 @@
       "name": "4",
       "thumbUrl": "https://akbon.imgix.net/realmeui/Wallpaper_04.jpg?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/realmeui/Wallpaper_04.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#2E0337",
+        "#AFABFC",
+        "#70094F",
+        "#4F50ED",
+        "#2C32B2"
+      ]
     },
     {
       "author": "OPPO",
@@ -38,7 +66,14 @@
       "name": "5",
       "thumbUrl": "https://akbon.imgix.net/realmeui/Wallpaper_05.jpg?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/realmeui/Wallpaper_05.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#FEB8B9",
+        "#FB2D2C",
+        "#FD7271",
+        "#FC4F4E",
+        "#FEE3E2"
+      ]
     },
     {
       "author": "OPPO",
@@ -46,7 +81,14 @@
       "name": "6",
       "thumbUrl": "https://akbon.imgix.net/realmeui/Wallpaper_06.jpg?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/realmeui/Wallpaper_06.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#6FA9F4",
+        "#02316E",
+        "#011331",
+        "#0C33B0",
+        "#016378"
+      ]
     },
     {
       "author": "OPPO",
@@ -54,7 +96,14 @@
       "name": "7",
       "thumbUrl": "https://akbon.imgix.net/realmeui/Wallpaper_07.jpg?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/realmeui/Wallpaper_07.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#6E94F6",
+        "#3A79ED",
+        "#123693",
+        "#2854CC",
+        "#A9AEF6"
+      ]
     },
     {
       "author": "OPPO",
@@ -62,7 +111,14 @@
       "name": "8",
       "thumbUrl": "https://akbon.imgix.net/realmeui/Wallpaper_08.jpg?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/realmeui/Wallpaper_08.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#0C1530",
+        "#C6E3F7",
+        "#2D4B72",
+        "#4C88B7",
+        "#6EA9D5"
+      ]
     },
     {
       "author": "OPPO",
@@ -70,7 +126,14 @@
       "name": "9",
       "thumbUrl": "https://akbon.imgix.net/realmeui/Wallpaper_09.jpg?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/realmeui/Wallpaper_09.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#550969",
+        "#B1C8F7",
+        "#B091F1",
+        "#6E108E",
+        "#902DB6"
+      ]
     },
     {
       "author": "OPPO",
@@ -78,7 +141,14 @@
       "name": "10",
       "thumbUrl": "https://akbon.imgix.net/realmeui/Wallpaper_10.jpg?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/realmeui/Wallpaper_10.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#13111D",
+        "#F74F33",
+        "#F791AC",
+        "#FC906E",
+        "#FBB18F"
+      ]
     },
     {
       "author": "OPPO",
@@ -86,7 +156,14 @@
       "name": "11",
       "thumbUrl": "https://akbon.imgix.net/realmeui/Wallpaper_11.jpg?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/realmeui/Wallpaper_11.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#E7EBED",
+        "#A9BAD0",
+        "#CBD2DA",
+        "#8C98C9",
+        "#5471AB"
+      ]
     },
     {
       "author": "OPPO",
@@ -94,7 +171,14 @@
       "name": "12",
       "thumbUrl": "https://akbon.imgix.net/realmeui/Wallpaper_12.jpg?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/realmeui/Wallpaper_12.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#4FAEF9",
+        "#6E90F5",
+        "#6D4FFB",
+        "#E9B151",
+        "#8E37F1"
+      ]
     },
     {
       "author": "OPPO",
@@ -102,7 +186,14 @@
       "name": "13",
       "thumbUrl": "https://akbon.imgix.net/realmeui/Wallpaper_13.jpg?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/realmeui/Wallpaper_13.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#6B8EEF",
+        "#93B0EC",
+        "#4D70D2",
+        "#AFCEF8",
+        "#112A93"
+      ]
     },
     {
       "author": "OPPO",
@@ -110,7 +201,14 @@
       "name": "14",
       "thumbUrl": "https://akbon.imgix.net/realmeui/Wallpaper_14.jpg?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/realmeui/Wallpaper_14.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#0555CB",
+        "#93D1FC",
+        "#066FED",
+        "#013AA9",
+        "#39A8F6"
+      ]
     },
     {
       "author": "OPPO",
@@ -118,7 +216,14 @@
       "name": "15",
       "thumbUrl": "https://akbon.imgix.net/realmeui/Wallpaper_15.jpg?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/realmeui/Wallpaper_15.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#EC9111",
+        "#C75307",
+        "#930F71",
+        "#CF2E4E",
+        "#AE0A31"
+      ]
     },
     {
       "author": "Oppo",
@@ -126,7 +231,14 @@
       "name": "ColorOS 12",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Sep%2017/Real%20Me/ColorOS-12-Stock-Wallpaper-009-scaled-small.png",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Sep%2017/Real%20Me/ColorOS-12-Stock-Wallpaper-009-scaled.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#D4ACCE",
+        "#EE98A3",
+        "#4F123C",
+        "#6B2B4F",
+        "#8E4966"
+      ]
     },
     {
       "author": "Oppo",
@@ -134,7 +246,14 @@
       "name": "ColorOS 12",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Sep%2017/Real%20Me/ColorOS-12-Stock-Wallpaper-008-scaled-small.png",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Sep%2017/Real%20Me/ColorOS-12-Stock-Wallpaper-008-scaled.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#6E2F50",
+        "#E8E3F8",
+        "#B6C8F5",
+        "#8A486D",
+        "#8D71AB"
+      ]
     },
     {
       "author": "Oppo",
@@ -142,7 +261,14 @@
       "name": "ColorOS 12",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Sep%2017/Real%20Me/ColorOS-12-Stock-Wallpaper-007-scaled-small.png",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Sep%2017/Real%20Me/ColorOS-12-Stock-Wallpaper-007-scaled.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#EEDCD8",
+        "#938C95",
+        "#C9B7B7",
+        "#4C576A",
+        "#727687"
+      ]
     },
     {
       "author": "Oppo",
@@ -150,7 +276,14 @@
       "name": "ColorOS 12",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Sep%2017/Real%20Me/ColorOS-12-Stock-Wallpaper-006-scaled-small.png",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Sep%2017/Real%20Me/ColorOS-12-Stock-Wallpaper-006-scaled.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#BEC3C6",
+        "#2B4956",
+        "#99A7AF",
+        "#4A6A76",
+        "#728A93"
+      ]
     },
     {
       "author": "Oppo",
@@ -158,7 +291,14 @@
       "name": "ColorOS 12",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Sep%2017/Real%20Me/ColorOS-12-Stock-Wallpaper-005-scaled-small.png",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Sep%2017/Real%20Me/ColorOS-12-Stock-Wallpaper-005-scaled.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#E6CFC4",
+        "#A8B6D3",
+        "#4D6896",
+        "#978599",
+        "#889DC4"
+      ]
     },
     {
       "author": "Oppo",
@@ -166,7 +306,14 @@
       "name": "ColorOS 12",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Sep%2017/Real%20Me/ColorOS-12-Stock-Wallpaper-004-scaled-small.png",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Sep%2017/Real%20Me/ColorOS-12-Stock-Wallpaper-004-scaled.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#E9EBEB",
+        "#AABACF",
+        "#8D97C8",
+        "#5472AC",
+        "#2E538F"
+      ]
     },
     {
       "author": "Oppo",
@@ -174,7 +321,14 @@
       "name": "ColorOS 12",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Sep%2017/Real%20Me/ColorOS-12-Stock-Wallpaper-003-scaled-small.png",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Sep%2017/Real%20Me/ColorOS-12-Stock-Wallpaper-003-scaled.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#C5D7DC",
+        "#99566A",
+        "#706A8F",
+        "#384E7A",
+        "#724C57"
+      ]
     },
     {
       "author": "Oppo",
@@ -182,7 +336,14 @@
       "name": "ColorOS 12",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Sep%2017/Real%20Me/ColorOS-12-Stock-Wallpaper-002-scaled-small.png",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Sep%2017/Real%20Me/ColorOS-12-Stock-Wallpaper-002-scaled.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#AEC7CF",
+        "#EEB8AD",
+        "#4A86AE",
+        "#B094A6",
+        "#707597"
+      ]
     },
     {
       "author": "Oppo",
@@ -190,7 +351,14 @@
       "name": "ColorOS 12",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Sep%2017/Real%20Me/ColorOS-12-Stock-Wallpaper-001-scaled-small.png",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Sep%2017/Real%20Me/ColorOS-12-Stock-Wallpaper-001-scaled.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#2E5477",
+        "#6FA8CB",
+        "#CFAC8E",
+        "#CA8C4D",
+        "#E5D7CF"
+      ]
     },
     {
       "author": "Oppo",
@@ -198,7 +366,14 @@
       "name": "Realme X50 Pro",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Realme/Dropbox/Realme%20X50%20Pro40991010100_resize_41.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Realme/Dropbox/Realme%20X50%20Pro40991010100.png?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#022C29",
+        "#D3D2D5",
+        "#06B2AA",
+        "#02948A",
+        "#01726B"
+      ]
     },
     {
       "author": "Oppo",
@@ -206,7 +381,14 @@
       "name": "Realme X50 Pro",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Realme/Dropbox/Realme%20X50%20Pro40951010100_resize_33.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Realme/Dropbox/Realme%20X50%20Pro40951010100.png?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#12161B",
+        "#2E4C55",
+        "#EF852F",
+        "#49382C",
+        "#706653"
+      ]
     },
     {
       "author": "Oppo",
@@ -214,7 +396,14 @@
       "name": "Realme X50 Pro",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Realme/Dropbox/Realme%20X50%20Pro40941010100_resize_10.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Realme/Dropbox/Realme%20X50%20Pro40941010100.png?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#0A3749",
+        "#135368",
+        "#4C7689",
+        "#7095A8",
+        "#041B28"
+      ]
     },
     {
       "author": "Oppo",
@@ -222,7 +411,14 @@
       "name": "Realme X50 Pro",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Realme/Dropbox/Realme%20X50%20Pro40911010100_resize_37.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Realme/Dropbox/Realme%20X50%20Pro40911010100.png?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#024F6B",
+        "#DCCBB0",
+        "#2D7890",
+        "#B4B19D",
+        "#6B989B"
+      ]
     },
     {
       "author": "Oppo",
@@ -230,7 +426,14 @@
       "name": "Realme X50 Pro",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Realme/Dropbox/Realme%20X50%20Pro40861010100_resize_78.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Realme/Dropbox/Realme%20X50%20Pro40861010100.png?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#092834",
+        "#08738B",
+        "#05556C",
+        "#4FB4C7",
+        "#1292A8"
+      ]
     },
     {
       "author": "Oppo",
@@ -238,7 +441,14 @@
       "name": "Realme X50 Pro",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Realme/Dropbox/Realme%20X50%20Pro40851010100_resize_88.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Realme/Dropbox/Realme%20X50%20Pro40851010100.png?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#0B0C0D",
+        "#CF8D31",
+        "#B77514",
+        "#25252A",
+        "#EFA54C"
+      ]
     },
     {
       "author": "Oppo",
@@ -246,7 +456,14 @@
       "name": "Realme X50 Pro",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Realme/Dropbox/Realme%20X50%20Pro40971010100_resize_47.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Realme/Dropbox/Realme%20X50%20Pro40971010100.png?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#3091CF",
+        "#70ABD4",
+        "#0D76C7",
+        "#ABB1DA",
+        "#5056B2"
+      ]
     },
     {
       "author": "Oppo",
@@ -254,7 +471,14 @@
       "name": "Realme X50 Pro",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Realme/Dropbox/Realme%20X50%20Pro40901010100_resize_83.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Realme/Dropbox/Realme%20X50%20Pro40901010100.png?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#AE150D",
+        "#034C6F",
+        "#CE0750",
+        "#D54D2A",
+        "#F56E73"
+      ]
     },
     {
       "author": "Oppo",
@@ -262,7 +486,14 @@
       "name": "Realme X2",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Realme/Dropbox/Realme%20X27971010100_resize_24.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Realme/Dropbox/Realme%20X27971010100.png?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#F5F9FE",
+        "#D5D8FD",
+        "#0F6FF0",
+        "#71D0F3",
+        "#2DB2F1"
+      ]
     },
     {
       "author": "Oppo",
@@ -270,7 +501,14 @@
       "name": "Realme X2",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Realme/Dropbox/Realme%20X27961010100_resize_13.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Realme/Dropbox/Realme%20X27961010100.png?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#F8FEFD",
+        "#1293CB",
+        "#2DD0D6",
+        "#6FEDEC",
+        "#4FB2CB"
+      ]
     },
     {
       "author": "Oppo",
@@ -278,7 +516,14 @@
       "name": "Realme 5 Pro",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Realme/Dropbox/Realme%205%20Pro32061010100_resize_22.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Realme/Dropbox/Realme%205%20Pro32061010100.png?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#0974CF",
+        "#08518E",
+        "#0CAFCB",
+        "#0D8E8F",
+        "#6EEFEF"
+      ]
     },
     {
       "author": "Oppo",
@@ -286,7 +531,14 @@
       "name": "Realme 5 Pro",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Realme/Dropbox/Realme%205%20Pro32051010100_resize_14.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Realme/Dropbox/Realme%205%20Pro32051010100.png?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#2E15B2",
+        "#6D2FEC",
+        "#4918D3",
+        "#8E4DF7",
+        "#75CCFB"
+      ]
     },
     {
       "author": "Oppo",
@@ -294,7 +546,14 @@
       "name": "Find X2 Pro Lamborghini Edition",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Oppo/Dropbox/20200712_103344_resize_2.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Oppo/Dropbox/20200712_103344.png?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#16110C",
+        "#6B4A35",
+        "#472D1B",
+        "#8F6C53",
+        "#A98870"
+      ]
     },
     {
       "author": "Oppo",
@@ -302,7 +561,14 @@
       "name": "OPPO Reno 4",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Oppo/Dropbox/3_resize_20.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Oppo/Dropbox/3.jpg?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#0693D2",
+        "#FA700A",
+        "#0974B3",
+        "#073357",
+        "#FC8F32"
+      ]
     },
     {
       "author": "Oppo",
@@ -310,7 +576,14 @@
       "name": "OPPO Reno 4",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Oppo/Dropbox/2_resize_55.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Oppo/Dropbox/2.jpg?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#A7E6DB",
+        "#31322F",
+        "#90B2AE",
+        "#0E1618",
+        "#778C8B"
+      ]
     },
     {
       "author": "Oppo",
@@ -318,7 +591,14 @@
       "name": "OPPO Reno 4",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Oppo/Dropbox/1_resize_39.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Oppo/Dropbox/1.jpg?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#96C994",
+        "#01AEED",
+        "#028ED0",
+        "#01314C",
+        "#0A704F"
+      ]
     },
     {
       "author": "Oppo",
@@ -326,7 +606,14 @@
       "name": "Ace 2",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Oppo/Dropbox/OPPO%20Ace%20243211010100_resize_37.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Oppo/Dropbox/OPPO%20Ace%20243211010100.png?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#094657",
+        "#4F7488",
+        "#2F2D2E",
+        "#728896",
+        "#93A7B5"
+      ]
     },
     {
       "author": "Oppo",
@@ -334,7 +621,14 @@
       "name": "Ace 2",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Oppo/Dropbox/OPPO%20Ace%20243241010100_resize_47.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Oppo/Dropbox/OPPO%20Ace%20243241010100.png?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#98A6CD",
+        "#556796",
+        "#7787B5",
+        "#39476E",
+        "#ACCDFB"
+      ]
     },
     {
       "author": "Oppo",
@@ -342,7 +636,14 @@
       "name": "Ace 2",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Oppo/Dropbox/OPPO%20Ace%20243231010100_resize_69.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Oppo/Dropbox/OPPO%20Ace%20243231010100.png?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#C8B7EA",
+        "#7367B2",
+        "#948ACF",
+        "#594B91",
+        "#3C3066"
+      ]
     },
     {
       "author": "Oppo",
@@ -350,7 +651,14 @@
       "name": "Ace 2",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Oppo/Dropbox/OPPO%20Ace%20243221010100_resize_81.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Oppo/Dropbox/OPPO%20Ace%20243221010100.png?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#B2CFEC",
+        "#6D8FB1",
+        "#90AFCF",
+        "#567294",
+        "#4A5278"
+      ]
     },
     {
       "author": "Oppo",
@@ -358,7 +666,14 @@
       "name": "Find X2 Pro",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Oppo/Dropbox/OPPO%20Find%20X2%20Pro42001010100_resize_26.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Oppo/Dropbox/OPPO%20Find%20X2%20Pro42001010100.png?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#E3736A",
+        "#B25333",
+        "#0D4F4D",
+        "#0B1333",
+        "#6F532A"
+      ]
     },
     {
       "author": "Oppo",
@@ -366,7 +681,14 @@
       "name": "Find X2 Pro",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Oppo/Dropbox/OPPO%20Find%20X2%20Pro42011010100_resize_21.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Oppo/Dropbox/OPPO%20Find%20X2%20Pro42011010100.png?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#122C51",
+        "#0A152E",
+        "#164976",
+        "#2E91AD",
+        "#1A6A94"
+      ]
     },
     {
       "author": "Oppo",
@@ -374,7 +696,14 @@
       "name": "Find X2 Pro",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Oppo/Dropbox/OPPO%20Find%20X2%20Pro41981010100_resize_48.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Oppo/Dropbox/OPPO%20Find%20X2%20Pro41981010100.png?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#2D2A31",
+        "#4C4852",
+        "#491B10",
+        "#6F352C",
+        "#6D6772"
+      ]
     },
     {
       "author": "Oppo",
@@ -382,7 +711,14 @@
       "name": "Find X2 Pro",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Oppo/Dropbox/OPPO%20Find%20X2%20Pro41991010100_resize_38.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Oppo/Dropbox/OPPO%20Find%20X2%20Pro41991010100.png?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#0C2F2E",
+        "#15504B",
+        "#91A956",
+        "#518D4D",
+        "#328F8A"
+      ]
     },
     {
       "author": "Oppo",
@@ -390,7 +726,14 @@
       "name": "Find X2 Pro",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Oppo/Dropbox/OPPO%20Find%20X2%20Pro41971010100_resize_64.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Oppo/Dropbox/OPPO%20Find%20X2%20Pro41971010100.png?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#03040D",
+        "#0E55CE",
+        "#092770",
+        "#0A3AAA",
+        "#1A8ADB"
+      ]
     },
     {
       "author": "Oppo",
@@ -398,7 +741,14 @@
       "name": "Reno 3 Pro",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Oppo/Dropbox/OPPO%20Reno%203%20Pro38541010100_resize_6.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Oppo/Dropbox/OPPO%20Reno%203%20Pro38541010100.png?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#E6E4DB",
+        "#AFCCB3",
+        "#53AC8C",
+        "#79CEAE",
+        "#BBD8E3"
+      ]
     },
     {
       "author": "Oppo",
@@ -406,7 +756,14 @@
       "name": "Reno 3 Pro",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Oppo/Dropbox/OPPO%20Reno%203%20Pro38571010100_resize_55.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Oppo/Dropbox/OPPO%20Reno%203%20Pro38571010100.png?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#2E91B7",
+        "#70B4CF",
+        "#8E0E32",
+        "#0C6FAD",
+        "#074E92"
+      ]
     },
     {
       "author": "Oppo",
@@ -414,7 +771,14 @@
       "name": "Reno 3 Pro",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Oppo/Dropbox/OPPO%20Reno%203%20Pro38561010100_resize_25.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Oppo/Dropbox/OPPO%20Reno%203%20Pro38561010100.png?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#50B0EF",
+        "#0690EF",
+        "#2894CF",
+        "#0A71CD",
+        "#8FCFF0"
+      ]
     },
     {
       "author": "Oppo",
@@ -422,7 +786,14 @@
       "name": "Reno 3 Pro",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Oppo/Dropbox/OPPO%20Reno%203%20Pro38551010100_resize_99.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Oppo/Dropbox/OPPO%20Reno%203%20Pro38551010100.png?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#7699B2",
+        "#CCE6F4",
+        "#91B7CF",
+        "#4E718D",
+        "#315071"
+      ]
     }
   ]
 }
