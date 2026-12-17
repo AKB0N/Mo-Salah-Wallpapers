@@ -1,770 +1,1456 @@
-﻿{  "Games":[
-  {
-    "author": "AKB0N",
-    "downloadCount": 0,
-    "name": "Jinx in Arcane:League of Legends",
-    "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/29%20nov%20(13)%20small.jpg",
-    "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/29%20nov%20(13).png",
-    "viewCount": 0
-  },
-  {
-    "author": "AKB0N",
-    "downloadCount": 0,
-    "name": "Cyberpunk 2077",
-    "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/29%20nov%20(11)%20small.jpg",
-    "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/29%20nov%20(11).png",
-    "viewCount": 0
-  },
-  {
-    "author": "AKB0N",
-    "downloadCount": 0,
-    "name": "The Card Game",
-    "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/29%20nov%20(5)%20small.jpg",
-    "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/29%20nov%20(5).png",
-    "viewCount": 0
-  },
-  {
-    "author": "AKB0N",
-    "downloadCount": 0,
-    "name": "PUBG",
-    "thumbUrl": "https://raw.githubusercontent.com/AKB0N/amoled_wallpapers/main/new%20(12)_resize_94.jpg",
-    "url": "https://raw.githubusercontent.com/AKB0N/amoled_wallpapers/main/new%20(12).jpg",
-    "viewCount": 0
-  },
-  {
-    "author": "AKB0N",
-    "downloadCount": 0,
-    "name": "God Of War",
-    "thumbUrl": "https://raw.githubusercontent.com/AKB0N/amoled_wallpapers/main/new%20(8)_resize_36.jpg",
-    "url": "https://raw.githubusercontent.com/AKB0N/amoled_wallpapers/main/new%20(8).jpg",
-    "viewCount": 0
-  },
-  {
-    "author": "AKB0N",
-    "downloadCount": 0,
-    "name": "Football",
-    "thumbUrl": "https://raw.githubusercontent.com/AKB0N/trending/main/trendnov%20(4).jpg",
-    "url": "https://raw.githubusercontent.com/AKB0N/trending/main/novori%20(4).jpg",
-    "viewCount": 0
-  },
-  {
-    "author": "AKB0N",
-    "downloadCount": 0,
-    "name": "Fortnite",
-    "thumbUrl": "https://raw.githubusercontent.com/AKB0N/trending/main/trendnov%20(12).jpg",
-    "url": "https://raw.githubusercontent.com/AKB0N/trending/main/novori%20(12).jpg",
-    "viewCount": 0
-  },
-  {
-    "author": "AKB0N",
-    "downloadCount": 0,
-    "name": "Freefire 9",
-    "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Oct%2029/Freefire%209-small.png",
-    "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Oct%2029/Freefire%209.jpg",
-    "viewCount": 0
-  },
-  {
-    "author": "AKB0N",
-    "downloadCount": 0,
-    "name": "Freefire 8",
-    "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Oct%2029/Freefire%208-small.png",
-    "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Oct%2029/Freefire%208.jpg",
-    "viewCount": 0
-  },
-  {
-    "author": "AKB0N",
-    "downloadCount": 0,
-    "name": "Freefire 7",
-    "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Oct%2029/Freefire%207-small.png",
-    "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Oct%2029/Freefire%207.jpg",
-    "viewCount": 0
-  },
-  {
-    "author": "AKB0N",
-    "downloadCount": 0,
-    "name": "Freefire 6",
-    "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Oct%2029/Freefire%206-small.png",
-    "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Oct%2029/Freefire%206.jpg",
-    "viewCount": 0
-  },
-  {
-    "author": "AKB0N",
-    "downloadCount": 0,
-    "name": "Freefire 5",
-    "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Oct%2029/Freefire%205-small.png",
-    "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Oct%2029/Freefire%205.jpg",
-    "viewCount": 0
-  },
-  {
-    "author": "AKB0N",
-    "downloadCount": 0,
-    "name": "Freefire 4",
-    "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Oct%2029/Freefire%204-small.png",
-    "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Oct%2029/Freefire%204.jpg",
-    "viewCount": 0
-  },
-  {
-    "author": "AKB0N",
-    "downloadCount": 0,
-    "name": "Freefire 3",
-    "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Oct%2029/Freefire%203-small.png",
-    "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Oct%2029/Freefire%203.jpg",
-    "viewCount": 0
-  },
-  {
-    "author": "AKB0N",
-    "downloadCount": 0,
-    "name": "Freefire 2",
-    "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Oct%2029/Freefire%202-small.png",
-    "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Oct%2029/Freefire%202.jpg",
-    "viewCount": 0
-  },
-  {
-    "author": "AKB0N",
-    "downloadCount": 0,
-    "name": "Freefire 1",
-    "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Oct%2029/Freefire%201-small.png",
-    "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Oct%2029/Freefire%201.jpg",
-    "viewCount": 0
-  },
-  {
-    "author": "AKB0N",
-    "downloadCount": 0,
-    "name": "Warface",
-    "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Oct%2014/warface-breakout-cold-sun-2022-sg-1080x2160-small.png",
-    "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Oct%2014/warface-breakout-cold-sun-2022-sg-1080x2160.jpg",
-    "viewCount": 0
-  },
-  {
-    "author": "AKB0N",
-    "downloadCount": 0,
-    "name": "Spiderman",
-    "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Oct%2014/spiderman-miles-morales-latest-art-vz-1080x2160-small.png",
-    "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Oct%2014/spiderman-miles-morales-latest-art-vz-1080x2160.jpg",
-    "viewCount": 0
-  },
-  {
-    "author": "AKB0N",
-    "downloadCount": 0,
-    "name": "Spiderman",
-    "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Oct%2014/spider-man-2-8k-s0-1080x2160-small.png",
-    "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Oct%2014/spider-man-2-8k-s0-1080x2160.jpg",
-    "viewCount": 0
-  },
-  {
-    "author": "Bufyy",
-    "downloadCount": 0,
-    "name": "Sonic",
-    "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Oct%2014/sonic-wj-1080x2160-small.png",
-    "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Oct%2014/sonic-wj-1080x2160.jpg",
-    "viewCount": 0
-  },
-  {
-    "author": "AKB0N",
-    "downloadCount": 0,
-    "name": "God Of War",
-    "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Oct%2014/god-of-war-ragnarok-46-1080x2160-small.png",
-    "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Oct%2014/god-of-war-ragnarok-46-1080x2160.jpg",
-    "viewCount": 0
-  },
-  {
-    "author": "AKB0N",
-    "downloadCount": 0,
-    "name": "Cyberpunk",
-    "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Oct%2014/cyberpunk-2077-pinup-girl-5k-70-1080x2160-small.png",
-    "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Oct%2014/cyberpunk-2077-pinup-girl-5k-70-1080x2160.jpg",
-    "viewCount": 0
-  },
-  {
-    "author": "AKB0N",
-    "downloadCount": 0,
-    "name": "Cod BlackOps",
-    "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Oct%2014/call-of-duty-black-ops-cold-war-and-warzone-sk-1080x2160-small.png",
-    "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Oct%2014/call-of-duty-black-ops-cold-war-and-warzone-sk-1080x2160.jpg",
-    "viewCount": 0
-  },
-  {
-    "author": "AKB0N",
-    "downloadCount": 0,
-    "name": "BlackOps",
-    "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Oct%2014/black-ops-cold-war-5k-8g-1080x2160-small.png",
-    "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Oct%2014/black-ops-cold-war-5k-8g-1080x2160.jpg",
-    "viewCount": 0
-  },
-  {
-    "author": "AKB0N",
-    "downloadCount": 0,
-    "name": "Aloy and tallneck",
-    "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Oct%2014/aloy-and-tallneck-horizon-zero-dawn-4k-62-1080x2280-small.png",
-    "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Oct%2014/aloy-and-tallneck-horizon-zero-dawn-4k-62-1080x2280.jpg",
-    "viewCount": 0
-  },
-  {
-    "author": "AKB0N",
-    "downloadCount": 0,
-    "name": "COD Vanguard",
-    "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Newest/r%20%20(2).jpg",
-    "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Newest/2.jpg",
-    "viewCount": 0
-  },
-  {
-    "author": "Games",
-    "downloadCount": 0,
-    "name": "PUBG",
-    "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/PUBG-Smartphones-Wallpaper-24-1080x2160_resize_22.jpg?dl=0",
-    "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/PUBG-Smartphones-Wallpaper-24-1080x2160.jpg?dl=0",
-    "viewCount": 0
-  },
-  {
-    "author": "Games",
-    "downloadCount": 0,
-    "name": "PUBG",
-    "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/PUBG-Phone-Wallpaper-47-1080x2340_resize_85.jpg?dl=0",
-    "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/PUBG-Phone-Wallpaper-47-1080x2340.jpg?dl=0",
-    "viewCount": 0
-  },
-  {
-    "author": "Games",
-    "downloadCount": 0,
-    "name": "PUBG",
-    "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/PUBG-Phone-Wallpaper-31-1080x2340_resize_22.jpg?dl=0",
-    "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/PUBG-Phone-Wallpaper-31-1080x2340.jpg?dl=0",
-    "viewCount": 0
-  },
-  {
-    "author": "Games",
-    "downloadCount": 0,
-    "name": "PUBG",
-    "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/PUBG-Phone-Wallpaper-27-1080x2340_resize_84.jpg?dl=0",
-    "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/PUBG-Phone-Wallpaper-27-1080x2340.jpg?dl=0",
-    "viewCount": 0
-  },
-  {
-    "author": "Games",
-    "downloadCount": 0,
-    "name": "PUBG",
-    "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/PUBG-Phone-Wallpaper-19-1080x2340_resize_48.jpg?dl=0",
-    "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/PUBG-Phone-Wallpaper-19-1080x2340.jpg?dl=0",
-    "viewCount": 0
-  },
-  {
-    "author": "Games",
-    "downloadCount": 0,
-    "name": "PUBG",
-    "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/PUBG-Phone-Wallpaper-17-1080x2340_resize_0.jpg?dl=0",
-    "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/PUBG-Phone-Wallpaper-17-1080x2340.jpg?dl=0",
-    "viewCount": 0
-  },
-  {
-    "author": "Games",
-    "downloadCount": 0,
-    "name": "PUBG",
-    "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/PUBG-Phone-Wallpaper-14-1080x2340_resize_35.jpg?dl=0",
-    "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/PUBG-Phone-Wallpaper-14-1080x2340.jpg?dl=0",
-    "viewCount": 0
-  },
-  {
-    "author": "Games",
-    "downloadCount": 0,
-    "name": "PUBG",
-    "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/PUBG-Phone-Wallpaper-13-1080x2340.jpg?dl=0",
-    "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/PUBG-Phone-Wallpaper-13-1080x2340.jpg?dl=0",
-    "viewCount": 0
-  },
-  {
-    "author": "Games",
-    "downloadCount": 0,
-    "name": "PUBG",
-    "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/PUBG-Phone-Wallpaper-09-1080x2340_resize_69.jpg?dl=0",
-    "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/PUBG-Phone-Wallpaper-09-1080x2340.jpg?dl=0",
-    "viewCount": 0
-  },
-  {
-    "author": "Games",
-    "downloadCount": 0,
-    "name": "PUBG",
-    "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/PUBG-Phone-Wallpaper-07-1080x2340_resize_46.jpg?dl=0",
-    "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/PUBG-Phone-Wallpaper-07-1080x2340.jpg?dl=0",
-    "viewCount": 0
-  },
-  {
-    "author": "Games",
-    "downloadCount": 0,
-    "name": "PUBG",
-    "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/PUBG-Phone-Wallpaper-06-1080x2340_resize_9.jpg?dl=0",
-    "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/PUBG-Phone-Wallpaper-06-1080x2340.jpg?dl=0",
-    "viewCount": 0
-  },
-  {
-    "author": "Games",
-    "downloadCount": 0,
-    "name": "PUBG",
-    "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/PUBG-Phone-Wallpaper-02-1080x2340_resize_68.jpg?dl=0",
-    "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/PUBG-Phone-Wallpaper-02-1080x2340.jpg?dl=0",
-    "viewCount": 0
-  },
-  {
-    "author": "Games",
-    "downloadCount": 0,
-    "name": "PUBG",
-    "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/PUBG-Phone-Wallpaper-01-1080x2340_resize_25.jpg?dl=0",
-    "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/PUBG-Phone-Wallpaper-01-1080x2340.jpg?dl=0",
-    "viewCount": 0
-  },
-  {
-    "author": "Games",
-    "downloadCount": 0,
-    "name": "PUBG",
-    "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/orsrc52424_resize_95.jpg?dl=0",
-    "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/orsrc52424.jpg?dl=0",
-    "viewCount": 0
-  },
-  {
-    "author": "Games",
-    "downloadCount": 0,
-    "name": "PUBG",
-    "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/orsrc51071_resize_78.jpg?dl=0",
-    "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/orsrc51071.jpg?dl=0",
-    "viewCount": 0
-  },
-  {
-    "author": "Games",
-    "downloadCount": 0,
-    "name": "PUBG",
-    "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/orsrc51067_resize_79.jpg?dl=0",
-    "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/orsrc51067.jpg?dl=0",
-    "viewCount": 0
-  },
-  {
-    "author": "Games",
-    "downloadCount": 0,
-    "name": "PUBG",
-    "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/orsrc51063_resize_67.jpg?dl=0",
-    "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/orsrc51063.jpg?dl=0",
-    "viewCount": 0
-  },
-  {
-    "author": "Games",
-    "downloadCount": 0,
-    "name": "PUBG",
-    "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/orsrc51062_resize_29.jpg?dl=0",
-    "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/orsrc51062.jpg?dl=0",
-    "viewCount": 0
-  },
-  {
-    "author": "Games",
-    "downloadCount": 0,
-    "name": "PUBG",
-    "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/orsrc51059_resize_0.jpg?dl=0",
-    "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/orsrc51059.jpg?dl=0",
-    "viewCount": 0
-  },
-  {
-    "author": "Games",
-    "downloadCount": 0,
-    "name": "PUBG",
-    "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/orsrc51055_resize_20.jpg?dl=0",
-    "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/orsrc51055.jpg?dl=0",
-    "viewCount": 0
-  },
-  {
-    "author": "Games",
-    "downloadCount": 0,
-    "name": "PUBG",
-    "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/orsrc51054_resize_80.jpg?dl=0",
-    "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/orsrc51054.jpg?dl=0",
-    "viewCount": 0
-  },
-  {
-    "author": "Games",
-    "downloadCount": 0,
-    "name": "PUBG",
-    "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/orsrc51036_resize_10.jpg?dl=0",
-    "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/orsrc51036.jpg?dl=0",
-    "viewCount": 0
-  },
-  {
-    "author": "Games",
-    "downloadCount": 0,
-    "name": "PUBG",
-    "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/IMG_20200613_120132_resize_75.jpg?dl=0",
-    "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/IMG_20200613_120132.jpg?dl=0",
-    "viewCount": 0
-  },
-  {
-    "author": "Games",
-    "downloadCount": 0,
-    "name": "PUBG",
-    "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/IMG_20200613_111801_resize_97.jpg?dl=0",
-    "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/IMG_20200613_111801.jpg?dl=0",
-    "viewCount": 0
-  },
-  {
-    "author": "Games",
-    "downloadCount": 0,
-    "name": "PUBG",
-    "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/IMG_20200613_111711_resize_91.jpg?dl=0",
-    "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/IMG_20200613_111711.jpg?dl=0",
-    "viewCount": 0
-  },
-  {
-    "author": "Games",
-    "downloadCount": 0,
-    "name": "PUBG",
-    "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/IMG_20200613_111655_resize_54.jpg?dl=0",
-    "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/IMG_20200613_111655.jpg?dl=0",
-    "viewCount": 0
-  },
-  {
-    "author": "Games",
-    "downloadCount": 0,
-    "name": "PUBG",
-    "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/IMG_20200613_111641_resize_39.jpg?dl=0",
-    "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/IMG_20200613_111641.jpg?dl=0",
-    "viewCount": 0
-  },
-  {
-    "author": "Games",
-    "downloadCount": 0,
-    "name": "PUBG",
-    "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/IMG_20200613_111627_resize_12.jpg?dl=0",
-    "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/IMG_20200613_111627.jpg?dl=0",
-    "viewCount": 0
-  },
-  {
-    "author": "Games",
-    "downloadCount": 0,
-    "name": "PUBG",
-    "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/IMG_20200613_111609_resize_86.jpg?dl=0",
-    "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/IMG_20200613_111609.jpg?dl=0",
-    "viewCount": 0
-  },
-  {
-    "author": "Games",
-    "downloadCount": 0,
-    "name": "PUBG",
-    "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/IMG_20200613_111555_resize_46.jpg?dl=0",
-    "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/IMG_20200613_111555.jpg?dl=0",
-    "viewCount": 0
-  },
-  {
-    "author": "Games",
-    "downloadCount": 0,
-    "name": "PUBG",
-    "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/IMG_20200613_111533_resize_10.jpg?dl=0",
-    "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/IMG_20200613_111533.jpg?dl=0",
-    "viewCount": 0
-  },
-  {
-    "author": "Games",
-    "downloadCount": 0,
-    "name": "PUBG",
-    "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/deb37d72a1115b4184bbb90a2b65d4e7_resize_98.jpg?dl=0",
-    "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/deb37d72a1115b4184bbb90a2b65d4e7.jpg?dl=0",
-    "viewCount": 0
-  },
-  {
-    "author": "Games",
-    "downloadCount": 0,
-    "name": "PUBG",
-    "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/a364a738ec490379e5c785cbe8bd26c7_resize_23.jpg?dl=0",
-    "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/a364a738ec490379e5c785cbe8bd26c7.jpg?dl=0",
-    "viewCount": 0
-  },
-  {
-    "author": "Games",
-    "downloadCount": 0,
-    "name": "PUBG",
-    "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/a3ee4cdffbb969dc0bed14d266e21755_resize_61.jpg?dl=0",
-    "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/a3ee4cdffbb969dc0bed14d266e21755.jpg?dl=0",
-    "viewCount": 0
-  },
-  {
-    "author": "Games",
-    "downloadCount": 0,
-    "name": "PUBG",
-    "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/PUBG-Smartphones-Wallpaper-08-1080x2160_resize_96.jpg?dl=0",
-    "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/PUBG-Smartphones-Wallpaper-08-1080x2160.jpg?dl=0",
-    "viewCount": 0
-  },
-  {
-    "author": "Games",
-    "downloadCount": 0,
-    "name": "PUBG",
-    "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/20200617_153901_resize_97.jpg?dl=0",
-    "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/20200617_153901.jpg?dl=0",
-    "viewCount": 0
-  },
-  {
-    "author": "Games",
-    "downloadCount": 0,
-    "name": "PUBG",
-    "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/20200617_153852_resize_39.jpg?dl=0",
-    "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/20200617_153852.jpg?dl=0",
-    "viewCount": 0
-  },
-  {
-    "author": "Games",
-    "downloadCount": 0,
-    "name": "PUBG",
-    "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/94c929511817823b9b2e65bd7b8e8296_resize_71.jpg?dl=0",
-    "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/94c929511817823b9b2e65bd7b8e8296.jpg?dl=0",
-    "viewCount": 0
-  },
-  {
-    "author": "Games",
-    "downloadCount": 0,
-    "name": "PUBG",
-    "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/46d242e71d58e4e4e9c78585b447e10f_resize_96.jpg?dl=0",
-    "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/46d242e71d58e4e4e9c78585b447e10f.jpg?dl=0",
-    "viewCount": 0
-  },
-  {
-    "author": "Games",
-    "downloadCount": 0,
-    "name": "PUBG",
-    "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/33d89c98a7f464cbf0fd1852b9ca32d1_resize_23.jpg?dl=0",
-    "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/33d89c98a7f464cbf0fd1852b9ca32d1.jpg?dl=0",
-    "viewCount": 0
-  },
-  {
-    "author": "Games",
-    "downloadCount": 0,
-    "name": "PUBG",
-    "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/7f00755d6b7cbfd9aa0397828610c64d_resize_30.jpg?dl=0",
-    "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/7f00755d6b7cbfd9aa0397828610c64d.jpg?dl=0",
-    "viewCount": 0
-  },
-  {
-    "author": "Games",
-    "downloadCount": 0,
-    "name": "PUBG",
-    "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/2c1b10223b555141522b065b986c9aef_resize_75.jpg?dl=0",
-    "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/2c1b10223b555141522b065b986c9aef.jpg?dl=0",
-    "viewCount": 0
-  },
-  {
-    "author": "Games",
-    "downloadCount": 0,
-    "name": "PUBG",
-    "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/11b0acf7f8d280a4ef374a84e477dc0e_resize_97.jpg?dl=0",
-    "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/11b0acf7f8d280a4ef374a84e477dc0e.jpg?dl=0",
-    "viewCount": 0
-  },
-  {
-    "author": "Tencent",
-    "downloadCount": 0,
-    "name": "Call Of Duty 07",
-    "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/Call%20Of%20Duty%2007_resize_25.jpg?dl=0",
-    "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/call-of-duty-mobile-50-1440x2560.jpg?dl=0",
-    "viewCount": 0
-  },
-  {
-    "author": "Tencent",
-    "downloadCount": 0,
-    "name": "Call Of Duty 06",
-    "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/Call%20Of%20Duty%2006_resize_50.jpg?dl=0",
-    "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/call-of-duty-mobile-4k-2019-he-1440x2560.jpg?dl=0",
-    "viewCount": 0
-  },
-  {
-    "author": "Tencent",
-    "downloadCount": 0,
-    "name": "Call Of Duty 05",
-    "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/Call%20Of%20Duty%2005_resize_30.jpg?dl=0",
-    "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/call-of-duty-mobile-4k-game-2b-1440x2560.jpg?dl=0",
-    "viewCount": 0
-  },
-  {
-    "author": "Tencent",
-    "downloadCount": 0,
-    "name": "Call Of Duty 04",
-    "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/Call%20Of%20Duty%2004_resize_51.jpg?dl=0",
-    "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/call-of-duty-mobile-season-5-u1-1440x2560.jpg?dl=0",
-    "viewCount": 0
-  },
-  {
-    "author": "Tencent",
-    "downloadCount": 0,
-    "name": "Call Of Duty 03",
-    "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/Call%20Of%20Duty%2003_resize_53.jpg?dl=0",
-    "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/call-of-duty-mobile-season-6-d4-1440x2560.jpg?dl=0",
-    "viewCount": 0
-  },
-  {
-    "author": "Tencent",
-    "downloadCount": 0,
-    "name": "Call Of Duty 02",
-    "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/Call%20Of%20Duty%2002_resize_44.jpg?dl=0",
-    "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/call-of-duty-mobile-4k-u2-1440x2560.jpg?dl=0",
-    "viewCount": 0
-  },
-  {
-    "author": "Tencent",
-    "downloadCount": 0,
-    "name": "Call Of Duty 01",
-    "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/Call%20Of%20Duty%2001_resize_20.jpg?dl=0",
-    "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/call-of-duty-mobile-4k-new-dd-1440x2560.jpg?dl=0",
-    "viewCount": 0
-  },
-  {
-    "author": "Fortnight",
-    "downloadCount": 0,
-    "name": "Fortnight 10",
-    "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/Fortnight%2010_resize_90.jpg?dl=0",
-    "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/862529.png?dl=0",
-    "viewCount": 0
-  },
-  {
-    "author": "Fortnight",
-    "downloadCount": 0,
-    "name": "Fortnight 09",
-    "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/Fortnight%2009_resize_23.jpg?dl=0",
-    "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/862089.jpg?dl=0",
-    "viewCount": 0
-  },
-  {
-    "author": "Fortnight",
-    "downloadCount": 0,
-    "name": "Fortnight 08",
-    "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/Fortnight%2008_resize_65.jpg?dl=0",
-    "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/857871.jpg?dl=0",
-    "viewCount": 0
-  },
-  {
-    "author": "Fortnight",
-    "downloadCount": 0,
-    "name": "Fortnight 07",
-    "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/Fortnight%2007_resize_80.jpg?dl=0",
-    "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/856854.jpg?dl=0",
-    "viewCount": 0
-  },
-  {
-    "author": "Fortnight",
-    "downloadCount": 0,
-    "name": "Fortnight 06",
-    "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/Fortnight%2006_resize_83.jpg?dl=0",
-    "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/846699.png?dl=0",
-    "viewCount": 0
-  },
-  {
-    "author": "Fortnight",
-    "downloadCount": 0,
-    "name": "Fortnight 05",
-    "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/Fortnight%2005_resize_89.jpg?dl=0",
-    "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/771071.jpg?dl=0",
-    "viewCount": 0
-  },
-  {
-    "author": "Fortnight",
-    "downloadCount": 0,
-    "name": "Fortnight 04",
-    "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/Fortnight%2004_resize_85.jpg?dl=0",
-    "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/770533.png?dl=0",
-    "viewCount": 0
-  },
-  {
-    "author": "Fortnight",
-    "downloadCount": 0,
-    "name": "Fortnight 03",
-    "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/Fortnight%2003_resize_14.jpg?dl=0",
-    "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/814647.png?dl=0",
-    "viewCount": 0
-  },
-  {
-    "author": "Fortnight",
-    "downloadCount": 0,
-    "name": "Fortnight 02",
-    "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/Fortnight%2002_resize_26.jpg?dl=0",
-    "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/830133.png?dl=0",
-    "viewCount": 0
-  },
-  {
-    "author": "Fortnight",
-    "downloadCount": 0,
-    "name": "Fortnight 01",
-    "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/Fortnight%2001_resize_26.jpg?dl=0",
-    "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/863139.jpg?dl=0",
-    "viewCount": 0
-  },
-  {
-    "author": "Ubisoft",
-    "downloadCount": 0,
-    "name": "Assassin's creed 10",
-    "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/Assassin%27s%20creed%2010_resize_85.jpg?dl=0",
-    "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/ac_syndicate-wallpaper-2560x1600.jpg?dl=0",
-    "viewCount": 0
-  },
-  {
-    "author": "Ubisoft",
-    "downloadCount": 0,
-    "name": "Assassin's creed 09",
-    "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/Assassin%27s%20creed%2009_resize_42.jpg?dl=0",
-    "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/assassins_creed_odyssey-wallpaper-2560x1080.jpg?dl=0",
-    "viewCount": 0
-  },
-  {
-    "author": "Ubisoft",
-    "downloadCount": 0,
-    "name": "Assassin's creed 08",
-    "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/Assassin%27s%20creed%2008_resize_92.jpg?dl=0",
-    "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/assassins_creed_revelations_ezio-wallpaper-1440x900.jpg?dl=0",
-    "viewCount": 0
-  },
-  {
-    "author": "Ubisoft",
-    "downloadCount": 0,
-    "name": "Assassin's creed 07",
-    "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/Assassin%27s%20creed%2007_resize_50.jpg?dl=0",
-    "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/assassins_creed_rogue-wallpaper-1366x768.jpg?dl=0",
-    "viewCount": 0
-  },
-  {
-    "author": "Ubisoft",
-    "downloadCount": 0,
-    "name": "Assassin's creed 06",
-    "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/Assassin%27s%20creed%2006_resize_12.jpg?dl=0",
-    "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/assassins_creed_syndicate_4-wallpaper-1280x720.jpg?dl=0",
-    "viewCount": 0
-  },
-  {
-    "author": "Ubisoft",
-    "downloadCount": 0,
-    "name": "Assassin's creed 05",
-    "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/Assassin%27s%20creed%2005_resize_65.jpg?dl=0",
-    "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/assassins_creed_unity_arno-wallpaper-3840x1600.jpg?dl=0",
-    "viewCount": 0
-  },
-  {
-    "author": "Ubisoft",
-    "downloadCount": 0,
-    "name": "Assassin's creed 04",
-    "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/Assassin%27s%20creed%2004_resize_22.jpg?dl=0",
-    "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/assassins_creed_valhalla_5-wallpaper-2560x1600.jpg?dl=0",
-    "viewCount": 0
-  },
-  {
-    "author": "Ubisoft",
-    "downloadCount": 0,
-    "name": "Assassin's creed 03",
-    "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/Assassin%27s%20creed%2003_resize_89.jpg?dl=0",
-    "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/assassins_creed_valhalla_8-wallpaper-1366x768.jpg?dl=0",
-    "viewCount": 0
-  },
-  {
-    "author": "Ubisoft",
-    "downloadCount": 0,
-    "name": "Assassin's creed 02",
-    "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/Assassin%27s%20creed%2002_resize_40.jpg?dl=0",
-    "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/jacob_frye_assassins_creed_syndicate_game_2015-wallpaper-2560x1600.jpg?dl=0",
-    "viewCount": 0
-  },
-  {
-    "author": "Ubisoft",
-    "downloadCount": 0,
-    "name": "Assassin's creed 01",
-    "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/Assassin%27s%20creed%2001_resize_96.jpg?dl=0",
-    "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/masyaf_discovery___assassins_creed_revelations-wallpaper-2880x1620.jpg?dl=0",
-    "viewCount": 0
-  }
-]}
+{
+  "Games": [
+    {
+      "author": "AKB0N",
+      "downloadCount": 0,
+      "name": "Jinx in Arcane:League of Legends",
+      "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/29%20nov%20(13)%20small.jpg",
+      "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/29%20nov%20(13).png",
+      "viewCount": 0,
+      "colors": [
+        "#11182D",
+        "#D4AFA9",
+        "#F4CDC6",
+        "#2E364D",
+        "#B6928E"
+      ]
+    },
+    {
+      "author": "AKB0N",
+      "downloadCount": 0,
+      "name": "Cyberpunk 2077",
+      "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/29%20nov%20(11)%20small.jpg",
+      "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/29%20nov%20(11).png",
+      "viewCount": 0,
+      "colors": [
+        "#2A2D32",
+        "#304951",
+        "#0F1114",
+        "#196E8E",
+        "#318EAF"
+      ]
+    },
+    {
+      "author": "AKB0N",
+      "downloadCount": 0,
+      "name": "The Card Game",
+      "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/29%20nov%20(5)%20small.jpg",
+      "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/29%20nov%20(5).png",
+      "viewCount": 0,
+      "colors": [
+        "#090607",
+        "#4C3117",
+        "#8A3212",
+        "#675523",
+        "#F68E0F"
+      ],
+      "amoled": true
+    },
+    {
+      "author": "AKB0N",
+      "downloadCount": 0,
+      "name": "PUBG",
+      "thumbUrl": "https://raw.githubusercontent.com/AKB0N/amoled_wallpapers/main/new%20(12)_resize_94.jpg",
+      "url": "https://raw.githubusercontent.com/AKB0N/amoled_wallpapers/main/new%20(12).jpg",
+      "viewCount": 0,
+      "colors": [
+        "#0B0710",
+        "#504C6B",
+        "#353356",
+        "#2B182E",
+        "#FAF4B4"
+      ]
+    },
+    {
+      "author": "AKB0N",
+      "downloadCount": 0,
+      "name": "God Of War",
+      "thumbUrl": "https://raw.githubusercontent.com/AKB0N/amoled_wallpapers/main/new%20(8)_resize_36.jpg",
+      "url": "https://raw.githubusercontent.com/AKB0N/amoled_wallpapers/main/new%20(8).jpg",
+      "viewCount": 0,
+      "colors": [
+        "#0A0A14",
+        "#12264F",
+        "#2F4B8A",
+        "#4E0C11",
+        "#901016"
+      ]
+    },
+    {
+      "author": "AKB0N",
+      "downloadCount": 0,
+      "name": "Football",
+      "thumbUrl": "https://raw.githubusercontent.com/AKB0N/trending/main/trendnov%20(4).jpg",
+      "url": "https://raw.githubusercontent.com/AKB0N/trending/main/novori%20(4).jpg",
+      "viewCount": 0,
+      "colors": [
+        "#007C1C",
+        "#22B255",
+        "#48B269",
+        "#C9EBD2",
+        "#F2F8F4"
+      ]
+    },
+    {
+      "author": "AKB0N",
+      "downloadCount": 0,
+      "name": "Fortnite",
+      "thumbUrl": "https://raw.githubusercontent.com/AKB0N/trending/main/trendnov%20(12).jpg",
+      "url": "https://raw.githubusercontent.com/AKB0N/trending/main/novori%20(12).jpg",
+      "viewCount": 0,
+      "colors": [
+        "#9005F8",
+        "#5406D8",
+        "#EE0DB0",
+        "#CC06F2",
+        "#F41E53"
+      ]
+    },
+    {
+      "author": "AKB0N",
+      "downloadCount": 0,
+      "name": "Freefire 9",
+      "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Oct%2029/Freefire%209-small.png",
+      "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Oct%2029/Freefire%209.jpg",
+      "viewCount": 0,
+      "colors": [
+        "#2E2C33",
+        "#101111",
+        "#4A504D",
+        "#53B486",
+        "#104938"
+      ]
+    },
+    {
+      "author": "AKB0N",
+      "downloadCount": 0,
+      "name": "Freefire 8",
+      "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Oct%2029/Freefire%208-small.png",
+      "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Oct%2029/Freefire%208.jpg",
+      "viewCount": 0,
+      "colors": [
+        "#2C172F",
+        "#4C324F",
+        "#726D8E",
+        "#6E526E",
+        "#9190AC"
+      ]
+    },
+    {
+      "author": "AKB0N",
+      "downloadCount": 0,
+      "name": "Freefire 7",
+      "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Oct%2029/Freefire%207-small.png",
+      "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Oct%2029/Freefire%207.jpg",
+      "viewCount": 0,
+      "colors": [
+        "#0A0413",
+        "#D1C8D3",
+        "#AD95AD",
+        "#90758B",
+        "#71556E"
+      ]
+    },
+    {
+      "author": "AKB0N",
+      "downloadCount": 0,
+      "name": "Freefire 6",
+      "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Oct%2029/Freefire%206-small.png",
+      "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Oct%2029/Freefire%206.jpg",
+      "viewCount": 0,
+      "colors": [
+        "#090811",
+        "#122E4F",
+        "#55548F",
+        "#184D6E",
+        "#3768AD"
+      ]
+    },
+    {
+      "author": "AKB0N",
+      "downloadCount": 0,
+      "name": "Freefire 5",
+      "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Oct%2029/Freefire%205-small.png",
+      "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Oct%2029/Freefire%205.jpg",
+      "viewCount": 0,
+      "colors": [
+        "#090F13",
+        "#2C2E31",
+        "#4A4D50",
+        "#6C7172",
+        "#8D9090"
+      ]
+    },
+    {
+      "author": "AKB0N",
+      "downloadCount": 0,
+      "name": "Freefire 4",
+      "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Oct%2029/Freefire%204-small.png",
+      "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Oct%2029/Freefire%204.jpg",
+      "viewCount": 0,
+      "colors": [
+        "#131231",
+        "#304A91",
+        "#1B2E6E",
+        "#4E66B7",
+        "#718DD7"
+      ]
+    },
+    {
+      "author": "AKB0N",
+      "downloadCount": 0,
+      "name": "Freefire 3",
+      "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Oct%2029/Freefire%203-small.png",
+      "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Oct%2029/Freefire%203.jpg",
+      "viewCount": 0,
+      "colors": [
+        "#302D6D",
+        "#131331",
+        "#588EB1",
+        "#4B6E93",
+        "#4B5170"
+      ]
+    },
+    {
+      "author": "AKB0N",
+      "downloadCount": 0,
+      "name": "Freefire 2",
+      "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Oct%2029/Freefire%202-small.png",
+      "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Oct%2029/Freefire%202.jpg",
+      "viewCount": 0,
+      "colors": [
+        "#0C1632",
+        "#2C354C",
+        "#72B9CA",
+        "#2E506E",
+        "#5092AC"
+      ]
+    },
+    {
+      "author": "AKB0N",
+      "downloadCount": 0,
+      "name": "Freefire 1",
+      "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Oct%2029/Freefire%201-small.png",
+      "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Oct%2029/Freefire%201.jpg",
+      "viewCount": 0,
+      "colors": [
+        "#6D4E4C",
+        "#4E3334",
+        "#D6D2D2",
+        "#8F736D",
+        "#D0B6AE"
+      ]
+    },
+    {
+      "author": "AKB0N",
+      "downloadCount": 0,
+      "name": "Warface",
+      "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Oct%2014/warface-breakout-cold-sun-2022-sg-1080x2160-small.png",
+      "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Oct%2014/warface-breakout-cold-sun-2022-sg-1080x2160.jpg",
+      "viewCount": 0,
+      "colors": [
+        "#E6ECEE",
+        "#96A9B5",
+        "#738795",
+        "#4A5768",
+        "#B6C7CF"
+      ]
+    },
+    {
+      "author": "AKB0N",
+      "downloadCount": 0,
+      "name": "Spiderman",
+      "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Oct%2014/spiderman-miles-morales-latest-art-vz-1080x2160-small.png",
+      "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Oct%2014/spiderman-miles-morales-latest-art-vz-1080x2160.jpg",
+      "viewCount": 0,
+      "colors": [
+        "#7109AC",
+        "#4D086F",
+        "#D6FDFE",
+        "#F24FF9",
+        "#AE12D0"
+      ]
+    },
+    {
+      "author": "AKB0N",
+      "downloadCount": 0,
+      "name": "Spiderman",
+      "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Oct%2014/spider-man-2-8k-s0-1080x2160-small.png",
+      "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Oct%2014/spider-man-2-8k-s0-1080x2160.jpg",
+      "viewCount": 0,
+      "colors": [
+        "#31334C",
+        "#09050D",
+        "#94ADB2",
+        "#566A71",
+        "#728A91"
+      ]
+    },
+    {
+      "author": "Bufyy",
+      "downloadCount": 0,
+      "name": "Sonic",
+      "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Oct%2014/sonic-wj-1080x2160-small.png",
+      "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Oct%2014/sonic-wj-1080x2160.jpg",
+      "viewCount": 0,
+      "colors": [
+        "#07090A",
+        "#2D2D2A",
+        "#2D508F",
+        "#192B4F",
+        "#514439"
+      ]
+    },
+    {
+      "author": "AKB0N",
+      "downloadCount": 0,
+      "name": "God Of War",
+      "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Oct%2014/god-of-war-ragnarok-46-1080x2160-small.png",
+      "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Oct%2014/god-of-war-ragnarok-46-1080x2160.jpg",
+      "viewCount": 0,
+      "colors": [
+        "#AEC8EA",
+        "#93B0D1",
+        "#12100E",
+        "#2E2D2F",
+        "#7590B0"
+      ]
+    },
+    {
+      "author": "AKB0N",
+      "downloadCount": 0,
+      "name": "Cyberpunk",
+      "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Oct%2014/cyberpunk-2077-pinup-girl-5k-70-1080x2160-small.png",
+      "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Oct%2014/cyberpunk-2077-pinup-girl-5k-70-1080x2160.jpg",
+      "viewCount": 0,
+      "colors": [
+        "#09060F",
+        "#2F324F",
+        "#8B53D8",
+        "#AF6CE7",
+        "#6B38C9"
+      ]
+    },
+    {
+      "author": "AKB0N",
+      "downloadCount": 0,
+      "name": "Cod BlackOps",
+      "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Oct%2014/call-of-duty-black-ops-cold-war-and-warzone-sk-1080x2160-small.png",
+      "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Oct%2014/call-of-duty-black-ops-cold-war-and-warzone-sk-1080x2160.jpg",
+      "viewCount": 0,
+      "colors": [
+        "#0A0201",
+        "#4C1007",
+        "#6E2C11",
+        "#954F26",
+        "#CE2E24"
+      ]
+    },
+    {
+      "author": "AKB0N",
+      "downloadCount": 0,
+      "name": "BlackOps",
+      "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Oct%2014/black-ops-cold-war-5k-8g-1080x2160-small.png",
+      "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Oct%2014/black-ops-cold-war-5k-8g-1080x2160.jpg",
+      "viewCount": 0,
+      "colors": [
+        "#0B050F",
+        "#2C0F30",
+        "#490954",
+        "#700B8E",
+        "#900DB0"
+      ]
+    },
+    {
+      "author": "AKB0N",
+      "downloadCount": 0,
+      "name": "Aloy and tallneck",
+      "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Oct%2014/aloy-and-tallneck-horizon-zero-dawn-4k-62-1080x2280-small.png",
+      "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Oct%2014/aloy-and-tallneck-horizon-zero-dawn-4k-62-1080x2280.jpg",
+      "viewCount": 0,
+      "colors": [
+        "#FDF0D4",
+        "#022E3E",
+        "#0D6574",
+        "#F8AC76",
+        "#6F918F"
+      ]
+    },
+    {
+      "author": "AKB0N",
+      "downloadCount": 0,
+      "name": "COD Vanguard",
+      "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Newest/r%20%20(2).jpg",
+      "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Newest/2.jpg",
+      "viewCount": 0,
+      "colors": [
+        "#8F8876",
+        "#100D09",
+        "#34302B",
+        "#695949",
+        "#B7A78C"
+      ]
+    },
+    {
+      "author": "Games",
+      "downloadCount": 0,
+      "name": "PUBG",
+      "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/PUBG-Smartphones-Wallpaper-24-1080x2160_resize_22.jpg?dl=0",
+      "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/PUBG-Smartphones-Wallpaper-24-1080x2160.jpg?dl=0",
+      "viewCount": 0,
+      "colors": [
+        "#312C2F",
+        "#0E0A10",
+        "#717277",
+        "#AC918C",
+        "#504C50"
+      ]
+    },
+    {
+      "author": "Games",
+      "downloadCount": 0,
+      "name": "PUBG",
+      "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/PUBG-Phone-Wallpaper-47-1080x2340_resize_85.jpg?dl=0",
+      "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/PUBG-Phone-Wallpaper-47-1080x2340.jpg?dl=0",
+      "viewCount": 0,
+      "colors": [
+        "#000000",
+        "#F5F5F5",
+        "#4C4C4C",
+        "#AC5908",
+        "#552A09"
+      ],
+      "amoled": true
+    },
+    {
+      "author": "Games",
+      "downloadCount": 0,
+      "name": "PUBG",
+      "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/PUBG-Phone-Wallpaper-31-1080x2340_resize_22.jpg?dl=0",
+      "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/PUBG-Phone-Wallpaper-31-1080x2340.jpg?dl=0",
+      "viewCount": 0,
+      "colors": [
+        "#5A350C",
+        "#6E4F2A",
+        "#8D7251",
+        "#A89173",
+        "#C6B399"
+      ]
+    },
+    {
+      "author": "Games",
+      "downloadCount": 0,
+      "name": "PUBG",
+      "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/PUBG-Phone-Wallpaper-27-1080x2340_resize_84.jpg?dl=0",
+      "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/PUBG-Phone-Wallpaper-27-1080x2340.jpg?dl=0",
+      "viewCount": 0,
+      "colors": [
+        "#546D6F",
+        "#748789",
+        "#091012",
+        "#38504E",
+        "#2B3030"
+      ]
+    },
+    {
+      "author": "Games",
+      "downloadCount": 0,
+      "name": "PUBG",
+      "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/PUBG-Phone-Wallpaper-19-1080x2340_resize_48.jpg?dl=0",
+      "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/PUBG-Phone-Wallpaper-19-1080x2340.jpg?dl=0",
+      "viewCount": 0,
+      "colors": [
+        "#020101",
+        "#2F180A",
+        "#693712",
+        "#D46C08",
+        "#8F4A11"
+      ],
+      "amoled": true
+    },
+    {
+      "author": "Games",
+      "downloadCount": 0,
+      "name": "PUBG",
+      "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/PUBG-Phone-Wallpaper-17-1080x2340_resize_0.jpg?dl=0",
+      "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/PUBG-Phone-Wallpaper-17-1080x2340.jpg?dl=0",
+      "viewCount": 0,
+      "colors": [
+        "#FFB315",
+        "#141213",
+        "#2D2C2E",
+        "#48484E",
+        "#D29415"
+      ]
+    },
+    {
+      "author": "Games",
+      "downloadCount": 0,
+      "name": "PUBG",
+      "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/PUBG-Phone-Wallpaper-14-1080x2340_resize_35.jpg?dl=0",
+      "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/PUBG-Phone-Wallpaper-14-1080x2340.jpg?dl=0",
+      "viewCount": 0,
+      "colors": [
+        "#293428",
+        "#EEF1F3",
+        "#484F37",
+        "#6C6F52",
+        "#8D9494"
+      ]
+    },
+    {
+      "author": "Games",
+      "downloadCount": 0,
+      "name": "PUBG",
+      "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/PUBG-Phone-Wallpaper-13-1080x2340.jpg?dl=0",
+      "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/PUBG-Phone-Wallpaper-13-1080x2340.jpg?dl=0",
+      "viewCount": 0,
+      "colors": [
+        "#706F72",
+        "#8F8B8D",
+        "#C4BDC3",
+        "#4D5154",
+        "#302E31"
+      ]
+    },
+    {
+      "author": "Games",
+      "downloadCount": 0,
+      "name": "PUBG",
+      "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/PUBG-Phone-Wallpaper-09-1080x2340_resize_69.jpg?dl=0",
+      "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/PUBG-Phone-Wallpaper-09-1080x2340.jpg?dl=0",
+      "viewCount": 0,
+      "colors": [
+        "#000000",
+        "#EBEBEB",
+        "#D69109",
+        "#D2D2D2",
+        "#704B0A"
+      ],
+      "amoled": true
+    },
+    {
+      "author": "Games",
+      "downloadCount": 0,
+      "name": "PUBG",
+      "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/PUBG-Phone-Wallpaper-07-1080x2340_resize_46.jpg?dl=0",
+      "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/PUBG-Phone-Wallpaper-07-1080x2340.jpg?dl=0",
+      "viewCount": 0,
+      "colors": [
+        "#000000",
+        "#FEB900",
+        "#EF7D01",
+        "#50370A",
+        "#AD720E"
+      ],
+      "amoled": true
+    },
+    {
+      "author": "Games",
+      "downloadCount": 0,
+      "name": "PUBG",
+      "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/PUBG-Phone-Wallpaper-06-1080x2340_resize_9.jpg?dl=0",
+      "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/PUBG-Phone-Wallpaper-06-1080x2340.jpg?dl=0",
+      "viewCount": 0,
+      "colors": [
+        "#0B1014",
+        "#312D2A",
+        "#6D5647",
+        "#6BB4D0",
+        "#EEF6F4"
+      ]
+    },
+    {
+      "author": "Games",
+      "downloadCount": 0,
+      "name": "PUBG",
+      "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/PUBG-Phone-Wallpaper-02-1080x2340_resize_68.jpg?dl=0",
+      "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/PUBG-Phone-Wallpaper-02-1080x2340.jpg?dl=0",
+      "viewCount": 0,
+      "colors": [
+        "#FEFEFE",
+        "#29192D",
+        "#0E070E",
+        "#064857",
+        "#07D0D2"
+      ]
+    },
+    {
+      "author": "Games",
+      "downloadCount": 0,
+      "name": "PUBG",
+      "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/PUBG-Phone-Wallpaper-01-1080x2340_resize_25.jpg?dl=0",
+      "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/PUBG-Phone-Wallpaper-01-1080x2340.jpg?dl=0",
+      "viewCount": 0,
+      "colors": [
+        "#292625",
+        "#703624",
+        "#B04A25",
+        "#8B7239",
+        "#A89748"
+      ]
+    },
+    {
+      "author": "Games",
+      "downloadCount": 0,
+      "name": "PUBG",
+      "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/orsrc52424_resize_95.jpg?dl=0",
+      "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/orsrc52424.jpg?dl=0",
+      "viewCount": 0,
+      "colors": [
+        "#4C0750",
+        "#10064F",
+        "#08041D",
+        "#B01535",
+        "#2D0E6D"
+      ]
+    },
+    {
+      "author": "Games",
+      "downloadCount": 0,
+      "name": "PUBG",
+      "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/orsrc51071_resize_78.jpg?dl=0",
+      "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/orsrc51071.jpg?dl=0",
+      "viewCount": 0,
+      "colors": [
+        "#151415",
+        "#4F2D0D",
+        "#8E4A0C",
+        "#D06909",
+        "#F48F06"
+      ]
+    },
+    {
+      "author": "Games",
+      "downloadCount": 0,
+      "name": "PUBG",
+      "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/orsrc51067_resize_79.jpg?dl=0",
+      "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/orsrc51067.jpg?dl=0",
+      "viewCount": 0,
+      "colors": [
+        "#2C5692",
+        "#0F0413",
+        "#C2E0F5",
+        "#F9F9F8",
+        "#291A3A"
+      ]
+    },
+    {
+      "author": "Games",
+      "downloadCount": 0,
+      "name": "PUBG",
+      "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/orsrc51063_resize_67.jpg?dl=0",
+      "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/orsrc51063.jpg?dl=0",
+      "viewCount": 0,
+      "colors": [
+        "#2D0D06",
+        "#04182B",
+        "#072F4F",
+        "#0B558D",
+        "#8C2C0B"
+      ]
+    },
+    {
+      "author": "Games",
+      "downloadCount": 0,
+      "name": "PUBG",
+      "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/orsrc51062_resize_29.jpg?dl=0",
+      "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/orsrc51062.jpg?dl=0",
+      "viewCount": 0,
+      "colors": [
+        "#010101",
+        "#2D2D2D",
+        "#F5F5F5",
+        "#CDCDCD",
+        "#4F4F4F"
+      ],
+      "amoled": true
+    },
+    {
+      "author": "Games",
+      "downloadCount": 0,
+      "name": "PUBG",
+      "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/orsrc51059_resize_0.jpg?dl=0",
+      "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/orsrc51059.jpg?dl=0",
+      "viewCount": 0,
+      "colors": [
+        "#040405",
+        "#2C2D30",
+        "#97A8B3",
+        "#B5C8D2",
+        "#4A4F52"
+      ],
+      "amoled": true
+    },
+    {
+      "author": "Games",
+      "downloadCount": 0,
+      "name": "PUBG",
+      "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/orsrc51055_resize_20.jpg?dl=0",
+      "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/orsrc51055.jpg?dl=0",
+      "viewCount": 0,
+      "colors": [
+        "#130B0C",
+        "#4D302F",
+        "#D39051",
+        "#6E504E",
+        "#916955"
+      ]
+    },
+    {
+      "author": "Games",
+      "downloadCount": 0,
+      "name": "PUBG",
+      "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/orsrc51054_resize_80.jpg?dl=0",
+      "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/orsrc51054.jpg?dl=0",
+      "viewCount": 0,
+      "colors": [
+        "#030303",
+        "#2C312F",
+        "#4A5354",
+        "#2C100E",
+        "#B6C9D4"
+      ],
+      "amoled": true
+    },
+    {
+      "author": "Games",
+      "downloadCount": 0,
+      "name": "PUBG",
+      "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/orsrc51036_resize_10.jpg?dl=0",
+      "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/orsrc51036.jpg?dl=0",
+      "viewCount": 0,
+      "colors": [
+        "#030304",
+        "#2F150A",
+        "#AF520F",
+        "#8F340C",
+        "#D36B0F"
+      ],
+      "amoled": true
+    },
+    {
+      "author": "Games",
+      "downloadCount": 0,
+      "name": "PUBG",
+      "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/IMG_20200613_120132_resize_75.jpg?dl=0",
+      "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/IMG_20200613_120132.jpg?dl=0",
+      "viewCount": 0,
+      "colors": [
+        "#302F34",
+        "#4C4C51",
+        "#150F16",
+        "#6E6C6F",
+        "#8F8B8C"
+      ]
+    },
+    {
+      "author": "Games",
+      "downloadCount": 0,
+      "name": "PUBG",
+      "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/IMG_20200613_111801_resize_97.jpg?dl=0",
+      "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/IMG_20200613_111801.jpg?dl=0",
+      "viewCount": 0,
+      "colors": [
+        "#2E2B2F",
+        "#131418",
+        "#524848",
+        "#D08D71",
+        "#8F6952"
+      ]
+    },
+    {
+      "author": "Games",
+      "downloadCount": 0,
+      "name": "PUBG",
+      "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/IMG_20200613_111711_resize_91.jpg?dl=0",
+      "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/IMG_20200613_111711.jpg?dl=0",
+      "viewCount": 0,
+      "colors": [
+        "#EEF6F8",
+        "#B0D2ED",
+        "#2A2C13",
+        "#708AB0",
+        "#8FADD3"
+      ]
+    },
+    {
+      "author": "Games",
+      "downloadCount": 0,
+      "name": "PUBG",
+      "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/IMG_20200613_111655_resize_54.jpg?dl=0",
+      "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/IMG_20200613_111655.jpg?dl=0",
+      "viewCount": 0,
+      "colors": [
+        "#4A508F",
+        "#2C2B4E",
+        "#8E78B2",
+        "#6C669C",
+        "#C2A6C5"
+      ]
+    },
+    {
+      "author": "Games",
+      "downloadCount": 0,
+      "name": "PUBG",
+      "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/IMG_20200613_111641_resize_39.jpg?dl=0",
+      "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/IMG_20200613_111641.jpg?dl=0",
+      "viewCount": 0,
+      "colors": [
+        "#161616",
+        "#4B372A",
+        "#B3A892",
+        "#8E8873",
+        "#766951"
+      ]
+    },
+    {
+      "author": "Games",
+      "downloadCount": 0,
+      "name": "PUBG",
+      "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/IMG_20200613_111627_resize_12.jpg?dl=0",
+      "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/IMG_20200613_111627.jpg?dl=0",
+      "viewCount": 0,
+      "colors": [
+        "#D3E9F6",
+        "#2E2C34",
+        "#504C4F",
+        "#706B6E",
+        "#B4C8D8"
+      ]
+    },
+    {
+      "author": "Games",
+      "downloadCount": 0,
+      "name": "PUBG",
+      "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/IMG_20200613_111609_resize_86.jpg?dl=0",
+      "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/IMG_20200613_111609.jpg?dl=0",
+      "viewCount": 0,
+      "colors": [
+        "#504D52",
+        "#3A2492",
+        "#302A32",
+        "#716D6E",
+        "#928E90"
+      ]
+    },
+    {
+      "author": "Games",
+      "downloadCount": 0,
+      "name": "PUBG",
+      "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/IMG_20200613_111555_resize_46.jpg?dl=0",
+      "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/IMG_20200613_111555.jpg?dl=0",
+      "viewCount": 0,
+      "colors": [
+        "#2F2D2E",
+        "#131214",
+        "#E7EAF0",
+        "#6F718D",
+        "#B0B8CA"
+      ]
+    },
+    {
+      "author": "Games",
+      "downloadCount": 0,
+      "name": "PUBG",
+      "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/IMG_20200613_111533_resize_10.jpg?dl=0",
+      "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/IMG_20200613_111533.jpg?dl=0",
+      "viewCount": 0,
+      "colors": [
+        "#090206",
+        "#30152A",
+        "#2E344C",
+        "#687074",
+        "#304E6D"
+      ]
+    },
+    {
+      "author": "Games",
+      "downloadCount": 0,
+      "name": "PUBG",
+      "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/deb37d72a1115b4184bbb90a2b65d4e7_resize_98.jpg?dl=0",
+      "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/deb37d72a1115b4184bbb90a2b65d4e7.jpg?dl=0",
+      "viewCount": 0,
+      "colors": [
+        "#010101",
+        "#3A4FB6",
+        "#0E102F",
+        "#4FAFD2",
+        "#2B328F"
+      ],
+      "amoled": true
+    },
+    {
+      "author": "Games",
+      "downloadCount": 0,
+      "name": "PUBG",
+      "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/a364a738ec490379e5c785cbe8bd26c7_resize_23.jpg?dl=0",
+      "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/a364a738ec490379e5c785cbe8bd26c7.jpg?dl=0",
+      "viewCount": 0,
+      "colors": [
+        "#B0AFAE",
+        "#929394",
+        "#2C526D",
+        "#2B262E",
+        "#CFCDCC"
+      ]
+    },
+    {
+      "author": "Games",
+      "downloadCount": 0,
+      "name": "PUBG",
+      "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/a3ee4cdffbb969dc0bed14d266e21755_resize_61.jpg?dl=0",
+      "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/a3ee4cdffbb969dc0bed14d266e21755.jpg?dl=0",
+      "viewCount": 0,
+      "colors": [
+        "#0C0F11",
+        "#252B35",
+        "#48576E",
+        "#758693",
+        "#EFF4F5"
+      ]
+    },
+    {
+      "author": "Games",
+      "downloadCount": 0,
+      "name": "PUBG",
+      "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/PUBG-Smartphones-Wallpaper-08-1080x2160_resize_96.jpg?dl=0",
+      "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/PUBG-Smartphones-Wallpaper-08-1080x2160.jpg?dl=0",
+      "viewCount": 0,
+      "colors": [
+        "#302F2F",
+        "#F8AD27",
+        "#FCE334",
+        "#FFE763",
+        "#D5B753"
+      ]
+    },
+    {
+      "author": "Games",
+      "downloadCount": 0,
+      "name": "PUBG",
+      "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/20200617_153901_resize_97.jpg?dl=0",
+      "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/20200617_153901.jpg?dl=0",
+      "viewCount": 0,
+      "colors": [
+        "#2F2F30",
+        "#FE96BC",
+        "#6D5158",
+        "#D08A9A",
+        "#906872"
+      ]
+    },
+    {
+      "author": "Games",
+      "downloadCount": 0,
+      "name": "PUBG",
+      "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/20200617_153852_resize_39.jpg?dl=0",
+      "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/20200617_153852.jpg?dl=0",
+      "viewCount": 0,
+      "colors": [
+        "#2F2F2F",
+        "#6AB8FF",
+        "#B0D0FE",
+        "#94ABD3",
+        "#4F5868"
+      ]
+    },
+    {
+      "author": "Games",
+      "downloadCount": 0,
+      "name": "PUBG",
+      "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/94c929511817823b9b2e65bd7b8e8296_resize_71.jpg?dl=0",
+      "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/94c929511817823b9b2e65bd7b8e8296.jpg?dl=0",
+      "viewCount": 0,
+      "colors": [
+        "#2E2D2E",
+        "#4D4C4F",
+        "#151415",
+        "#CF7034",
+        "#904B2D"
+      ]
+    },
+    {
+      "author": "Games",
+      "downloadCount": 0,
+      "name": "PUBG",
+      "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/46d242e71d58e4e4e9c78585b447e10f_resize_96.jpg?dl=0",
+      "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/46d242e71d58e4e4e9c78585b447e10f.jpg?dl=0",
+      "viewCount": 0,
+      "colors": [
+        "#020201",
+        "#2F2B2C",
+        "#4E4C4D",
+        "#6D6B6B",
+        "#90908B"
+      ],
+      "amoled": true
+    },
+    {
+      "author": "Games",
+      "downloadCount": 0,
+      "name": "PUBG",
+      "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/33d89c98a7f464cbf0fd1852b9ca32d1_resize_23.jpg?dl=0",
+      "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/33d89c98a7f464cbf0fd1852b9ca32d1.jpg?dl=0",
+      "viewCount": 0,
+      "colors": [
+        "#1B2830",
+        "#CFDAE4",
+        "#4B566B",
+        "#ACB8CC",
+        "#8B97AD"
+      ]
+    },
+    {
+      "author": "Games",
+      "downloadCount": 0,
+      "name": "PUBG",
+      "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/7f00755d6b7cbfd9aa0397828610c64d_resize_30.jpg?dl=0",
+      "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/7f00755d6b7cbfd9aa0397828610c64d.jpg?dl=0",
+      "viewCount": 0,
+      "colors": [
+        "#090C17",
+        "#292A35",
+        "#2C4771",
+        "#4C494F",
+        "#702530"
+      ]
+    },
+    {
+      "author": "Games",
+      "downloadCount": 0,
+      "name": "PUBG",
+      "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/2c1b10223b555141522b065b986c9aef_resize_75.jpg?dl=0",
+      "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/2c1b10223b555141522b065b986c9aef.jpg?dl=0",
+      "viewCount": 0,
+      "colors": [
+        "#010101",
+        "#292935",
+        "#324756",
+        "#4A7387",
+        "#47141F"
+      ],
+      "amoled": true
+    },
+    {
+      "author": "Games",
+      "downloadCount": 0,
+      "name": "PUBG",
+      "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/11b0acf7f8d280a4ef374a84e477dc0e_resize_97.jpg?dl=0",
+      "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/11b0acf7f8d280a4ef374a84e477dc0e.jpg?dl=0",
+      "viewCount": 0,
+      "colors": [
+        "#0C0231",
+        "#2D0751",
+        "#F6016B",
+        "#CF0253",
+        "#90024E"
+      ]
+    },
+    {
+      "author": "Tencent",
+      "downloadCount": 0,
+      "name": "Call Of Duty 07",
+      "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/Call%20Of%20Duty%2007_resize_25.jpg?dl=0",
+      "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/call-of-duty-mobile-50-1440x2560.jpg?dl=0",
+      "viewCount": 0,
+      "colors": [
+        "#524933",
+        "#B0B6A7",
+        "#8E9887",
+        "#CFD2C7",
+        "#8A7550"
+      ]
+    },
+    {
+      "author": "Tencent",
+      "downloadCount": 0,
+      "name": "Call Of Duty 06",
+      "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/Call%20Of%20Duty%2006_resize_50.jpg?dl=0",
+      "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/call-of-duty-mobile-4k-2019-he-1440x2560.jpg?dl=0",
+      "viewCount": 0,
+      "colors": [
+        "#2F2E1B",
+        "#524C2C",
+        "#736A10",
+        "#FBEA04",
+        "#6D6A4F"
+      ]
+    },
+    {
+      "author": "Tencent",
+      "downloadCount": 0,
+      "name": "Call Of Duty 05",
+      "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/Call%20Of%20Duty%2005_resize_30.jpg?dl=0",
+      "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/call-of-duty-mobile-4k-game-2b-1440x2560.jpg?dl=0",
+      "viewCount": 0,
+      "colors": [
+        "#312D2C",
+        "#514E4C",
+        "#D2CDC9",
+        "#B1B4B4",
+        "#4A768C"
+      ]
+    },
+    {
+      "author": "Tencent",
+      "downloadCount": 0,
+      "name": "Call Of Duty 04",
+      "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/Call%20Of%20Duty%2004_resize_51.jpg?dl=0",
+      "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/call-of-duty-mobile-season-5-u1-1440x2560.jpg?dl=0",
+      "viewCount": 0,
+      "colors": [
+        "#151313",
+        "#4F3429",
+        "#AF714D",
+        "#8F4F30",
+        "#E8B36E"
+      ]
+    },
+    {
+      "author": "Tencent",
+      "downloadCount": 0,
+      "name": "Call Of Duty 03",
+      "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/Call%20Of%20Duty%2003_resize_53.jpg?dl=0",
+      "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/call-of-duty-mobile-season-6-d4-1440x2560.jpg?dl=0",
+      "viewCount": 0,
+      "colors": [
+        "#49382D",
+        "#D1CDC7",
+        "#AFB4BB",
+        "#2B1913",
+        "#69584C"
+      ]
+    },
+    {
+      "author": "Tencent",
+      "downloadCount": 0,
+      "name": "Call Of Duty 02",
+      "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/Call%20Of%20Duty%2002_resize_44.jpg?dl=0",
+      "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/call-of-duty-mobile-4k-u2-1440x2560.jpg?dl=0",
+      "viewCount": 0,
+      "colors": [
+        "#110E0D",
+        "#F9F9F7",
+        "#322F2D",
+        "#524E4D",
+        "#716F6E"
+      ]
+    },
+    {
+      "author": "Tencent",
+      "downloadCount": 0,
+      "name": "Call Of Duty 01",
+      "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/Call%20Of%20Duty%2001_resize_20.jpg?dl=0",
+      "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/call-of-duty-mobile-4k-new-dd-1440x2560.jpg?dl=0",
+      "viewCount": 0,
+      "colors": [
+        "#372E26",
+        "#18120E",
+        "#908776",
+        "#6E4C33",
+        "#8E6F52"
+      ]
+    },
+    {
+      "author": "Fortnight",
+      "downloadCount": 0,
+      "name": "Fortnight 10",
+      "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/Fortnight%2010_resize_90.jpg?dl=0",
+      "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/862529.png?dl=0",
+      "viewCount": 0,
+      "colors": [
+        "#100703",
+        "#4E2B0A",
+        "#2F332A",
+        "#54126B",
+        "#705330"
+      ]
+    },
+    {
+      "author": "Fortnight",
+      "downloadCount": 0,
+      "name": "Fortnight 09",
+      "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/Fortnight%2009_resize_23.jpg?dl=0",
+      "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/862089.jpg?dl=0",
+      "viewCount": 0,
+      "colors": [
+        "#2F2D30",
+        "#101114",
+        "#36A51B",
+        "#326D2A",
+        "#B0E74E"
+      ]
+    },
+    {
+      "author": "Fortnight",
+      "downloadCount": 0,
+      "name": "Fortnight 08",
+      "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/Fortnight%2008_resize_65.jpg?dl=0",
+      "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/857871.jpg?dl=0",
+      "viewCount": 0,
+      "colors": [
+        "#D36EB4",
+        "#040A0D",
+        "#D64A87",
+        "#2D1649",
+        "#A73989"
+      ]
+    },
+    {
+      "author": "Fortnight",
+      "downloadCount": 0,
+      "name": "Fortnight 07",
+      "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/Fortnight%2007_resize_80.jpg?dl=0",
+      "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/856854.jpg?dl=0",
+      "viewCount": 0,
+      "colors": [
+        "#F65289",
+        "#EFE9ED",
+        "#D474AA",
+        "#EFB0D2",
+        "#6D0B6F"
+      ]
+    },
+    {
+      "author": "Fortnight",
+      "downloadCount": 0,
+      "name": "Fortnight 06",
+      "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/Fortnight%2006_resize_83.jpg?dl=0",
+      "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/846699.png?dl=0",
+      "viewCount": 0,
+      "colors": [
+        "#040211",
+        "#020D8F",
+        "#050A4F",
+        "#092DB2",
+        "#2E1214"
+      ]
+    },
+    {
+      "author": "Fortnight",
+      "downloadCount": 0,
+      "name": "Fortnight 05",
+      "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/Fortnight%2005_resize_89.jpg?dl=0",
+      "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/771071.jpg?dl=0",
+      "viewCount": 0,
+      "colors": [
+        "#1A1A4B",
+        "#332D2E",
+        "#2D266F",
+        "#120E1C",
+        "#493452"
+      ]
+    },
+    {
+      "author": "Fortnight",
+      "downloadCount": 0,
+      "name": "Fortnight 04",
+      "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/Fortnight%2004_resize_85.jpg?dl=0",
+      "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/770533.png?dl=0",
+      "viewCount": 0,
+      "colors": [
+        "#EFE7EA",
+        "#8BBAE2",
+        "#372632",
+        "#8E91B3",
+        "#D6CCD4"
+      ]
+    },
+    {
+      "author": "Fortnight",
+      "downloadCount": 0,
+      "name": "Fortnight 03",
+      "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/Fortnight%2003_resize_14.jpg?dl=0",
+      "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/814647.png?dl=0",
+      "viewCount": 0,
+      "colors": [
+        "#0A1428",
+        "#2A284A",
+        "#502727",
+        "#FD7303",
+        "#D7A6B4"
+      ]
+    },
+    {
+      "author": "Fortnight",
+      "downloadCount": 0,
+      "name": "Fortnight 02",
+      "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/Fortnight%2002_resize_26.jpg?dl=0",
+      "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/830133.png?dl=0",
+      "viewCount": 0,
+      "colors": [
+        "#524D2C",
+        "#8C6D52",
+        "#D3908F",
+        "#E4B1AC",
+        "#313114"
+      ]
+    },
+    {
+      "author": "Fortnight",
+      "downloadCount": 0,
+      "name": "Fortnight 01",
+      "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/Fortnight%2001_resize_26.jpg?dl=0",
+      "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/863139.jpg?dl=0",
+      "viewCount": 0,
+      "colors": [
+        "#B0EBFA",
+        "#14320A",
+        "#71D3FA",
+        "#71B20D",
+        "#0991F7"
+      ]
+    },
+    {
+      "author": "Ubisoft",
+      "downloadCount": 0,
+      "name": "Assassin's creed 10",
+      "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/Assassin%27s%20creed%2010_resize_85.jpg?dl=0",
+      "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/ac_syndicate-wallpaper-2560x1600.jpg?dl=0",
+      "viewCount": 0,
+      "colors": [
+        "#13292F",
+        "#334850",
+        "#8C9093",
+        "#697276",
+        "#ADB0B1"
+      ]
+    },
+    {
+      "author": "Ubisoft",
+      "downloadCount": 0,
+      "name": "Assassin's creed 09",
+      "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/Assassin%27s%20creed%2009_resize_42.jpg?dl=0",
+      "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/assassins_creed_odyssey-wallpaper-2560x1080.jpg?dl=0",
+      "viewCount": 0,
+      "colors": [
+        "#D6E5E7",
+        "#AFD1D8",
+        "#4B342E",
+        "#8F704C",
+        "#B1B4B0"
+      ]
+    },
+    {
+      "author": "Ubisoft",
+      "downloadCount": 0,
+      "name": "Assassin's creed 08",
+      "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/Assassin%27s%20creed%2008_resize_92.jpg?dl=0",
+      "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/assassins_creed_revelations_ezio-wallpaper-1440x900.jpg?dl=0",
+      "viewCount": 0,
+      "colors": [
+        "#919273",
+        "#6B6E56",
+        "#2C382B",
+        "#0B0F09",
+        "#C4AF75"
+      ]
+    },
+    {
+      "author": "Ubisoft",
+      "downloadCount": 0,
+      "name": "Assassin's creed 07",
+      "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/Assassin%27s%20creed%2007_resize_50.jpg?dl=0",
+      "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/assassins_creed_rogue-wallpaper-1366x768.jpg?dl=0",
+      "viewCount": 0,
+      "colors": [
+        "#2C3A45",
+        "#526674",
+        "#93A9B3",
+        "#6F8796",
+        "#0B1925"
+      ]
+    },
+    {
+      "author": "Ubisoft",
+      "downloadCount": 0,
+      "name": "Assassin's creed 06",
+      "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/Assassin%27s%20creed%2006_resize_12.jpg?dl=0",
+      "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/assassins_creed_syndicate_4-wallpaper-1280x720.jpg?dl=0",
+      "viewCount": 0,
+      "colors": [
+        "#2E302D",
+        "#4E514E",
+        "#141311",
+        "#6D706D",
+        "#ECF3F3"
+      ]
+    },
+    {
+      "author": "Ubisoft",
+      "downloadCount": 0,
+      "name": "Assassin's creed 05",
+      "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/Assassin%27s%20creed%2005_resize_65.jpg?dl=0",
+      "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/assassins_creed_unity_arno-wallpaper-3840x1600.jpg?dl=0",
+      "viewCount": 0,
+      "colors": [
+        "#312D2E",
+        "#514D4B",
+        "#151416",
+        "#CCD4D3",
+        "#716F6B"
+      ]
+    },
+    {
+      "author": "Ubisoft",
+      "downloadCount": 0,
+      "name": "Assassin's creed 04",
+      "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/Assassin%27s%20creed%2004_resize_22.jpg?dl=0",
+      "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/assassins_creed_valhalla_5-wallpaper-2560x1600.jpg?dl=0",
+      "viewCount": 0,
+      "colors": [
+        "#F2F3F5",
+        "#2D2E33",
+        "#CCD0D7",
+        "#4C4B50",
+        "#8B98A9"
+      ]
+    },
+    {
+      "author": "Ubisoft",
+      "downloadCount": 0,
+      "name": "Assassin's creed 03",
+      "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/Assassin%27s%20creed%2003_resize_89.jpg?dl=0",
+      "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/assassins_creed_valhalla_8-wallpaper-1366x768.jpg?dl=0",
+      "viewCount": 0,
+      "colors": [
+        "#15110C",
+        "#342E29",
+        "#AE936E",
+        "#F6F6F6",
+        "#8D7456"
+      ]
+    },
+    {
+      "author": "Ubisoft",
+      "downloadCount": 0,
+      "name": "Assassin's creed 02",
+      "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/Assassin%27s%20creed%2002_resize_40.jpg?dl=0",
+      "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/jacob_frye_assassins_creed_syndicate_game_2015-wallpaper-2560x1600.jpg?dl=0",
+      "viewCount": 0,
+      "colors": [
+        "#0A0C10",
+        "#292E33",
+        "#494E53",
+        "#6B6F6E",
+        "#ACB4AD"
+      ]
+    },
+    {
+      "author": "Ubisoft",
+      "downloadCount": 0,
+      "name": "Assassin's creed 01",
+      "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/Assassin%27s%20creed%2001_resize_96.jpg?dl=0",
+      "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Games/Dropbox/masyaf_discovery___assassins_creed_revelations-wallpaper-2880x1620.jpg?dl=0",
+      "viewCount": 0,
+      "colors": [
+        "#7398A7",
+        "#4F6970",
+        "#394C50",
+        "#0F1717",
+        "#ABC5CD"
+      ]
+    }
+  ]
+}
