@@ -6,7 +6,12 @@
       "name": "1",
       "thumbUrl": "https://akbon.imgix.net/apricot/1.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/apricot/1.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#6CC2DE",
+        "#D7B3B1",
+        "#ABA5DC"
+      ]
     },
     {
       "author": "AKB0N",
@@ -14,7 +19,10 @@
       "name": "2",
       "thumbUrl": "https://akbon.imgix.net/apricot/2.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/apricot/2.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#176444"
+      ]
     },
     {
       "author": "AKB0N",
@@ -22,7 +30,10 @@
       "name": "3",
       "thumbUrl": "https://akbon.imgix.net/apricot/3.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/apricot/3.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#101010"
+      ]
     },
     {
       "author": "AKB0N",
@@ -30,7 +41,14 @@
       "name": "4",
       "thumbUrl": "https://akbon.imgix.net/apricot/4.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/apricot/4.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#8F226D",
+        "#511D6D",
+        "#FF714F",
+        "#CC166A",
+        "#FE365D"
+      ]
     },
     {
       "author": "AKB0N",
@@ -38,7 +56,12 @@
       "name": "5",
       "thumbUrl": "https://akbon.imgix.net/apricot/5.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/apricot/5.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#1A3554",
+        "#30506E",
+        "#476A89"
+      ]
     },
     {
       "author": "AKB0N",
@@ -46,7 +69,11 @@
       "name": "6",
       "thumbUrl": "https://akbon.imgix.net/apricot/6.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/apricot/6.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#1C111C",
+        "#4D192D"
+      ]
     },
     {
       "author": "AKB0N",
@@ -54,7 +81,11 @@
       "name": "7",
       "thumbUrl": "https://akbon.imgix.net/apricot/7.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/apricot/7.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#575669",
+        "#939B90"
+      ]
     },
     {
       "author": "AKB0N",
@@ -62,7 +93,14 @@
       "name": "8",
       "thumbUrl": "https://akbon.imgix.net/apricot/8.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/apricot/8.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#00090A",
+        "#314545",
+        "#152D2D",
+        "#566666",
+        "#8B9696"
+      ]
     },
     {
       "author": "AKB0N",
@@ -70,7 +108,10 @@
       "name": "9",
       "thumbUrl": "https://akbon.imgix.net/apricot/9.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/apricot/9.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#242628"
+      ]
     },
     {
       "author": "AKB0N",
@@ -78,7 +119,14 @@
       "name": "10",
       "thumbUrl": "https://akbon.imgix.net/apricot/10.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/apricot/10.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#8D2A4D",
+        "#311D2F",
+        "#D64C72",
+        "#E7AFB5",
+        "#E57089"
+      ]
     }
   ]
 }
