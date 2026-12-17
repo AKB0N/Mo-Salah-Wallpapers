@@ -6,7 +6,14 @@
       "name": "Minimal",
       "thumbUrl": "https://raw.githubusercontent.com/piyushkpv/18thapril/main/Minimal_13516-small.png",
       "url": "https://raw.githubusercontent.com/piyushkpv/18thapril/main/Minimal_13516.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#0251D5",
+        "#4F6EE7",
+        "#2E52DB",
+        "#6E8AF3",
+        "#308EE6"
+      ]
     },
     {
       "author": "AKB0N",
@@ -14,7 +21,14 @@
       "name": "Minimal Wolf 9",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Nov%2029/Minimal%20Wolf%209-small.png",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Nov%2029/Minimal%20Wolf%209.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#241425",
+        "#712746",
+        "#16264A",
+        "#A83754",
+        "#D56D6C"
+      ]
     },
     {
       "author": "AKB0N",
@@ -22,7 +36,15 @@
       "name": "Minimal Wolf 8",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Nov%2029/Minimal%20Wolf%208-small.png",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Nov%2029/Minimal%20Wolf%208.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#010101",
+        "#E8E7E5",
+        "#2D2D2F",
+        "#4E4E51",
+        "#6E6E6F"
+      ],
+      "amoled": true
     },
     {
       "author": "AKB0N",
@@ -30,7 +52,14 @@
       "name": "Minimal Wolf 7",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Nov%2029/Minimal%20Wolf%207-small.png",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Nov%2029/Minimal%20Wolf%207.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#312C2F",
+        "#131025",
+        "#E7E38F",
+        "#716D77",
+        "#534A2B"
+      ]
     },
     {
       "author": "AKB0N",
@@ -38,7 +67,14 @@
       "name": "Minimal Wolf 6",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Nov%2029/Minimal%20Wolf%206-small.png",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Nov%2029/Minimal%20Wolf%206.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#1A1831",
+        "#D3938D",
+        "#EFC899",
+        "#B36A74",
+        "#53324F"
+      ]
     },
     {
       "author": "AKB0N",
@@ -46,7 +82,14 @@
       "name": "Minimal Wolf 5",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Nov%2029/Minimal%20Wolf%205-small.png",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Nov%2029/Minimal%20Wolf%205.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#001327",
+        "#8DA8D5",
+        "#B4A4B5",
+        "#D4A497",
+        "#042B50"
+      ]
     },
     {
       "author": "AKB0N",
@@ -54,7 +97,14 @@
       "name": "Minimal Wolf 4",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Nov%2029/Minimal%20Wolf%204-small.png",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Nov%2029/Minimal%20Wolf%204.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#013536",
+        "#F3F9D5",
+        "#90D1D7",
+        "#B3E8DC",
+        "#6EB7CC"
+      ]
     },
     {
       "author": "AKB0N",
@@ -62,7 +112,14 @@
       "name": "Minimal Wolf 3",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Nov%2029/Minimal%20Wolf%203-small.png",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Nov%2029/Minimal%20Wolf%203.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#030202",
+        "#2F2F52",
+        "#EB0D1B",
+        "#8F4B51",
+        "#673D51"
+      ]
     },
     {
       "author": "AKB0N",
@@ -70,7 +127,15 @@
       "name": "Minimal Wolf 2",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Nov%2029/Minimal%20Wolf%202-small.png",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Nov%2029/Minimal%20Wolf%202.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#030000",
+        "#4F0714",
+        "#901423",
+        "#CB4D38",
+        "#E89257"
+      ],
+      "amoled": true
     },
     {
       "author": "AKB0N",
@@ -78,7 +143,13 @@
       "name": "Minimal Wolf 10",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Nov%2029/Minimal%20Wolf%2010-small.png",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Nov%2029/Minimal%20Wolf%2010.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#000A13",
+        "#012534",
+        "#107090",
+        "#08556E"
+      ]
     },
     {
       "author": "AKB0N",
@@ -86,7 +157,14 @@
       "name": "Minimal Wolf 1",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Nov%2029/Minimal%20Wolf%201-small.png",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Nov%2029/Minimal%20Wolf%201.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#000000",
+        "#290F53",
+        "#4D0670",
+        "#DB8E89",
+        "#AF7663"
+      ]
     },
     {
       "author": "AKB0N",
@@ -94,7 +172,14 @@
       "name": "Home Purple",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Nov%204/Home%20Purple-small.png",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Nov%204/Home%20Purple.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#D3B0E7",
+        "#7584F0",
+        "#9352A7",
+        "#B393F4",
+        "#825ACF"
+      ]
     },
     {
       "author": "AKB0N",
@@ -102,7 +187,14 @@
       "name": "Home Amber",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Nov%204/Home%20Amber-small.png",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Nov%204/Home%20Amber.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#F07669",
+        "#E8D4AD",
+        "#CB9153",
+        "#F6AF79",
+        "#F4E2DB"
+      ]
     },
     {
       "author": "AKB0N",
@@ -110,7 +202,14 @@
       "name": "build",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Nov%204/build-small.png",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Nov%204/build.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#9F81FF",
+        "#D0B1D3",
+        "#F6CAF0",
+        "#AD8CD2",
+        "#B5D2E5"
+      ]
     },
     {
       "author": "AKB0N",
@@ -118,7 +217,15 @@
       "name": "Minimal Panda",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/trending/main/trendnov%20(8).jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/trending/main/novori%20(8).jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#020202",
+        "#D4D4D4",
+        "#707070",
+        "#2E2E2E",
+        "#505050"
+      ],
+      "amoled": true
     },
     {
       "author": "AKB0N",
@@ -126,7 +233,14 @@
       "name": "Scenery",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Oct%2019/Scenery-small.png",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Oct%2019/Scenery.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#7696B7",
+        "#F1B5B6",
+        "#AFA8B6",
+        "#09010B",
+        "#F4F3F0"
+      ]
     },
     {
       "author": "AKB0N",
@@ -134,7 +248,14 @@
       "name": "Neon building",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Oct%2019/Neon%20building-small.png",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Oct%2019/Neon%20building.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#52012E",
+        "#100312",
+        "#12B7EA",
+        "#760146",
+        "#B00069"
+      ]
     },
     {
       "author": "AKB0N",
@@ -142,7 +263,14 @@
       "name": "Minimal Sunrise",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Oct%2019/Minimal%20Sunrise-small.png",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Oct%2019/Minimal%20Sunrise.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#000303",
+        "#FEA675",
+        "#114656",
+        "#FDC9AC",
+        "#022A34"
+      ]
     },
     {
       "author": "AKB0N",
@@ -150,7 +278,13 @@
       "name": "Desert minimal",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Oct%2019/Desert%20minimal-small.png",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Oct%2019/Desert%20minimal.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#0E0F12",
+        "#2C364A",
+        "#49596C",
+        "#768387"
+      ]
     },
     {
       "author": "AKB0N",
@@ -158,7 +292,14 @@
       "name": "Cartoon sky",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Oct%2019/Cartoon%20sky-small.png",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Oct%2019/Cartoon%20sky.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#D091AE",
+        "#8E7596",
+        "#3078A6",
+        "#0D6796",
+        "#2D384C"
+      ]
     },
     {
       "author": "AKB0N",
@@ -166,7 +307,14 @@
       "name": "Bluish sky",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Oct%2019/Bluish%20sky-small.png",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Oct%2019/Bluish%20sky.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#07164C",
+        "#12318D",
+        "#314B78",
+        "#F1A989",
+        "#3052AD"
+      ]
     },
     {
       "author": "AKB0N",
@@ -174,7 +322,14 @@
       "name": "Night",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Oct%2015/wallhaven-x8d56o_1080x2340.png",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Oct%2015/wallhaven-x8d56o_1080x2340.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#0F192C",
+        "#2F294C",
+        "#70465A",
+        "#CE6A67",
+        "#453A6D"
+      ]
     },
     {
       "author": "AKB0N",
@@ -182,7 +337,14 @@
       "name": "Minimal forest",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Oct%2015/wallhaven-l3jj1p_1080x2340-small.png",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Oct%2015/wallhaven-l3jj1p_1080x2340.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#FDFCFA",
+        "#030E10",
+        "#D7D1B7",
+        "#465750",
+        "#8D9884"
+      ]
     },
     {
       "author": "AKB0N",
@@ -190,7 +352,14 @@
       "name": "Minimal Space",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Oct%2015/wallhaven-e76pew_1080x2340-small.png",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Oct%2015/wallhaven-e76pew_1080x2340.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#7094CC",
+        "#212839",
+        "#2D486D",
+        "#51718E",
+        "#296598"
+      ]
     },
     {
       "author": "AKB0N",
@@ -198,7 +367,14 @@
       "name": "Purple Night",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Oct%2015/wallhaven-e7wmw8_1080x2340-small.png",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Oct%2015/wallhaven-e7wmw8_1080x2340.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#0D052B",
+        "#8F52CF",
+        "#7037AD",
+        "#2C144F",
+        "#582B8B"
+      ]
     },
     {
       "author": "AKB0N",
@@ -206,7 +382,14 @@
       "name": "Night Minimal",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Oct%2015/wallhaven-e7ek7k_1080x2340-small.png",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Oct%2015/wallhaven-e7ek7k_1080x2340.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#071328",
+        "#0E354A",
+        "#13546A",
+        "#2D282A",
+        "#18728A"
+      ]
     },
     {
       "author": "AKB0N",
@@ -214,7 +397,14 @@
       "name": "Minimal Snoww",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Oct%2015/wallhaven-9mrpv1_1080x2340-small.png",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Oct%2015/wallhaven-9mrpv1_1080x2340.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#2E4A75",
+        "#4F6A8F",
+        "#6D8BAF",
+        "#8FACCA",
+        "#112853"
+      ]
     },
     {
       "author": "AKB0N",
@@ -222,7 +412,14 @@
       "name": "Minimal",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Oct%2015/wallhaven-6od3px_1080x2340-small.png",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Oct%2015/wallhaven-6od3px_1080x2340.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#120117",
+        "#4A0C32",
+        "#F39053",
+        "#CD709C",
+        "#8F2F35"
+      ]
     },
     {
       "author": "AKB0N",
@@ -230,7 +427,14 @@
       "name": "Wild Animal",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Newest/Sep%2013/wild-animals-forest-pink-minimalism-5k-4y-1080x2280-small.png",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Newest/Sep%2013/wild-animals-forest-pink-minimalism-5k-4y-1080x2280.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#EB02B2",
+        "#FC74CD",
+        "#180015",
+        "#B40072",
+        "#510037"
+      ]
     },
     {
       "author": "AKB0N",
@@ -238,7 +442,14 @@
       "name": "Reindeer Foggy",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Newest/Sep%2013/reinnder-forest-foggy-morning-5k-o0-1080x2280-small.png",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Newest/Sep%2013/reinnder-forest-foggy-morning-5k-o0-1080x2280.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#907562",
+        "#F4C894",
+        "#B4A3A9",
+        "#D6A47B",
+        "#B18C70"
+      ]
     },
     {
       "author": "AKB0N",
@@ -246,7 +457,14 @@
       "name": "Reindeer minimal",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Newest/Sep%2013/reindeer-minimal-sky-5k-9x-1080x2280-small.png",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Newest/Sep%2013/reindeer-minimal-sky-5k-9x-1080x2280.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#2A8FAF",
+        "#020413",
+        "#B9EBE1",
+        "#4DB3C3",
+        "#256F92"
+      ]
     },
     {
       "author": "AKB0N",
@@ -254,7 +472,14 @@
       "name": "Reindeer Forest",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Newest/Sep%2013/reindeer-forest-of-serenity-4k-hy-1080x2280-small.png",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Newest/Sep%2013/reindeer-forest-of-serenity-4k-hy-1080x2280.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#300C53",
+        "#010001",
+        "#6D2C72",
+        "#AD4A95",
+        "#D7AACA"
+      ]
     },
     {
       "author": "AKB0N",
@@ -262,7 +487,14 @@
       "name": "Reindeer Digital",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Newest/Sep%2013/reindeer-digital-art-fq-1080x2280-small.png",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Newest/Sep%2013/reindeer-digital-art-fq-1080x2280.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#030031",
+        "#32275C",
+        "#6D2D59",
+        "#AE355A",
+        "#4A348E"
+      ]
     },
     {
       "author": "AKB0N",
@@ -270,7 +502,14 @@
       "name": "Among Trees",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Newest/Sep%2013/among-trees-f3-1080x2280-small.png",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Newest/Sep%2013/among-trees-f3-1080x2280.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#030A33",
+        "#2F3988",
+        "#4C96C6",
+        "#4E54A6",
+        "#0F71B1"
+      ]
     },
     {
       "author": "AKB0N",
@@ -278,7 +517,13 @@
       "name": "Buildings 04",
       "thumbUrl": "https://raw.githubusercontent.com/piyushkpv/Minimal/main/thumb%20(4).jpg",
       "url": "https://raw.githubusercontent.com/piyushkpv/Minimal/main/arc%20mini%20(4).jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#ACCDD2",
+        "#8FB6BB",
+        "#F1F4F7",
+        "#979C99"
+      ]
     },
     {
       "author": "AKB0N",
@@ -286,7 +531,14 @@
       "name": "Buildings 03",
       "thumbUrl": "https://raw.githubusercontent.com/piyushkpv/Minimal/main/thumb%20(3).jpg",
       "url": "https://raw.githubusercontent.com/piyushkpv/Minimal/main/arc%20mini%20(3).jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#528795",
+        "#0F1013",
+        "#D3D2D6",
+        "#2C2F32",
+        "#B0B0B2"
+      ]
     },
     {
       "author": "AKB0N",
@@ -294,7 +546,14 @@
       "name": "Buildings 02",
       "thumbUrl": "https://raw.githubusercontent.com/piyushkpv/Minimal/main/thumb%20(2).jpg",
       "url": "https://raw.githubusercontent.com/piyushkpv/Minimal/main/arc%20mini%20(2).jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#A5D3E3",
+        "#013A4B",
+        "#96ACB2",
+        "#D9DEE1",
+        "#1C5363"
+      ]
     },
     {
       "author": "AKB0N",
@@ -302,7 +561,14 @@
       "name": "Buildings 01",
       "thumbUrl": "https://raw.githubusercontent.com/piyushkpv/Minimal/main/thumb%20(1).jpg",
       "url": "https://raw.githubusercontent.com/piyushkpv/Minimal/main/arc%20mini%20(1).jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#54A6CC",
+        "#323345",
+        "#B1CAD1",
+        "#C7E7EF",
+        "#89B8CA"
+      ]
     },
     {
       "author": "AKB0N",
@@ -310,7 +576,14 @@
       "name": "Lake From Desert",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Newest/Aug%208/lake-from-dreamy-mountains-5k-eu-1080x2280-small.png",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Newest/Aug%208/lake-from-dreamy-mountains-5k-eu-1080x2280.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#D77859",
+        "#AD8476",
+        "#372536",
+        "#6E2E35",
+        "#726F76"
+      ]
     },
     {
       "author": "AKB0N",
@@ -318,7 +591,14 @@
       "name": "Sunset",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Dropbox/sunset-in-desert-dark-evening-5k-e3-1080x2280-small.png?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Dropbox/sunset-in-desert-dark-evening-5k-e3-1080x2280.jpg?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#0C0831",
+        "#502D85",
+        "#1B1A65",
+        "#8D3784",
+        "#FDEA8F"
+      ]
     },
     {
       "author": "AKB0N",
@@ -326,7 +606,14 @@
       "name": "Looking at Sun",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Dropbox/looking-at-sun-in-desert-5k-e9-1080x2280-small.png?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Dropbox/looking-at-sun-in-desert-5k-e9-1080x2280.jpg?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#8D4E86",
+        "#3B0D45",
+        "#70174E",
+        "#CA547A",
+        "#A5274E"
+      ]
     },
     {
       "author": "AKB0N",
@@ -334,7 +621,14 @@
       "name": "Cap America",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Dropbox/captain-america-marvel-shield-5k-qp-1080x2280-small.png?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Dropbox/captain-america-marvel-shield-5k-qp-1080x2280.jpg?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#D82929",
+        "#1C1819",
+        "#F8F4F4",
+        "#ECB3B3",
+        "#919090"
+      ]
     },
     {
       "author": "AKB0N",
@@ -342,7 +636,15 @@
       "name": "Spiderman",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Dropbox/spiderman-vector-dark-5k-sk-1080x2280-small.png?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Dropbox/spiderman-vector-dark-5k-sk-1080x2280.jpg?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#0E0E0E",
+        "#4D1615",
+        "#8E2925",
+        "#2D2D2D",
+        "#C5C5C5"
+      ],
+      "amoled": true
     },
     {
       "author": "AKB0N",
@@ -350,7 +652,15 @@
       "name": "Marshmallow",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Dropbox/marshmello-dark-5k-qx-1080x2280-small.png?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Dropbox/marshmello-dark-5k-qx-1080x2280.jpg?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#000000",
+        "#D7D6D6",
+        "#EFEFEF",
+        "#AFAFAF",
+        "#919191"
+      ],
+      "amoled": true
     },
     {
       "author": "BuffyWals",
@@ -358,7 +668,14 @@
       "name": "Minimal Bear 2",
       "thumbUrl": "https://raw.githubusercontent.com/piyushkpv/Minimal/main/Minimal%20Resize%20(2).jpg",
       "url": "https://raw.githubusercontent.com/piyushkpv/Minimal/main/Minimal%20(1).jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#9C6000",
+        "#FAE33F",
+        "#FEFEF9",
+        "#040300",
+        "#4C2E02"
+      ]
     },
     {
       "author": "BuffyWalls",
@@ -366,7 +683,14 @@
       "name": "Minimal Bear",
       "thumbUrl": "https://raw.githubusercontent.com/piyushkpv/Minimal/main/Minimal%20Resize%20(4).jpg",
       "url": "https://raw.githubusercontent.com/piyushkpv/Minimal/main/Minimal%20(2).jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#754A37",
+        "#0C0606",
+        "#B5655A",
+        "#3C241C",
+        "#898281"
+      ]
     },
     {
       "author": "BuffyWalls",
@@ -374,7 +698,14 @@
       "name": "Minimal Kitty",
       "thumbUrl": "https://raw.githubusercontent.com/piyushkpv/Minimal/main/Minimal%20Resize%20(1).jpg",
       "url": "https://raw.githubusercontent.com/piyushkpv/Minimal/main/Minimal%20(4).jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#FECC3D",
+        "#FDFBFB",
+        "#6D493E",
+        "#D3AB33",
+        "#B08B30"
+      ]
     },
     {
       "author": "BuffyWalls",
@@ -382,7 +713,11 @@
       "name": "Minimal Desert",
       "thumbUrl": "https://raw.githubusercontent.com/piyushkpv/Minimal/main/Minimal%20Resize%20(3).jpg",
       "url": "https://raw.githubusercontent.com/piyushkpv/Minimal/main/Minimal%20(1).png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#EA928C",
+        "#F2665B"
+      ]
     },
     {
       "author": "BuffyWalls",
@@ -390,7 +725,14 @@
       "name": "Minimal Waves",
       "thumbUrl": "https://raw.githubusercontent.com/piyushkpv/Minimal/main/Minimal%20Resize%20(5).jpg",
       "url": "https://raw.githubusercontent.com/piyushkpv/Minimal/main/Minimal%20(3).jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#73D7FA",
+        "#384CD8",
+        "#ADEDF2",
+        "#2FAFF9",
+        "#E6F9F5"
+      ]
     },
     {
       "author": "Minimal",
@@ -398,7 +740,15 @@
       "name": "Minimal 65",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Dropbox/125561_adapted_1080x2340_compress839172_resize_80.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Dropbox/125561_adapted_1080x2340_compress839172.jpg?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#050504",
+        "#2F2D0F",
+        "#4E4B0B",
+        "#524F4A",
+        "#746F0E"
+      ],
+      "amoled": true
     },
     {
       "author": "Minimal",
@@ -406,7 +756,15 @@
       "name": "Minimal 64",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Dropbox/137553_adapted_1080x2340_compress129125_resize_82.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Dropbox/137553_adapted_1080x2340_compress129125.jpg?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#020101",
+        "#A5232A",
+        "#2E0C0E",
+        "#CC515A",
+        "#6D181D"
+      ],
+      "amoled": true
     },
     {
       "author": "Minimal",
@@ -414,7 +772,15 @@
       "name": "Minimal 63",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Dropbox/167246_adapted_1080x2340_compress859145_resize_4.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Dropbox/167246_adapted_1080x2340_compress859145.jpg?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#020202",
+        "#FBFBFB",
+        "#2B2B2B",
+        "#505050",
+        "#6F6F6F"
+      ],
+      "amoled": true
     },
     {
       "author": "Minimal",
@@ -422,7 +788,14 @@
       "name": "Minimal 62",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Dropbox/168022_adapted_1080x2340_compress789098_resize_35.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Dropbox/168022_adapted_1080x2340_compress789098.jpg?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#FDB703",
+        "#030201",
+        "#4C360B",
+        "#281905",
+        "#B2890F"
+      ]
     },
     {
       "author": "Minimal",
@@ -430,7 +803,12 @@
       "name": "Minimal 61",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Dropbox/46535124091_0dfa5c51aa_o9140_resize_67.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Dropbox/46535124091_0dfa5c51aa_o9140.png?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#38364C",
+        "#8F4356",
+        "#CF4D5D"
+      ]
     },
     {
       "author": "Minimal",
@@ -438,7 +816,14 @@
       "name": "Minimal 60",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Dropbox/47797400431_5990d60009_o9104_resize_9.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Dropbox/47797400431_5990d60009_o9104.png?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#463454",
+        "#1E0A2F",
+        "#CE8E61",
+        "#6A586B",
+        "#AE7251"
+      ]
     },
     {
       "author": "Minimal",
@@ -446,7 +831,14 @@
       "name": "Minimal 59",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Dropbox/47848104482_4af4c60dae_o9167_resize_80.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Dropbox/47848104482_4af4c60dae_o9167.png?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#0D080C",
+        "#2C2735",
+        "#57506A",
+        "#928AAC",
+        "#736C8C"
+      ]
     },
     {
       "author": "Minimal",
@@ -454,7 +846,14 @@
       "name": "Minimal 58",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Dropbox/bearded-batman-su-1080x2340_compress909112_resize_71.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Dropbox/bearded-batman-su-1080x2340_compress909112.jpg?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#538EC8",
+        "#13375B",
+        "#FBFCFC",
+        "#2D5886",
+        "#91B5D7"
+      ]
     },
     {
       "author": "Minimal",
@@ -462,7 +861,11 @@
       "name": "Minimal 57",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Dropbox/dark-minimalism-wide-1080x2340_compress479136_resize_96.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Dropbox/dark-minimalism-wide-1080x2340_compress479136.jpg?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#090909",
+        "#353535"
+      ]
     },
     {
       "author": "Minimal",
@@ -470,7 +873,14 @@
       "name": "Minimal 56",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Dropbox/ela-rainbow-six-siege-logo-minimalism-5k-g1-1080x2340_compress539129_resize_14.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Dropbox/ela-rainbow-six-siege-logo-minimalism-5k-g1-1080x2340_compress539129.jpg?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#0F8477",
+        "#28A293",
+        "#F3F4F4",
+        "#2A2D2D",
+        "#18534B"
+      ]
     },
     {
       "author": "Minimal",
@@ -478,7 +888,14 @@
       "name": "Minimal 55",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Dropbox/horse-abstract-minimalist-8k-4i-1080x2340_compress649188.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Dropbox/horse-abstract-minimalist-8k-4i-1080x2340_compress649188_resize_55.jpg?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#0D0D0D",
+        "#282828",
+        "#CECECE",
+        "#919090",
+        "#B2B1B1"
+      ]
     },
     {
       "author": "Minimal",
@@ -486,7 +903,14 @@
       "name": "Minimal 54",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Dropbox/tiger-minimal-4k-3z-1080x2340_compress849132_resize_44.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Dropbox/tiger-minimal-4k-3z-1080x2340_compress849132.jpg?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#372650",
+        "#8E364F",
+        "#684A6D",
+        "#CC3D4D",
+        "#8E5632"
+      ]
     },
     {
       "author": "Minimal",
@@ -494,7 +918,14 @@
       "name": "Minimal 53",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Dropbox/Minimal%2053_resize_35.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Dropbox/Blue.jpg?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#3C5FBB",
+        "#000001",
+        "#708ED8",
+        "#161A29",
+        "#546492"
+      ]
     },
     {
       "author": "Minimal",
@@ -502,7 +933,14 @@
       "name": "Minimal 52",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Dropbox/Minimal%2052_resize_83.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Dropbox/Dark%20Night.png?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#050508",
+        "#232430",
+        "#494B56",
+        "#6B6C75"
+      ],
+      "amoled": true
     },
     {
       "author": "Minimal",
@@ -510,7 +948,14 @@
       "name": "Minimal 51",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Dropbox/Minimal%2051_resize_27.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Dropbox/Green.jpg?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#48BE8D",
+        "#000101",
+        "#93F0A7",
+        "#68DA94",
+        "#304536"
+      ]
     },
     {
       "author": "Minimal",
@@ -518,7 +963,14 @@
       "name": "Minimal 50",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Dropbox/Minimal%2050_resize_69.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Dropbox/IMG_5023.PNG?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#395672",
+        "#015BA8",
+        "#ADC8D0",
+        "#273A50",
+        "#4F8CB9"
+      ]
     },
     {
       "author": "Minimal",
@@ -526,7 +978,14 @@
       "name": "Minimal 49",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Dropbox/Minimal%2049_resize_48.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Dropbox/IMG_5025.PNG?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#73373B",
+        "#0F1236",
+        "#4F2D58",
+        "#512728",
+        "#915167"
+      ]
     },
     {
       "author": "Minimal",
@@ -534,7 +993,14 @@
       "name": "Minimal 48",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Dropbox/Minimal%2048_resize_38.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Dropbox/IMG_5026.PNG?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#377453",
+        "#01032F",
+        "#254F3B",
+        "#0B2E70",
+        "#6ABA84"
+      ]
     },
     {
       "author": "Minimal",
@@ -542,7 +1008,14 @@
       "name": "Minimal 47",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Dropbox/Minimal%2047_resize_45.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Dropbox/IMG_5928.PNG?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#280503",
+        "#D36E77",
+        "#F29079",
+        "#8F4B73",
+        "#512771"
+      ]
     },
     {
       "author": "Minimal",
@@ -550,7 +1023,14 @@
       "name": "Minimal 46",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Dropbox/Minimal%2046_resize_64.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Dropbox/IMG_5929.PNG?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#150802",
+        "#285070",
+        "#191955",
+        "#4A8D95",
+        "#54C5B1"
+      ]
     },
     {
       "author": "Minimal",
@@ -558,7 +1038,14 @@
       "name": "Minimal 45",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Dropbox/Minimal%2045_resize_68.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Dropbox/IMG_5930.PNG?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#141414",
+        "#2F2F2F",
+        "#4E4E4E",
+        "#6C6C6C",
+        "#878787"
+      ]
     },
     {
       "author": "Minimal",
@@ -566,7 +1053,14 @@
       "name": "Minimal 44",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Dropbox/Minimal%2044_resize_74.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Dropbox/IMG_6463.PNG?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#040109",
+        "#054F4F",
+        "#50070A",
+        "#F1AD70",
+        "#0D2A35"
+      ]
     },
     {
       "author": "Minimal",
@@ -574,7 +1068,14 @@
       "name": "Minimal 43",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Dropbox/Minimal%2043_resize_84.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Dropbox/IMG_6464.PNG?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#131416",
+        "#D06B79",
+        "#703673",
+        "#EC9087",
+        "#2D2944"
+      ]
     },
     {
       "author": "Minimal",
@@ -582,7 +1083,14 @@
       "name": "Minimal 42",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Dropbox/Minimal%2042_resize_7.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Dropbox/IMG_6465.PNG?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#021E38",
+        "#304D6E",
+        "#293845",
+        "#526B87",
+        "#70849A"
+      ]
     },
     {
       "author": "Minimal",
@@ -590,7 +1098,14 @@
       "name": "Minimal 41",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Dropbox/Minimal%2041_resize_17.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Dropbox/IMG_6466.PNG?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#111717",
+        "#020E52",
+        "#082E6D",
+        "#0D518B",
+        "#2CAAD4"
+      ]
     },
     {
       "author": "Minimal",
@@ -598,7 +1113,14 @@
       "name": "Minimal 40",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Dropbox/Minimal%2040_resize_66.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Dropbox/Midnight%20Green.png?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#010101",
+        "#8E9387",
+        "#6B746B",
+        "#4A5751",
+        "#2C3B39"
+      ]
     },
     {
       "author": "Minimal",
@@ -606,7 +1128,14 @@
       "name": "Minimal 39",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Dropbox/Minimal%2039_resize_0.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Dropbox/Nature%20material.png?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#141323",
+        "#0E0755",
+        "#2F0671",
+        "#FEB28B",
+        "#2E314D"
+      ]
     },
     {
       "author": "Minimal",
@@ -614,7 +1143,14 @@
       "name": "Minimal 38",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Dropbox/Minimal%2038_resize_0.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Dropbox/mountain-valley-iphone-wallpaper-axellvak-night-mountain-deer.jpg?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#15182C",
+        "#302A4B",
+        "#6C5173",
+        "#8F698B",
+        "#CF8D8E"
+      ]
     },
     {
       "author": "Minimal",
@@ -622,7 +1158,14 @@
       "name": "Minimal 37",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Dropbox/Minimal%2037_resize_66.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Dropbox/mountain-valley-iphone-wallpaper-axellvak-night-mountain.jpg?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#0D1B44",
+        "#172F6F",
+        "#4E56B2",
+        "#2F4595",
+        "#726EC8"
+      ]
     },
     {
       "author": "Minimal",
@@ -630,7 +1173,14 @@
       "name": "Minimal 36",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Dropbox/Minimal%2036_resize_22.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Dropbox/mountain-valley-iphone-wallpaper-axellvak-sunrise-deer.jpg?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#290733",
+        "#31178A",
+        "#F7D3AE",
+        "#F5AE8F",
+        "#4F2EA8"
+      ]
     },
     {
       "author": "Minimal",
@@ -638,7 +1188,14 @@
       "name": "Minimal 35",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Dropbox/Minimal%2035_resize_70.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Dropbox/Purple%20%281%29.jpg?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#8F65F1",
+        "#000001",
+        "#AF8DF9",
+        "#372F48",
+        "#1A162B"
+      ]
     },
     {
       "author": "Minimal",
@@ -646,7 +1203,14 @@
       "name": "Minimal 34",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Dropbox/Minimal%2034_resize_19.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Dropbox/Red.jpg?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#FF4561",
+        "#010000",
+        "#FD918D",
+        "#FF6D75",
+        "#2B1919"
+      ]
     },
     {
       "author": "Minimal",
@@ -654,7 +1218,14 @@
       "name": "Minimal 33",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Dropbox/Minimal%2033_resize_61.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Dropbox/Rose%20Gold.png?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#F3AE8F",
+        "#010101",
+        "#F7C8B3",
+        "#261C1A",
+        "#493530"
+      ]
     },
     {
       "author": "Minimal",
@@ -662,7 +1233,14 @@
       "name": "Minimal 32",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Dropbox/Minimal%2032_resize_53.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Dropbox/Minimal%20Wallpaper%20%281%29.png?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#090A2D",
+        "#07046D",
+        "#2A2E74",
+        "#945B9C",
+        "#0C30CE"
+      ]
     },
     {
       "author": "Minimal",
@@ -670,7 +1248,14 @@
       "name": "Minimal 31",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Dropbox/Minimal%2031_resize_47.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Dropbox/Minimal%20Wallpaper%20%2810%29.png?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#141335",
+        "#4F2D58",
+        "#87475D",
+        "#AA6D67",
+        "#EFB596"
+      ]
     },
     {
       "author": "Minimal",
@@ -678,7 +1263,14 @@
       "name": "Minimal 30",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Dropbox/Minimal%2030_resize_39.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Dropbox/Minimal%20Wallpaper%20%282%29.png?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#151427",
+        "#2A234A",
+        "#6F1A53",
+        "#966890",
+        "#AF1258"
+      ]
     },
     {
       "author": "Minimal",
@@ -686,7 +1278,14 @@
       "name": "Minimal 29",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Dropbox/Minimal%2029_resize_53.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Dropbox/Minimal%20Wallpaper%20%284%29.png?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#131121",
+        "#CD8D98",
+        "#B66A87",
+        "#924C6F",
+        "#532B49"
+      ]
     },
     {
       "author": "Minimal",
@@ -694,7 +1293,14 @@
       "name": "Minimal 28",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Dropbox/Minimal%2028_resize_0.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Dropbox/Minimal%20Wallpaper%20%285%29.png?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#131122",
+        "#6F6FAD",
+        "#9480C2",
+        "#2C366B",
+        "#4C528C"
+      ]
     },
     {
       "author": "Minimal",
@@ -702,7 +1308,14 @@
       "name": "Minimal 27",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Dropbox/Minimal%2027_resize_47.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Dropbox/Minimal%20Wallpaper%20%286%29.png?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#131122",
+        "#056FB4",
+        "#12B0D2",
+        "#4E2E26",
+        "#8C4C2E"
+      ]
     },
     {
       "author": "Minimal",
@@ -710,7 +1323,14 @@
       "name": "Minimal 26",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Dropbox/Minimal%2026_resize_55.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Dropbox/Minimal%20Wallpaper%20%287%29.png?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#131121",
+        "#4F2D18",
+        "#8F5010",
+        "#AF6D0C",
+        "#CA8E0A"
+      ]
     },
     {
       "author": "Minimal",
@@ -718,7 +1338,14 @@
       "name": "Minimal 25",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Dropbox/Minimal%2025_resize_1.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Dropbox/Minimal%20Wallpaper%20%288%29.png?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#1B0946",
+        "#473079",
+        "#7B6B98",
+        "#B7ACB5",
+        "#F6F1D7"
+      ]
     },
     {
       "author": "Minimal",
@@ -726,7 +1353,14 @@
       "name": "Minimal 24",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Dropbox/Minimal%2024_resize_46.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Dropbox/Minimal%20Wallpaper%20%289%29.png?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#08062F",
+        "#18296F",
+        "#2D4A8E",
+        "#F6F5A8",
+        "#3665AF"
+      ]
     },
     {
       "author": "Minimal",
@@ -734,7 +1368,14 @@
       "name": "Minimal 23",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Dropbox/Minimal%2023_resize_78.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Dropbox/U1578968921.jpg?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#33294C",
+        "#1D152D",
+        "#FEFCFC",
+        "#8D284C",
+        "#B34D08"
+      ]
     },
     {
       "author": "Minimal",
@@ -742,7 +1383,14 @@
       "name": "Minimal 22",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Dropbox/Minimal%2022_resize_11.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Dropbox/U1579027343.jpg?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#110511",
+        "#4F1725",
+        "#8A1F23",
+        "#FDFDFC",
+        "#CF2712"
+      ]
     },
     {
       "author": "Minimal",
@@ -750,7 +1398,14 @@
       "name": "Minimal 21",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Dropbox/Minimal%2021_resize_56.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Dropbox/U1579956298.jpg?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#F61150",
+        "#F72E70",
+        "#0B0F6F",
+        "#F3508F",
+        "#4E2D92"
+      ]
     },
     {
       "author": "Minimal",
@@ -758,7 +1413,15 @@
       "name": "Minimal 20",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Dropbox/Minimal%2020_resize_5.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Dropbox/U1579987235.jpg?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#020001",
+        "#2F0015",
+        "#6E0127",
+        "#B00234",
+        "#EB0149"
+      ],
+      "amoled": true
     },
     {
       "author": "Minimal",
@@ -766,7 +1429,14 @@
       "name": "Minimal 19",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Dropbox/Minimal%2019_resize_17.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Dropbox/U1580127255.jpg?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#054F8E",
+        "#0171CD",
+        "#13AFEC",
+        "#2FCFF6",
+        "#022A58"
+      ]
     },
     {
       "author": "Minimal",
@@ -774,7 +1444,14 @@
       "name": "Minimal 18",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Dropbox/Minimal%2018_resize_34.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Dropbox/U1580655202.jpg?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#010001",
+        "#710133",
+        "#30012F",
+        "#D3042F",
+        "#F40A49"
+      ]
     },
     {
       "author": "Minimal",
@@ -782,7 +1459,14 @@
       "name": "Minimal 17",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Dropbox/Minimal%2017_resize_59.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Dropbox/U1580728577.jpg?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#020203",
+        "#331630",
+        "#74324B",
+        "#AD7174",
+        "#CA918C"
+      ]
     },
     {
       "author": "Minimal",
@@ -790,7 +1474,14 @@
       "name": "Minimal 16",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Dropbox/Minimal%2016_resize_2.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Dropbox/U1580884045.jpg?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#0E0A0A",
+        "#FE6E31",
+        "#2C1431",
+        "#B03050",
+        "#522826"
+      ]
     },
     {
       "author": "Minimal",
@@ -798,7 +1489,14 @@
       "name": "Minimal 15",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Dropbox/Minimal%2015_resize_27.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Dropbox/U1580991515.jpg?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#090132",
+        "#2E1372",
+        "#6F2ACD",
+        "#B42AB9",
+        "#F1516B"
+      ]
     },
     {
       "author": "Minimal",
@@ -806,7 +1504,14 @@
       "name": "Minimal 14",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Dropbox/Minimal%2014_resize_51.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Dropbox/U1581146637.jpg?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#2F0935",
+        "#8F0A4F",
+        "#CC004D",
+        "#020001",
+        "#AC1771"
+      ]
     },
     {
       "author": "Minimal",
@@ -814,7 +1519,14 @@
       "name": "Minimal 13",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Dropbox/Minimal%2013_resize_0.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Dropbox/U1581241909.jpg?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#371938",
+        "#FBAF68",
+        "#B12669",
+        "#F37073",
+        "#F7D1D1"
+      ]
     },
     {
       "author": "Minimal",
@@ -822,7 +1534,14 @@
       "name": "Minimal 12",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Dropbox/Minimal%2012_resize_42.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Dropbox/U1581275777.jpg?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#010102",
+        "#045270",
+        "#06CBCC",
+        "#06364B",
+        "#061827"
+      ]
     },
     {
       "author": "Minimal",
@@ -830,7 +1549,14 @@
       "name": "Minimal 11",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Dropbox/Minimal%2011_resize_3.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Dropbox/U1581532613.jpg?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#060505",
+        "#CC2551",
+        "#D75577",
+        "#291418",
+        "#4C262F"
+      ]
     },
     {
       "author": "Minimal",
@@ -838,7 +1564,14 @@
       "name": "Minimal 10",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Dropbox/Minimal%2010_resize_49.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Dropbox/U1581562512.jpg?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#D06B88",
+        "#3F3250",
+        "#F2AA49",
+        "#E28D66",
+        "#FCEE53"
+      ]
     },
     {
       "author": "Minimal",
@@ -846,7 +1579,14 @@
       "name": "Minimal 09",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Dropbox/Minimal%2009_resize_92.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Dropbox/U1581912407.jpg?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#3F0258",
+        "#060406",
+        "#301830",
+        "#3C1988",
+        "#4F2FA7"
+      ]
     },
     {
       "author": "Minimal",
@@ -854,7 +1594,14 @@
       "name": "Minimal wolf",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Dropbox/Minimal%20wolf_resize_57.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Dropbox/57302.jpg?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#2A1B2A",
+        "#712B49",
+        "#AA3558",
+        "#CB506B",
+        "#E4897B"
+      ]
     },
     {
       "author": "Minimal",
@@ -862,7 +1609,14 @@
       "name": "Minimal Sunset",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Dropbox/Minimal%20Sunset_resize_18.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Dropbox/orsrc17741.jpg?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#000000",
+        "#FEB556",
+        "#895C42",
+        "#FDFDFA",
+        "#D7844C"
+      ]
     },
     {
       "author": "Minimal",
@@ -870,7 +1624,14 @@
       "name": "PUBG 02",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Dropbox/PUBG%2002_resize_42.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Dropbox/PUBG-helmet-Wallpaper-886x1920-.jpg?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#FAA71A",
+        "#4E4E4D",
+        "#343434",
+        "#D68718",
+        "#676767"
+      ]
     },
     {
       "author": "Minimal",
@@ -878,7 +1639,14 @@
       "name": "PUBG 01",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Dropbox/PUBG%2001_resize_11.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Dropbox/One-man-army-white-Wallpaper-1019x2208.jpg?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#F4F4F5",
+        "#070707",
+        "#D4D4D6",
+        "#ACACAD",
+        "#2D2D2D"
+      ]
     },
     {
       "author": "Minimal",
@@ -886,7 +1654,14 @@
       "name": "Minimal 08",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Dropbox/Minimal%2008_resize_63.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Dropbox/Minimal-Wallpaper-HD-for-Phone-128.jpeg?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#FDB758",
+        "#C8C5AC",
+        "#E7C58A",
+        "#F5E8D2",
+        "#D98636"
+      ]
     },
     {
       "author": "Minimal",
@@ -894,7 +1669,14 @@
       "name": "Minimal 07",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Dropbox/Minimal%2007_resize_38.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Dropbox/Minimal-Wallpaper-HD-for-Phone-127.jpeg?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#EBF5EA",
+        "#739191",
+        "#CCD8D5",
+        "#95ADAB",
+        "#4A6B78"
+      ]
     },
     {
       "author": "Minimal",
@@ -902,7 +1684,14 @@
       "name": "Purple Sky",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Dropbox/Purple%20Sky_resize_82.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Dropbox/Minimal-Wallpaper-HD-for-Phone-121.jpg?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#CF74F3",
+        "#9059EF",
+        "#162892",
+        "#F787DD",
+        "#6648D8"
+      ]
     },
     {
       "author": "Minimal",
@@ -910,7 +1699,14 @@
       "name": "Mountain",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Dropbox/Mountain_resize_85.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Dropbox/Minimal-Wallpaper-HD-for-Phone-114.jpg?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#FCF8F6",
+        "#FDB7B1",
+        "#F0C7EC",
+        "#BBA7B0",
+        "#90798B"
+      ]
     },
     {
       "author": "Minimal",
@@ -918,7 +1714,14 @@
       "name": "WorkSpace",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Dropbox/WorkSpace_resize_30.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Dropbox/Minimal-Wallpaper-HD-for-Phone-098.jpg?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#0171CF",
+        "#D2D5D5",
+        "#12151A",
+        "#FAFAFA",
+        "#899096"
+      ]
     },
     {
       "author": "Minim",
@@ -926,7 +1729,14 @@
       "name": "Desert",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Dropbox/Desert_resize_98.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Dropbox/Minimal-Wallpaper-HD-for-Phone-071.jpg?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#F7AD67",
+        "#FAD292",
+        "#FBF4CC",
+        "#F09835",
+        "#B26B33"
+      ]
     },
     {
       "author": "Minimal",
@@ -934,7 +1744,14 @@
       "name": "Riding ",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Dropbox/Riding%20_resize_46.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Dropbox/Minimal-Wallpaper-HD-for-Phone-069.jpg?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#384653",
+        "#56BFEF",
+        "#E9EDF2",
+        "#CBD0D6",
+        "#1B1F28"
+      ]
     },
     {
       "author": "Minimal",
@@ -942,7 +1759,14 @@
       "name": "Google",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Dropbox/Google_resize_21.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Dropbox/Minimal-Wallpaper-HD-for-Phone-038.jpg?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#330F41",
+        "#4D3664",
+        "#AF70B1",
+        "#326D73",
+        "#DB3B7A"
+      ]
     },
     {
       "author": "Minimal",
@@ -950,7 +1774,14 @@
       "name": "Minimal 06",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Dropbox/Minimal%2006_resize_9.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Dropbox/Minimal-Wallpaper-HD-for-Phone-023.jpg?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#FEFEFF",
+        "#504D8F",
+        "#D4D1E9",
+        "#B2B0CF",
+        "#8C89B3"
+      ]
     },
     {
       "author": "Minimal",
@@ -958,7 +1789,14 @@
       "name": "Minimal 05",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Dropbox/Minimal%2005_resize_86.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Dropbox/Minimal-Wallpaper-HD-for-Phone-025.jpg?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#333654",
+        "#F3E8DC",
+        "#C8BCB5",
+        "#8E8B97",
+        "#656578"
+      ]
     },
     {
       "author": "Minimal",
@@ -966,7 +1804,14 @@
       "name": "Minimal 04",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Dropbox/Minimal%2004_resize_55.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Dropbox/Minimal-Wallpaper-HD-for-Phone-020.jpg?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#397CBB",
+        "#22295D",
+        "#2B5591",
+        "#6D8C9B",
+        "#506B89"
+      ]
     },
     {
       "author": "Minimal",
@@ -974,7 +1819,14 @@
       "name": "Batman",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Dropbox/Batman_resize_42.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Dropbox/Minimal-Wallpaper-HD-for-Phone-017.jpg?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#293134",
+        "#E6C6B7",
+        "#4D492D",
+        "#D3A618",
+        "#8A7426"
+      ]
     },
     {
       "author": "Minimal",
@@ -982,7 +1834,14 @@
       "name": "Minimal 03",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Dropbox/Minimal%2003_resize_19.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Dropbox/Minimal-Wallpaper-HD-for-Phone-016.jpg?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#113E5D",
+        "#D6EAF5",
+        "#8AD1D9",
+        "#0C98AB",
+        "#0F768C"
+      ]
     },
     {
       "author": "Minimal",
@@ -990,7 +1849,14 @@
       "name": "Screen breaker",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Dropbox/Screen%20breaker_resize_63.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Dropbox/Minimal-Wallpaper-HD-for-Phone-014.jpg?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#EBEBEB",
+        "#2E2D2B",
+        "#B3B3B3",
+        "#929191",
+        "#727171"
+      ]
     },
     {
       "author": "Minimal",
@@ -998,7 +1864,14 @@
       "name": "Minimal Teal",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Dropbox/Minimal%20Teal_resize_25.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Dropbox/Minimal-Wallpaper-HD-for-Phone-005.jpg?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#71DAD3",
+        "#48486F",
+        "#48CDD0",
+        "#3E84A8",
+        "#A1E9D8"
+      ]
     },
     {
       "author": "Minimal",
@@ -1006,7 +1879,14 @@
       "name": "IceCream",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Dropbox/IceCream_resize_34.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Dropbox/Minimal-Wallpaper-HD-for-Phone-004.jpeg?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#310272",
+        "#521391",
+        "#DB514F",
+        "#F2712F",
+        "#912ECC"
+      ]
     },
     {
       "author": "Minimal",
@@ -1014,7 +1894,14 @@
       "name": "Minimal Car",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Dropbox/Minimal%20Car_resize_8.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Dropbox/Minimal-Wallpaper-HD-for-Phone-002.jpg?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#7BA8D1",
+        "#F0F0F2",
+        "#696D6F",
+        "#CDCFD2",
+        "#ADAFB2"
+      ]
     },
     {
       "author": "Minimal",
@@ -1022,7 +1909,15 @@
       "name": "Minimal Space",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Dropbox/Minimal%20Space_resize_66.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Dropbox/Minimal-Amoled-Black-Wallpaper-50.png?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#010101",
+        "#F7CF0F",
+        "#17252F",
+        "#534B11",
+        "#745641"
+      ],
+      "amoled": true
     },
     {
       "author": "Minimal",
@@ -1030,7 +1925,14 @@
       "name": "Minimal Amoled Night",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Dropbox/Minimal%20Amoled%20Night_resize_58.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Dropbox/Minimal-Amoled-Black-Wallpaper-38.jpg?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#873381",
+        "#13031D",
+        "#F9B4D6",
+        "#4A1A4C",
+        "#D093B6"
+      ]
     },
     {
       "author": "Minimal",
@@ -1038,7 +1940,14 @@
       "name": "Minimal 02",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Dropbox/Minimal%2002_resize_84.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Dropbox/Minimal-Amoled-Black-Wallpaper-11.jpg?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#16041E",
+        "#E81545",
+        "#9B27B1",
+        "#B9123A",
+        "#F69202"
+      ]
     },
     {
       "author": "Minimal",
@@ -1046,7 +1955,14 @@
       "name": "Joker Minimal",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Dropbox/Joker%20Minimal_resize_67.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Dropbox/Minimal-Amoled-Black-Wallpaper-10.jpg?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#1F222B",
+        "#E4E3ED",
+        "#4C4D56",
+        "#6A6B72",
+        "#8B8B93"
+      ]
     },
     {
       "author": "Minimal",
@@ -1054,7 +1970,14 @@
       "name": "SpacyMini",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Dropbox/SpacyMini_resize_42.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Dropbox/Minimal-Amoled-Black-Wallpaper-09.png?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#162F34",
+        "#F4926E",
+        "#4F5145",
+        "#FAC678",
+        "#175C6A"
+      ]
     },
     {
       "author": "Minimal",
@@ -1062,7 +1985,14 @@
       "name": "Horror",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Dropbox/Horror_resize_16.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Dropbox/Horror-Wallpaper-886x1920-.jpg?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#FF6600",
+        "#020101",
+        "#2E1309",
+        "#712F0F",
+        "#B1490D"
+      ]
     },
     {
       "author": "Minimal",
@@ -1070,7 +2000,14 @@
       "name": " Cute Panda",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Dropbox/Cute%20Panda_resize_81.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Dropbox/Cute-Panda-Wallpaper-886x1920-.jpg?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#F1F2F7",
+        "#6B6B6B",
+        "#CFCFD0",
+        "#B1B1B2",
+        "#919191"
+      ]
     },
     {
       "author": "Minimal",
@@ -1078,7 +2015,14 @@
       "name": "Angry Bird",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Dropbox/Angry%20Bird_resize_11.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Dropbox/1080x2400-HD-Wallpaper-333.jpg?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#D13037",
+        "#E45541",
+        "#702D2A",
+        "#0C0505",
+        "#F0B528"
+      ]
     },
     {
       "author": "AKB0N",
@@ -1086,7 +2030,14 @@
       "name": "Minimal Space ",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Dropbox/Minimal%20Space%20_resize_71.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Dropbox/U1586317888.jpg?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#21242D",
+        "#82EADB",
+        "#585268",
+        "#0F8E72",
+        "#65AFA8"
+      ]
     },
     {
       "author": "AKB0N",
@@ -1094,7 +2045,14 @@
       "name": "Minimalist 01",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Dropbox/Minimalist%2001_resize_21.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Minimal/Dropbox/168107_original_3240x5760.jpg?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#12142E",
+        "#171976",
+        "#F4CBAD",
+        "#D3528C",
+        "#702A8A"
+      ]
     }
   ]
 }
