@@ -6,7 +6,14 @@
       "name": "1",
       "thumbUrl": "https://akb0n.imgix.net/miui/1.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/miui/1.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#000000",
+        "#FC8A93",
+        "#30102B",
+        "#4C1752",
+        "#6B1531"
+      ]
     },
     {
       "author": "Xiaomi",
@@ -14,7 +21,15 @@
       "name": "2",
       "thumbUrl": "https://akb0n.imgix.net/miui/2.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/miui/2.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#000000",
+        "#013350",
+        "#0152AC",
+        "#008EB3",
+        "#8F70F2"
+      ],
+      "amoled": true
     },
     {
       "author": "Xiaomi",
@@ -22,7 +37,14 @@
       "name": "3",
       "thumbUrl": "https://akb0n.imgix.net/miui/3.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/miui/3.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#6D0518",
+        "#8D3044",
+        "#B16C8A",
+        "#B04C50",
+        "#D28D8F"
+      ]
     },
     {
       "author": "Xiaomi",
@@ -30,7 +52,14 @@
       "name": "4",
       "thumbUrl": "https://akb0n.imgix.net/miui/4.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/miui/4.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#EED3B4",
+        "#332F2C",
+        "#CFB196",
+        "#91978F",
+        "#53504C"
+      ]
     },
     {
       "author": "Xiaomi",
@@ -38,7 +67,15 @@
       "name": "5",
       "thumbUrl": "https://akb0n.imgix.net/miui/5.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/miui/5.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#030000",
+        "#300500",
+        "#702F00",
+        "#B16C02",
+        "#D28E03"
+      ],
+      "amoled": true
     },
     {
       "author": "Xiaomi",
@@ -46,7 +83,14 @@
       "name": "6",
       "thumbUrl": "https://akb0n.imgix.net/miui/6.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/miui/6.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#64BCD4",
+        "#85D5DE",
+        "#004F6C",
+        "#0091AD",
+        "#0DC6EA"
+      ]
     },
     {
       "author": "Xiaomi",
@@ -54,7 +98,14 @@
       "name": "7",
       "thumbUrl": "https://akb0n.imgix.net/miui/7.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/miui/7.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#000304",
+        "#03374A",
+        "#041A27",
+        "#067389",
+        "#0892AC"
+      ]
     },
     {
       "author": "Xiaomi",
@@ -62,7 +113,14 @@
       "name": "8",
       "thumbUrl": "https://akb0n.imgix.net/miui/8.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/miui/8.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#FFC7E6",
+        "#50346F",
+        "#D34E6F",
+        "#4D4EA8",
+        "#F86C76"
+      ]
     },
     {
       "author": "Xiaomi",
@@ -70,7 +128,14 @@
       "name": "9",
       "thumbUrl": "https://akb0n.imgix.net/miui/9.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/miui/9.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#DEDAB3",
+        "#AE7005",
+        "#D28C06",
+        "#925002",
+        "#D8A82C"
+      ]
     },
     {
       "author": "Xiaomi",
@@ -78,7 +143,14 @@
       "name": "10",
       "thumbUrl": "https://akb0n.imgix.net/miui/10.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/miui/10.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#060403",
+        "#2B170C",
+        "#887665",
+        "#6A5949",
+        "#502B11"
+      ]
     },
     {
       "author": "Xiaomi",
@@ -86,7 +158,14 @@
       "name": "11",
       "thumbUrl": "https://akb0n.imgix.net/miui/11.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/miui/11.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#F8CAB3",
+        "#DAD3DB",
+        "#D1904E",
+        "#F5B38E",
+        "#F5906E"
+      ]
     },
     {
       "author": "Xiaomi",
@@ -94,7 +173,14 @@
       "name": "12",
       "thumbUrl": "https://akb0n.imgix.net/miui/12.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/miui/12.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#AB683D",
+        "#95271B",
+        "#D18D51",
+        "#E9B777",
+        "#D04F35"
+      ]
     },
     {
       "author": "Xiaomi",
@@ -102,7 +188,14 @@
       "name": "13",
       "thumbUrl": "https://akb0n.imgix.net/miui/13.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/miui/13.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#C6ECD4",
+        "#B1EBAB",
+        "#93D48D",
+        "#CED096",
+        "#72BB6B"
+      ]
     },
     {
       "author": "Xiaomi",
@@ -110,7 +203,14 @@
       "name": "14",
       "thumbUrl": "https://akb0n.imgix.net/miui/14.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/miui/14.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#014C35",
+        "#062B18",
+        "#118A31",
+        "#729050",
+        "#54722D"
+      ]
     },
     {
       "author": "Xiaomi",
@@ -118,7 +218,14 @@
       "name": "15",
       "thumbUrl": "https://akb0n.imgix.net/miui/15.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/miui/15.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#ADD2E8",
+        "#487CAC",
+        "#6DADD4",
+        "#323755",
+        "#4A5370"
+      ]
     },
     {
       "author": "Xiaomi",
@@ -126,7 +233,14 @@
       "name": "16",
       "thumbUrl": "https://akb0n.imgix.net/miui/16.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/miui/16.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#0F244E",
+        "#134378",
+        "#356FAC",
+        "#4D96CB",
+        "#6EB5E3"
+      ]
     },
     {
       "author": "Xiaomi",
@@ -134,7 +248,14 @@
       "name": "17",
       "thumbUrl": "https://akb0n.imgix.net/miui/17.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/miui/17.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#B1BADA",
+        "#9194C9",
+        "#504D75",
+        "#E2BBCC",
+        "#30316E"
+      ]
     },
     {
       "author": "Xiaomi",
@@ -142,7 +263,14 @@
       "name": "18",
       "thumbUrl": "https://akb0n.imgix.net/miui/18.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/miui/18.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#2C2E74",
+        "#4D4490",
+        "#10104D",
+        "#6A75C5",
+        "#AE79A9"
+      ]
     },
     {
       "author": "Xiaomi",
@@ -150,7 +278,14 @@
       "name": "19",
       "thumbUrl": "https://akb0n.imgix.net/miui/19.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/miui/19.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#F5B9C7",
+        "#FEDAE5",
+        "#D48A8F",
+        "#D3A5B4",
+        "#B12E36"
+      ]
     },
     {
       "author": "Xiaomi",
@@ -158,7 +293,14 @@
       "name": "20",
       "thumbUrl": "https://akb0n.imgix.net/miui/20.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/miui/20.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#000101",
+        "#8EA9B3",
+        "#527589",
+        "#304856",
+        "#142734"
+      ]
     },
     {
       "author": "Xiaomi",
@@ -166,7 +308,14 @@
       "name": "21",
       "thumbUrl": "https://akb0n.imgix.net/miui/21.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/miui/21.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#010205",
+        "#51ADE9",
+        "#306D8F",
+        "#2F2B30",
+        "#B1B8CB"
+      ]
     },
     {
       "author": "Xiaomi",
@@ -174,7 +323,14 @@
       "name": "22",
       "thumbUrl": "https://akb0n.imgix.net/miui/22.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/miui/22.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#010204",
+        "#1B4D6C",
+        "#29698E",
+        "#0A2536",
+        "#3A82AC"
+      ]
     },
     {
       "author": "Xiaomi",
@@ -182,7 +338,14 @@
       "name": "23",
       "thumbUrl": "https://akb0n.imgix.net/miui/23.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/miui/23.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#6D8B98",
+        "#010B10",
+        "#4D6A76",
+        "#172B34",
+        "#314A55"
+      ]
     },
     {
       "author": "Xiaomi",
@@ -190,7 +353,14 @@
       "name": "24",
       "thumbUrl": "https://akb0n.imgix.net/miui/24.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/miui/24.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#000103",
+        "#6F756C",
+        "#91978A",
+        "#4B5451",
+        "#293538"
+      ]
     },
     {
       "author": "Xiaomi",
@@ -198,7 +368,14 @@
       "name": "25",
       "thumbUrl": "https://akb0n.imgix.net/miui/25.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/miui/25.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#000101",
+        "#326F92",
+        "#16364B",
+        "#091C27",
+        "#8DB8CB"
+      ]
     },
     {
       "author": "Xiaomi",
@@ -206,7 +383,14 @@
       "name": "26",
       "thumbUrl": "https://akb0n.imgix.net/miui/26.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/miui/26.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#03050D",
+        "#354875",
+        "#556EA8",
+        "#253255",
+        "#7894C4"
+      ]
     },
     {
       "author": "Xiaomi",
@@ -214,7 +398,14 @@
       "name": "27",
       "thumbUrl": "https://akb0n.imgix.net/miui/27.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/miui/27.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#040709",
+        "#6FADD0",
+        "#558EB0",
+        "#172931",
+        "#31576C"
+      ]
     },
     {
       "author": "Xiaomi",
@@ -222,7 +413,14 @@
       "name": "28",
       "thumbUrl": "https://akb0n.imgix.net/miui/28.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/miui/28.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#294756",
+        "#132A36",
+        "#6F8A93",
+        "#4C6A77",
+        "#010407"
+      ]
     },
     {
       "author": "Xiaomi",
@@ -230,7 +428,14 @@
       "name": "29",
       "thumbUrl": "https://akb0n.imgix.net/miui/29.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/miui/29.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#94B0EC",
+        "#B5CBF9",
+        "#02B6E6",
+        "#0291CC",
+        "#23286F"
+      ]
     },
     {
       "author": "Xiaomi",
@@ -238,7 +443,14 @@
       "name": "30",
       "thumbUrl": "https://akb0n.imgix.net/miui/30.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/miui/30.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#031810",
+        "#712B13",
+        "#B0A568",
+        "#0C4D38",
+        "#286F57"
+      ]
     },
     {
       "author": "Xiaomi",
@@ -246,7 +458,14 @@
       "name": "31",
       "thumbUrl": "https://akb0n.imgix.net/miui/31.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/miui/31.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#002C30",
+        "#036E6F",
+        "#B0B1AF",
+        "#94938D",
+        "#736756"
+      ]
     },
     {
       "author": "Xiaomi",
@@ -254,7 +473,14 @@
       "name": "32",
       "thumbUrl": "https://akb0n.imgix.net/miui/32.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/miui/32.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#111518",
+        "#89978B",
+        "#4E6B74",
+        "#704F2B",
+        "#4B3928"
+      ]
     },
     {
       "author": "Xiaomi",
@@ -262,7 +488,14 @@
       "name": "33",
       "thumbUrl": "https://akb0n.imgix.net/miui/33.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/miui/33.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#05344C",
+        "#E3E4E7",
+        "#0F516D",
+        "#2A7690",
+        "#4E90A7"
+      ]
     },
     {
       "author": "Xiaomi",
@@ -270,7 +503,14 @@
       "name": "34",
       "thumbUrl": "https://akb0n.imgix.net/miui/34.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/miui/34.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#441A00",
+        "#CC6C0F",
+        "#8E3501",
+        "#E49135",
+        "#120000"
+      ]
     },
     {
       "author": "Xiaomi",
@@ -278,7 +518,14 @@
       "name": "35",
       "thumbUrl": "https://akb0n.imgix.net/miui/35.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/miui/35.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#041515",
+        "#4E4D30",
+        "#014A53",
+        "#282F1B",
+        "#038B90"
+      ]
     },
     {
       "author": "Xiaomi",
@@ -286,7 +533,14 @@
       "name": "36",
       "thumbUrl": "https://akb0n.imgix.net/miui/36.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/miui/36.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#151C22",
+        "#522411",
+        "#8F4930",
+        "#AD6A4F",
+        "#4D464B"
+      ]
     },
     {
       "author": "Xiaomi",
@@ -294,7 +548,14 @@
       "name": "37",
       "thumbUrl": "https://akb0n.imgix.net/miui/37.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/miui/37.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#92CEC7",
+        "#532A36",
+        "#17141B",
+        "#B8E1CA",
+        "#92AE93"
+      ]
     },
     {
       "author": "Xiaomi",
@@ -302,7 +563,14 @@
       "name": "38",
       "thumbUrl": "https://akb0n.imgix.net/miui/38.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/miui/38.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#ECAFC7",
+        "#756864",
+        "#4E4B54",
+        "#0D162F",
+        "#CD8A90"
+      ]
     },
     {
       "author": "Xiaomi",
@@ -310,7 +578,14 @@
       "name": "39",
       "thumbUrl": "https://akb0n.imgix.net/miui/39.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/miui/39.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#00324C",
+        "#08506C",
+        "#4B2D32",
+        "#2E7089",
+        "#6B454C"
+      ]
     },
     {
       "author": "Xiaomi",
@@ -318,7 +593,14 @@
       "name": "40",
       "thumbUrl": "https://akb0n.imgix.net/miui/40.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/miui/40.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#2C92C6",
+        "#6DA4BF",
+        "#AE6956",
+        "#D28C71",
+        "#8D3938"
+      ]
     },
     {
       "author": "Xiaomi",
@@ -326,7 +608,14 @@
       "name": "41",
       "thumbUrl": "https://akb0n.imgix.net/miui/41.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/miui/41.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#91B2B8",
+        "#E4E6D2",
+        "#B3C7C5",
+        "#B37456",
+        "#4A4A4B"
+      ]
     },
     {
       "author": "Xiaomi",
@@ -334,7 +623,14 @@
       "name": "42",
       "thumbUrl": "https://akb0n.imgix.net/miui/42.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/miui/42.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#BCAC95",
+        "#AD736E",
+        "#502E2C",
+        "#301415",
+        "#8D5451"
+      ]
     },
     {
       "author": "Xiaomi",
@@ -342,7 +638,14 @@
       "name": "43",
       "thumbUrl": "https://akb0n.imgix.net/miui/43.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/miui/43.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#C88C4D",
+        "#702F10",
+        "#915028",
+        "#300E03",
+        "#967843"
+      ]
     },
     {
       "author": "Xiaomi",
@@ -350,7 +653,14 @@
       "name": "45",
       "thumbUrl": "https://akb0n.imgix.net/miui/45.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/miui/45.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#CEAF99",
+        "#4F1103",
+        "#6F2D0C",
+        "#AF7052",
+        "#904E33"
+      ]
     },
     {
       "author": "Xiaomi",
@@ -358,7 +668,13 @@
       "name": "46",
       "thumbUrl": "https://akb0n.imgix.net/miui/46.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/miui/46.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#947A69",
+        "#C6AA8B",
+        "#704D39",
+        "#3B0607"
+      ]
     },
     {
       "author": "Xiaomi",
@@ -366,7 +682,14 @@
       "name": "47",
       "thumbUrl": "https://akb0n.imgix.net/miui/47.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/miui/47.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#314759",
+        "#352B0E",
+        "#6B5329",
+        "#918951",
+        "#150D02"
+      ]
     },
     {
       "author": "Xiaomi",
@@ -374,7 +697,14 @@
       "name": "48",
       "thumbUrl": "https://akb0n.imgix.net/miui/48.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/miui/48.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#A28162",
+        "#8F5332",
+        "#CA8F50",
+        "#6F3625",
+        "#33120D"
+      ]
     },
     {
       "author": "Xiaomi",
@@ -382,7 +712,14 @@
       "name": "49",
       "thumbUrl": "https://akb0n.imgix.net/miui/49.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/miui/49.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#9CA2A4",
+        "#8B786E",
+        "#B08E72",
+        "#734C38",
+        "#AA7351"
+      ]
     },
     {
       "author": "Xiaomi",
@@ -390,7 +727,14 @@
       "name": "50",
       "thumbUrl": "https://akb0n.imgix.net/miui/50.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/miui/50.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#CFCFCE",
+        "#F7B006",
+        "#B1B1B0",
+        "#8F8F8F",
+        "#727271"
+      ]
     },
     {
       "author": "Xiaomi",
@@ -398,7 +742,14 @@
       "name": "51",
       "thumbUrl": "https://akb0n.imgix.net/miui/51.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/miui/51.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#FFFFFF",
+        "#000000",
+        "#919191",
+        "#707070",
+        "#D0D0D0"
+      ]
     },
     {
       "author": "Xiaomi",
@@ -406,7 +757,15 @@
       "name": "52",
       "thumbUrl": "https://akb0n.imgix.net/miui/52.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/miui/52.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#000000",
+        "#FEFEFE",
+        "#D0D0D0",
+        "#B0B0B0",
+        "#919191"
+      ],
+      "amoled": true
     },
     {
       "author": "Xiaomi",
@@ -414,7 +773,14 @@
       "name": "53",
       "thumbUrl": "https://akb0n.imgix.net/miui/53.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/miui/53.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#FFFFFF",
+        "#000000",
+        "#D2D2D2",
+        "#AEAEAE",
+        "#2E2E2E"
+      ]
     },
     {
       "author": "Xiaomi",
@@ -422,7 +788,14 @@
       "name": "54",
       "thumbUrl": "https://akb0n.imgix.net/miui/54.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/miui/54.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#AD8464",
+        "#6F2F0A",
+        "#2E1810",
+        "#924912",
+        "#B0702F"
+      ]
     },
     {
       "author": "Xiaomi",
@@ -430,7 +803,14 @@
       "name": "55",
       "thumbUrl": "https://akb0n.imgix.net/miui/55.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/miui/55.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#909090",
+        "#707070",
+        "#ADADAD",
+        "#505050",
+        "#D0D0D0"
+      ]
     },
     {
       "author": "Xiaomi",
@@ -438,7 +818,14 @@
       "name": "56",
       "thumbUrl": "https://akb0n.imgix.net/miui/56.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/miui/56.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#FFFFFF",
+        "#000000",
+        "#D1D1D1",
+        "#B0B0B0",
+        "#8E8E8E"
+      ]
     },
     {
       "author": "Xiaomi",
@@ -446,7 +833,15 @@
       "name": "57",
       "thumbUrl": "https://akb0n.imgix.net/miui/57.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/miui/57.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#000000",
+        "#FDFDFD",
+        "#D0D0D0",
+        "#AFAFAF",
+        "#919191"
+      ],
+      "amoled": true
     },
     {
       "author": "Xiaomi",
@@ -454,7 +849,15 @@
       "name": "58",
       "thumbUrl": "https://akb0n.imgix.net/miui/58.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/miui/58.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#000000",
+        "#FDFDFD",
+        "#B1B1B1",
+        "#D1D1D1",
+        "#909090"
+      ],
+      "amoled": true
     },
     {
       "author": "Xiaomi",
@@ -462,7 +865,14 @@
       "name": "59",
       "thumbUrl": "https://akb0n.imgix.net/miui/59.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/miui/59.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#FFFFFF",
+        "#000000",
+        "#D1D0D0",
+        "#515150",
+        "#91908F"
+      ]
     },
     {
       "author": "Xiaomi",
@@ -470,7 +880,15 @@
       "name": "60",
       "thumbUrl": "https://akb0n.imgix.net/miui/60.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/miui/60.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#000000",
+        "#F7F7F7",
+        "#CFCFCE",
+        "#B1B1B0",
+        "#90908F"
+      ],
+      "amoled": true
     },
     {
       "author": "Xiaomi",
@@ -478,7 +896,14 @@
       "name": "61",
       "thumbUrl": "https://akb0n.imgix.net/miui/61.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/miui/61.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#C9B6B0",
+        "#716C89",
+        "#D0926D",
+        "#B06A51",
+        "#B08E8E"
+      ]
     },
     {
       "author": "Xiaomi",
@@ -486,7 +911,14 @@
       "name": "62",
       "thumbUrl": "https://akb0n.imgix.net/miui/62.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/miui/62.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#AEBAE3",
+        "#4A72CB",
+        "#8E8DE4",
+        "#2D55B7",
+        "#72AFF6"
+      ]
     },
     {
       "author": "Xiaomi",
@@ -494,7 +926,14 @@
       "name": "63",
       "thumbUrl": "https://akb0n.imgix.net/miui/63.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/miui/63.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#B6CBCB",
+        "#D2AA74",
+        "#738E8E",
+        "#E1D4C3",
+        "#E8C88E"
+      ]
     },
     {
       "author": "Xiaomi",
@@ -502,7 +941,14 @@
       "name": "64",
       "thumbUrl": "https://akb0n.imgix.net/miui/64.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/miui/64.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#B3B5CE",
+        "#D9AAAF",
+        "#B1788F",
+        "#938DB1",
+        "#786C95"
+      ]
     },
     {
       "author": "Xiaomi",
@@ -510,7 +956,14 @@
       "name": "65",
       "thumbUrl": "https://akb0n.imgix.net/miui/65.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/miui/65.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#8E95A7",
+        "#354C6D",
+        "#6C758E",
+        "#CFB2B0",
+        "#AABAC5"
+      ]
     },
     {
       "author": "Xiaomi",
@@ -518,7 +971,14 @@
       "name": "66",
       "thumbUrl": "https://akb0n.imgix.net/miui/66.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/miui/66.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#193647",
+        "#508E79",
+        "#2C5368",
+        "#6E514B",
+        "#906E58"
+      ]
     },
     {
       "author": "Xiaomi",
@@ -526,7 +986,14 @@
       "name": "67",
       "thumbUrl": "https://akb0n.imgix.net/miui/67.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/miui/67.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#F6D2B3",
+        "#DAAA8B",
+        "#CE6C6C",
+        "#F28D57",
+        "#CF8CA9"
+      ]
     },
     {
       "author": "Xiaomi",
@@ -534,7 +1001,13 @@
       "name": "68",
       "thumbUrl": "https://akb0n.imgix.net/miui/68.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/miui/68.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#B1B5F1",
+        "#6777D1",
+        "#4959C6",
+        "#8B98E9"
+      ]
     },
     {
       "author": "Xiaomi",
@@ -542,7 +1015,14 @@
       "name": "69",
       "thumbUrl": "https://akb0n.imgix.net/miui/69.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/miui/69.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#DAB793",
+        "#B77750",
+        "#AB522C",
+        "#CD9467",
+        "#8F351C"
+      ]
     },
     {
       "author": "Xiaomi",
@@ -550,7 +1030,15 @@
       "name": "70",
       "thumbUrl": "https://akb0n.imgix.net/miui/70.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/miui/70.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#000000",
+        "#FDFDFD",
+        "#CFCFCF",
+        "#90908F",
+        "#AFAFAE"
+      ],
+      "amoled": true
     },
     {
       "author": "Xiaomi",
@@ -558,7 +1046,14 @@
       "name": "71",
       "thumbUrl": "https://akb0n.imgix.net/miui/71.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/miui/71.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#010102",
+        "#4D2907",
+        "#764B0F",
+        "#CD9331",
+        "#936D2C"
+      ]
     },
     {
       "author": "Xiaomi",
@@ -566,7 +1061,14 @@
       "name": "72",
       "thumbUrl": "https://akb0n.imgix.net/miui/72.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/miui/72.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#BCAC95",
+        "#AE736E",
+        "#502D2C",
+        "#2F1315",
+        "#8E5351"
+      ]
     },
     {
       "author": "Xiaomi",
@@ -574,7 +1076,14 @@
       "name": "73",
       "thumbUrl": "https://akb0n.imgix.net/miui/73.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/miui/73.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#143529",
+        "#B0B7AB",
+        "#97A78D",
+        "#CFD2D0",
+        "#79886C"
+      ]
     },
     {
       "author": "Xiaomi",
@@ -582,7 +1091,14 @@
       "name": "74",
       "thumbUrl": "https://akb0n.imgix.net/miui/74.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/miui/74.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#F26971",
+        "#F7AC90",
+        "#B02737",
+        "#F3D6CC",
+        "#D59392"
+      ]
     },
     {
       "author": "Xiaomi",
@@ -590,7 +1106,14 @@
       "name": "75",
       "thumbUrl": "https://akb0n.imgix.net/miui/75.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/miui/75.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#CCD0E6",
+        "#AAB3D7",
+        "#8D92CD",
+        "#5470AB",
+        "#3C5691"
+      ]
     },
     {
       "author": "Xiaomi",
@@ -598,7 +1121,14 @@
       "name": "76",
       "thumbUrl": "https://akb0n.imgix.net/miui/76.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/miui/76.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#2D2D2F",
+        "#4C4F53",
+        "#6B6E73",
+        "#8B8F93",
+        "#A8ADB1"
+      ]
     },
     {
       "author": "Xiaomi",
@@ -606,7 +1136,14 @@
       "name": "77",
       "thumbUrl": "https://akb0n.imgix.net/miui/77.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/miui/77.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#D5C7C4",
+        "#8797B0",
+        "#687A97",
+        "#AAB6C5",
+        "#B01111"
+      ]
     },
     {
       "author": "Xiaomi",
@@ -614,7 +1151,14 @@
       "name": "78",
       "thumbUrl": "https://akb0n.imgix.net/miui/78.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/miui/78.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#0E3424",
+        "#91968B",
+        "#6F786A",
+        "#ADB1AC",
+        "#4E594B"
+      ]
     },
     {
       "author": "Xiaomi",
@@ -622,7 +1166,15 @@
       "name": "79",
       "thumbUrl": "https://akb0n.imgix.net/miui/79.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/miui/79.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#000000",
+        "#FDFDFD",
+        "#AFAFAF",
+        "#CECECE",
+        "#929292"
+      ],
+      "amoled": true
     },
     {
       "author": "Xiaomi",
@@ -630,7 +1182,15 @@
       "name": "80",
       "thumbUrl": "https://akb0n.imgix.net/miui/80.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/miui/80.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#000000",
+        "#FDFDFD",
+        "#D0CFCF",
+        "#B1B0AF",
+        "#908F8E"
+      ],
+      "amoled": true
     },
     {
       "author": "Xiaomi",
@@ -638,7 +1198,14 @@
       "name": "81",
       "thumbUrl": "https://akb0n.imgix.net/miui/81.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/miui/81.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#7689AC",
+        "#576B8E",
+        "#B5CAEA",
+        "#394E70",
+        "#95A7C9"
+      ]
     },
     {
       "author": "Xiaomi",
@@ -646,7 +1213,14 @@
       "name": "82",
       "thumbUrl": "https://akb0n.imgix.net/miui/82.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/miui/82.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#28382C",
+        "#B1C5D4",
+        "#0B1819",
+        "#4F5446",
+        "#90A9B8"
+      ]
     },
     {
       "author": "Xiaomi",
@@ -654,7 +1228,14 @@
       "name": "83",
       "thumbUrl": "https://akb0n.imgix.net/miui/83.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/miui/83.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#C9C9C8",
+        "#736C6D",
+        "#948C88",
+        "#524D51",
+        "#B6B0AB"
+      ]
     },
     {
       "author": "Xiaomi",
@@ -662,7 +1243,14 @@
       "name": "84",
       "thumbUrl": "https://akb0n.imgix.net/miui/84.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/miui/84.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#8BA2BA",
+        "#0E0F14",
+        "#2A2B34",
+        "#4D4B56",
+        "#6A6976"
+      ]
     },
     {
       "author": "Xiaomi",
@@ -670,7 +1258,14 @@
       "name": "85",
       "thumbUrl": "https://akb0n.imgix.net/miui/85.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/miui/85.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#121213",
+        "#2B2C2F",
+        "#4E4F51",
+        "#726B66",
+        "#677A8E"
+      ]
     },
     {
       "author": "Xiaomi",
@@ -678,7 +1273,14 @@
       "name": "86",
       "thumbUrl": "https://akb0n.imgix.net/miui/86.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/miui/86.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#31272A",
+        "#C4CDDA",
+        "#6D372B",
+        "#E7EEF5",
+        "#AE6F51"
+      ]
     },
     {
       "author": "Xiaomi",
@@ -686,7 +1288,14 @@
       "name": "87",
       "thumbUrl": "https://akb0n.imgix.net/miui/87.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/miui/87.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#2D332D",
+        "#4F524D",
+        "#D1D5D6",
+        "#141A16",
+        "#AEB5B1"
+      ]
     },
     {
       "author": "Xiaomi",
@@ -694,7 +1303,14 @@
       "name": "88",
       "thumbUrl": "https://akb0n.imgix.net/miui/88.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/miui/88.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#FFFFFF",
+        "#010101",
+        "#2E2E2E",
+        "#D1D1D1",
+        "#AFAFAF"
+      ]
     },
     {
       "author": "Xiaomi",
@@ -702,7 +1318,14 @@
       "name": "89",
       "thumbUrl": "https://akb0n.imgix.net/miui/89.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/miui/89.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#FEFEFE",
+        "#000000",
+        "#4C4C4C",
+        "#D3D3D3",
+        "#323232"
+      ]
     },
     {
       "author": "Xiaomi",
@@ -710,7 +1333,14 @@
       "name": "90",
       "thumbUrl": "https://akb0n.imgix.net/miui/90.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/miui/90.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#FFFFFF",
+        "#000000",
+        "#525253",
+        "#717171",
+        "#CDCDCD"
+      ]
     },
     {
       "author": "Xiaomi",
@@ -718,7 +1348,14 @@
       "name": "91",
       "thumbUrl": "https://akb0n.imgix.net/miui/91.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/miui/91.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#D6CDCB",
+        "#F3E9E3",
+        "#AB9793",
+        "#B2504F",
+        "#942F31"
+      ]
     },
     {
       "author": "Xiaomi",
@@ -726,7 +1363,15 @@
       "name": "92",
       "thumbUrl": "https://akb0n.imgix.net/miui/92.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/miui/92.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#000000",
+        "#FCFCFC",
+        "#D0CFCF",
+        "#B1B1B1",
+        "#929191"
+      ],
+      "amoled": true
     },
     {
       "author": "Xiaomi",
@@ -734,7 +1379,14 @@
       "name": "93",
       "thumbUrl": "https://akb0n.imgix.net/miui/93.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/miui/93.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#B1CFD2",
+        "#D2ECF0",
+        "#69BA9B",
+        "#2F96AD",
+        "#76C6D2"
+      ]
     },
     {
       "author": "Xiaomi",
@@ -742,7 +1394,14 @@
       "name": "94",
       "thumbUrl": "https://akb0n.imgix.net/miui/94.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/miui/94.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#B7D2D7",
+        "#6EB3D6",
+        "#294DAB",
+        "#568ECB",
+        "#013DA5"
+      ]
     },
     {
       "author": "Xiaomi",
@@ -750,7 +1409,15 @@
       "name": "95",
       "thumbUrl": "https://akb0n.imgix.net/miui/95.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/miui/95.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#000000",
+        "#FDFDFD",
+        "#B3B2B1",
+        "#CECECE",
+        "#707070"
+      ],
+      "amoled": true
     },
     {
       "author": "Xiaomi",
@@ -758,7 +1425,14 @@
       "name": "96",
       "thumbUrl": "https://akb0n.imgix.net/miui/96.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/miui/96.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#F38E4C",
+        "#FEF5D0",
+        "#EA8A76",
+        "#F0AE91",
+        "#F5D5AB"
+      ]
     },
     {
       "author": "Xiaomi",
@@ -766,7 +1440,14 @@
       "name": "97",
       "thumbUrl": "https://akb0n.imgix.net/miui/97.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/miui/97.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#B8A58D",
+        "#D9C9AF",
+        "#946A4C",
+        "#EEE2CE",
+        "#B1845C"
+      ]
     },
     {
       "author": "Xiaomi",
@@ -774,7 +1455,14 @@
       "name": "98",
       "thumbUrl": "https://akb0n.imgix.net/miui/98.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/miui/98.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#FEFEFE",
+        "#000000",
+        "#D5D5D5",
+        "#4F4F4F",
+        "#B6B6B6"
+      ]
     },
     {
       "author": "Xiaomi",
@@ -782,7 +1470,14 @@
       "name": "99",
       "thumbUrl": "https://akb0n.imgix.net/miui/99.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/miui/99.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#FEFEFE",
+        "#000000",
+        "#D0D0D0",
+        "#737373",
+        "#AEAEAE"
+      ]
     },
     {
       "author": "Xiaomi",
@@ -790,7 +1485,14 @@
       "name": "100",
       "thumbUrl": "https://akb0n.imgix.net/miui/100.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/miui/100.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#FEFEFE",
+        "#000000",
+        "#D3D3D3",
+        "#909090",
+        "#2F2F2F"
+      ]
     },
     {
       "author": "Xiaomi",
@@ -798,7 +1500,14 @@
       "name": "101",
       "thumbUrl": "https://akb0n.imgix.net/miui/101.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/miui/101.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#FEFEFE",
+        "#000000",
+        "#D2D2D2",
+        "#B2B2B2",
+        "#343434"
+      ]
     },
     {
       "author": "Xiaomi",
@@ -806,7 +1515,15 @@
       "name": "102",
       "thumbUrl": "https://akb0n.imgix.net/miui/102.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/miui/102.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#000000",
+        "#F9F9F9",
+        "#D1D1D0",
+        "#AEAEAE",
+        "#90908F"
+      ],
+      "amoled": true
     },
     {
       "author": "Xiaomi",
@@ -814,7 +1531,15 @@
       "name": "103",
       "thumbUrl": "https://akb0n.imgix.net/miui/103.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/miui/103.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#000000",
+        "#FDFDFD",
+        "#CFCFCF",
+        "#505050",
+        "#929292"
+      ],
+      "amoled": true
     },
     {
       "author": "Xiaomi",
@@ -822,7 +1547,15 @@
       "name": "104",
       "thumbUrl": "https://akb0n.imgix.net/miui/104.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/miui/104.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#000000",
+        "#F8F8F8",
+        "#CFCFCF",
+        "#B1B1B1",
+        "#919191"
+      ],
+      "amoled": true
     },
     {
       "author": "Xiaomi",
@@ -830,7 +1563,14 @@
       "name": "105",
       "thumbUrl": "https://akb0n.imgix.net/miui/105.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/miui/105.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#A6A59B",
+        "#AD9172",
+        "#937151",
+        "#D3C7B2",
+        "#755031"
+      ]
     }
   ]
 }
