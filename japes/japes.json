@@ -6,7 +6,14 @@
       "name": "1",
       "thumbUrl": "https://akbon.imgix.net/japes/1.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/japes/1.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#340034",
+        "#352D6A",
+        "#7800AB",
+        "#AD0013",
+        "#2C0372"
+      ]
     },
     {
       "author": "Suitcase Labs",
@@ -14,7 +21,14 @@
       "name": "2",
       "thumbUrl": "https://akbon.imgix.net/japes/2.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/japes/2.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#D4D2D1",
+        "#B698E2",
+        "#DB76A8",
+        "#EE954E",
+        "#E87776"
+      ]
     },
     {
       "author": "Suitcase Labs",
@@ -22,7 +36,15 @@
       "name": "3",
       "thumbUrl": "https://akbon.imgix.net/japes/3.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/japes/3.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#060606",
+        "#0F2954",
+        "#483169",
+        "#7552AA",
+        "#0E488B"
+      ],
+      "amoled": true
     },
     {
       "author": "Suitcase Labs",
@@ -30,7 +52,12 @@
       "name": "4",
       "thumbUrl": "https://akbon.imgix.net/japes/4.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/japes/4.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#4E2647",
+        "#291835",
+        "#30296D"
+      ]
     },
     {
       "author": "Suitcase Labs",
@@ -38,7 +65,12 @@
       "name": "5",
       "thumbUrl": "https://akbon.imgix.net/japes/5.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/japes/5.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#10B771",
+        "#27C6AF",
+        "#36CEE3"
+      ]
     },
     {
       "author": "Suitcase Labs",
@@ -46,7 +78,14 @@
       "name": "6",
       "thumbUrl": "https://akbon.imgix.net/japes/6.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/japes/6.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#010101",
+        "#525252",
+        "#313131",
+        "#868686"
+      ],
+      "amoled": true
     },
     {
       "author": "Suitcase Labs",
@@ -54,7 +93,14 @@
       "name": "7",
       "thumbUrl": "https://akbon.imgix.net/japes/7.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/japes/7.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#010101",
+        "#545454",
+        "#313131",
+        "#868686"
+      ],
+      "amoled": true
     },
     {
       "author": "Suitcase Labs",
@@ -62,7 +108,11 @@
       "name": "8",
       "thumbUrl": "https://akbon.imgix.net/japes/8.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/japes/8.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#FAFAFA",
+        "#D0D0D0"
+      ]
     },
     {
       "author": "Suitcase Labs",
@@ -70,7 +120,11 @@
       "name": "9",
       "thumbUrl": "https://akbon.imgix.net/japes/9.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/japes/9.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#FBFBFB",
+        "#DCDCDC"
+      ]
     },
     {
       "author": "Suitcase Labs",
@@ -78,7 +132,10 @@
       "name": "10",
       "thumbUrl": "https://akbon.imgix.net/japes/10.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/japes/10.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#2F2F2F"
+      ]
     },
     {
       "author": "Suitcase Labs",
@@ -86,7 +143,11 @@
       "name": "11",
       "thumbUrl": "https://akbon.imgix.net/japes/11.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/japes/11.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#FF5082",
+        "#FF8BA7"
+      ]
     },
     {
       "author": "Suitcase Labs",
@@ -94,7 +155,12 @@
       "name": "12",
       "thumbUrl": "https://akbon.imgix.net/japes/12.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/japes/12.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#15A0FF",
+        "#51ADFF",
+        "#78C1FF"
+      ]
     },
     {
       "author": "Suitcase Labs",
@@ -102,7 +168,11 @@
       "name": "13",
       "thumbUrl": "https://akbon.imgix.net/japes/13.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/japes/13.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#00AC7B",
+        "#00825D"
+      ]
     },
     {
       "author": "Suitcase Labs",
@@ -110,7 +180,11 @@
       "name": "14",
       "thumbUrl": "https://akbon.imgix.net/japes/14.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/japes/14.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#E95F00",
+        "#B64A00"
+      ]
     },
     {
       "author": "Suitcase Labs",
@@ -118,7 +192,14 @@
       "name": "15",
       "thumbUrl": "https://akbon.imgix.net/japes/15.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/japes/15.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#FFAA00",
+        "#FCFDFD",
+        "#010000",
+        "#D28B00",
+        "#D0D1D1"
+      ]
     },
     {
       "author": "Suitcase Labs",
@@ -126,7 +207,15 @@
       "name": "16",
       "thumbUrl": "https://akbon.imgix.net/japes/16.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/japes/16.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#000000",
+        "#FCFCFC",
+        "#FFA900",
+        "#B1B1B1",
+        "#919192"
+      ],
+      "amoled": true
     },
     {
       "author": "Suitcase Labs",
@@ -134,7 +223,14 @@
       "name": "17",
       "thumbUrl": "https://akbon.imgix.net/japes/17.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/japes/17.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#FFFFFF",
+        "#000000",
+        "#A8A8A8",
+        "#CECECE",
+        "#6A6A6A"
+      ]
     },
     {
       "author": "Suitcase Labs",
@@ -142,7 +238,14 @@
       "name": "18",
       "thumbUrl": "https://akbon.imgix.net/japes/18.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/japes/18.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#FEFEFE",
+        "#000000",
+        "#D1D0D1",
+        "#8E8E8E",
+        "#AFAFAF"
+      ]
     },
     {
       "author": "Suitcase Labs",
@@ -150,7 +253,14 @@
       "name": "19",
       "thumbUrl": "https://akbon.imgix.net/japes/19.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/japes/19.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#FAFAFA",
+        "#CFCFCF",
+        "#B0B0B0",
+        "#909090",
+        "#707070"
+      ]
     },
     {
       "author": "Suitcase Labs",
@@ -158,7 +268,15 @@
       "name": "20",
       "thumbUrl": "https://akbon.imgix.net/japes/20.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/japes/20.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#000000",
+        "#FDFDFD",
+        "#CBCBCB",
+        "#767676",
+        "#B1B1B1"
+      ],
+      "amoled": true
     },
     {
       "author": "Suitcase Labs",
@@ -166,7 +284,14 @@
       "name": "21",
       "thumbUrl": "https://akbon.imgix.net/japes/21.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/japes/21.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#470AAF",
+        "#D50C35",
+        "#E5504F",
+        "#4A3158",
+        "#741B76"
+      ]
     },
     {
       "author": "Suitcase Labs",
@@ -174,7 +299,14 @@
       "name": "22",
       "thumbUrl": "https://akbon.imgix.net/japes/22.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/japes/22.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#0BD862",
+        "#FFC50C",
+        "#470AB0",
+        "#FF7119",
+        "#751B77"
+      ]
     },
     {
       "author": "Suitcase Labs",
@@ -182,7 +314,14 @@
       "name": "23",
       "thumbUrl": "https://akbon.imgix.net/japes/23.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/japes/23.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#FFAC1B",
+        "#7A12E1",
+        "#480AB1",
+        "#010091",
+        "#FBCD4A"
+      ]
     },
     {
       "author": "Suitcase Labs",
@@ -190,7 +329,14 @@
       "name": "24",
       "thumbUrl": "https://akbon.imgix.net/japes/24.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/japes/24.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#FFC638",
+        "#470AB0",
+        "#FEF1B5",
+        "#0B0179",
+        "#B3A891"
+      ]
     },
     {
       "author": "Suitcase Labs",
@@ -198,7 +344,15 @@
       "name": "25",
       "thumbUrl": "https://akbon.imgix.net/japes/25.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/japes/25.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#000000",
+        "#FFFFFF",
+        "#D3D3D3",
+        "#AFAFAF",
+        "#919191"
+      ],
+      "amoled": true
     },
     {
       "author": "Suitcase Labs",
@@ -206,7 +360,14 @@
       "name": "26",
       "thumbUrl": "https://akbon.imgix.net/japes/26.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/japes/26.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#FFAA00",
+        "#FFFFFF",
+        "#000000",
+        "#D38C00",
+        "#D1D1D1"
+      ]
     },
     {
       "author": "Suitcase Labs",
@@ -214,7 +375,14 @@
       "name": "27",
       "thumbUrl": "https://akbon.imgix.net/japes/27.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/japes/27.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#FFFFFF",
+        "#000000",
+        "#D2D2D2",
+        "#909090",
+        "#717171"
+      ]
     },
     {
       "author": "Suitcase Labs",
@@ -222,7 +390,14 @@
       "name": "28",
       "thumbUrl": "https://akbon.imgix.net/japes/28.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/japes/28.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#FFAA00",
+        "#000000",
+        "#FFFEFE",
+        "#FFE7D4",
+        "#FFC791"
+      ]
     },
     {
       "author": "Suitcase Labs",
@@ -230,7 +405,14 @@
       "name": "29",
       "thumbUrl": "https://akbon.imgix.net/japes/29.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/japes/29.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#FFAA00",
+        "#FFFFFF",
+        "#000000",
+        "#939393",
+        "#D48D00"
+      ]
     },
     {
       "author": "Suitcase Labs",
@@ -238,7 +420,14 @@
       "name": "30",
       "thumbUrl": "https://akbon.imgix.net/japes/30.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/japes/30.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#D02A36",
+        "#6F0BA9",
+        "#260166",
+        "#6A1045",
+        "#911479"
+      ]
     },
     {
       "author": "Suitcase Labs",
@@ -246,7 +435,14 @@
       "name": "31",
       "thumbUrl": "https://akbon.imgix.net/japes/31.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/japes/31.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#FFAA00",
+        "#000000",
+        "#FEFEFD",
+        "#D1D1D1",
+        "#FFB453"
+      ]
     },
     {
       "author": "Suitcase Labs",
@@ -254,7 +450,14 @@
       "name": "32",
       "thumbUrl": "https://akbon.imgix.net/japes/32.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/japes/32.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#F4462F",
+        "#D63570",
+        "#B52990",
+        "#E92C08",
+        "#561794"
+      ]
     },
     {
       "author": "Suitcase Labs",
@@ -262,7 +465,14 @@
       "name": "33",
       "thumbUrl": "https://akbon.imgix.net/japes/33.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/japes/33.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#3530B8",
+        "#28056E",
+        "#1B3677",
+        "#1C92CB",
+        "#1C72AE"
+      ]
     },
     {
       "author": "Suitcase Labs",
@@ -270,7 +480,12 @@
       "name": "34",
       "thumbUrl": "https://akbon.imgix.net/japes/34.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/japes/34.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#500052",
+        "#320033",
+        "#8C008F"
+      ]
     },
     {
       "author": "Suitcase Labs",
@@ -278,7 +493,11 @@
       "name": "35",
       "thumbUrl": "https://akbon.imgix.net/japes/35.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/japes/35.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#E52A6F",
+        "#C11A46"
+      ]
     },
     {
       "author": "Suitcase Labs",
@@ -286,7 +505,14 @@
       "name": "36",
       "thumbUrl": "https://akbon.imgix.net/japes/36.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/japes/36.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#FEFEFE",
+        "#000000",
+        "#CFCFCF",
+        "#666666",
+        "#3B3B3B"
+      ]
     },
     {
       "author": "Suitcase Labs",
@@ -294,7 +520,14 @@
       "name": "37",
       "thumbUrl": "https://akbon.imgix.net/japes/37.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/japes/37.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#FEFEFE",
+        "#000000",
+        "#FFAA00",
+        "#CDCDCD",
+        "#D38B03"
+      ]
     },
     {
       "author": "Suitcase Labs",
@@ -302,7 +535,15 @@
       "name": "38",
       "thumbUrl": "https://akbon.imgix.net/japes/38.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/japes/38.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#000000",
+        "#FEFEFE",
+        "#B3B3B3",
+        "#919191",
+        "#6C6C6C"
+      ],
+      "amoled": true
     },
     {
       "author": "Suitcase Labs",
@@ -310,7 +551,14 @@
       "name": "39",
       "thumbUrl": "https://akbon.imgix.net/japes/39.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/japes/39.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#FFFFFE",
+        "#000000",
+        "#FFAA00",
+        "#B3B3B3",
+        "#6A6C6C"
+      ]
     },
     {
       "author": "Suitcase Labs",
@@ -318,7 +566,14 @@
       "name": "40",
       "thumbUrl": "https://akbon.imgix.net/japes/40.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/japes/40.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#FFFFFF",
+        "#000000",
+        "#919191",
+        "#575757",
+        "#CACACA"
+      ]
     },
     {
       "author": "Suitcase Labs",
@@ -326,7 +581,14 @@
       "name": "41",
       "thumbUrl": "https://akbon.imgix.net/japes/41.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/japes/41.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#30036D",
+        "#6F1149",
+        "#532875",
+        "#6F45A8",
+        "#3F3FA1"
+      ]
     },
     {
       "author": "Suitcase Labs",
@@ -334,7 +596,10 @@
       "name": "42",
       "thumbUrl": "https://akbon.imgix.net/japes/42.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/japes/42.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#717171"
+      ]
     },
     {
       "author": "Suitcase Labs",
@@ -342,7 +607,12 @@
       "name": "43",
       "thumbUrl": "https://akbon.imgix.net/japes/43.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/japes/43.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#4B4B4B",
+        "#6C6C6C",
+        "#858585"
+      ]
     },
     {
       "author": "Suitcase Labs",
@@ -350,7 +620,10 @@
       "name": "44",
       "thumbUrl": "https://akbon.imgix.net/japes/44.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/japes/44.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#8E8E8E"
+      ]
     },
     {
       "author": "Suitcase Labs",
@@ -358,7 +631,15 @@
       "name": "45",
       "thumbUrl": "https://akbon.imgix.net/japes/45.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/japes/45.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#000000",
+        "#FFFFFF",
+        "#D8D8D8",
+        "#4B4B4B",
+        "#AEAEAE"
+      ],
+      "amoled": true
     },
     {
       "author": "Suitcase Labs",
@@ -366,7 +647,14 @@
       "name": "46",
       "thumbUrl": "https://akbon.imgix.net/japes/46.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/japes/46.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#FFAA00",
+        "#000000",
+        "#503200",
+        "#D28B00",
+        "#855700"
+      ]
     },
     {
       "author": "Suitcase Labs",
@@ -374,7 +662,15 @@
       "name": "47",
       "thumbUrl": "https://akbon.imgix.net/japes/47.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/japes/47.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#000000",
+        "#FEAA00",
+        "#FEFEFE",
+        "#4F3200",
+        "#D38C00"
+      ],
+      "amoled": true
     },
     {
       "author": "Suitcase Labs",
@@ -382,7 +678,15 @@
       "name": "48",
       "thumbUrl": "https://akbon.imgix.net/japes/48.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/japes/48.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#000000",
+        "#FDFDFD",
+        "#8D8D8D",
+        "#707070",
+        "#4F4F4F"
+      ],
+      "amoled": true
     },
     {
       "author": "Suitcase Labs",
@@ -390,7 +694,14 @@
       "name": "49",
       "thumbUrl": "https://akbon.imgix.net/japes/49.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/japes/49.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#FEFEFE",
+        "#000000",
+        "#D0D0D0",
+        "#8F8F8F",
+        "#B1B1B1"
+      ]
     },
     {
       "author": "Suitcase Labs",
@@ -398,7 +709,11 @@
       "name": "50",
       "thumbUrl": "https://akbon.imgix.net/japes/50.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/japes/50.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#000000"
+      ],
+      "amoled": true
     }
   ]
 }
