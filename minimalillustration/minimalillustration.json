@@ -6,7 +6,14 @@
       "name": "Leafs",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/trending/main/JAN%20%20(6)_resize_31.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/trending/main/JAN%20%20(6).jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#E4EAC8",
+        "#B6C66F",
+        "#95AC4C",
+        "#78912A",
+        "#57730E"
+      ]
     },
     {
       "author": "AKB0N",
@@ -14,7 +21,14 @@
       "name": "Beach View",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/trending/main/trendnov%20(3).jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/trending/main/novori%20(3).jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#F78275",
+        "#04070A",
+        "#CE7A8F",
+        "#926AAF",
+        "#514AB7"
+      ]
     },
     {
       "author": "AKB0N",
@@ -22,7 +36,14 @@
       "name": "Tech World",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Newest/Oct%201/wallhaven-wymvyx_1080x2340-min.png",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Newest/Oct%201/wallhaven-wymvyx_1080x2340.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#030304",
+        "#4D6AB2",
+        "#262F6C",
+        "#688FD7",
+        "#3A4E8E"
+      ]
     },
     {
       "author": "AKB0N",
@@ -30,7 +51,14 @@
       "name": "Blue Scene",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Newest/Oct%201/wallhaven-gjlym7_1080x2340-min.png",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Newest/Oct%201/wallhaven-gjlym7_1080x2340.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#4D69CA",
+        "#2D253A",
+        "#134992",
+        "#1761B5",
+        "#353975"
+      ]
     },
     {
       "author": "AKB0N",
@@ -38,7 +66,14 @@
       "name": "Lens",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Newest/Oct%201/wallhaven-gjll33_1080x2340-min.png",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Newest/Oct%201/wallhaven-gjll33_1080x2340.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#514659",
+        "#181624",
+        "#906775",
+        "#A58B95",
+        "#B8A8AE"
+      ]
     },
     {
       "author": "AKB0N",
@@ -46,7 +81,14 @@
       "name": "Scene",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Newest/Oct%201/wallhaven-969kvd_1080x2340-min.png",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Newest/Oct%201/wallhaven-969kvd_1080x2340.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#27151A",
+        "#D45084",
+        "#523164",
+        "#EF6F92",
+        "#724974"
+      ]
     },
     {
       "author": "AKB0N",
@@ -54,7 +96,14 @@
       "name": "Snow Minimal",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Newest/Oct%201/wallhaven-739woo_1080x2340-min.png",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Newest/Oct%201/wallhaven-739woo_1080x2340.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#50A5D1",
+        "#093C56",
+        "#89D4F9",
+        "#CBD0D3",
+        "#1579AE"
+      ]
     },
     {
       "author": "AKB0N",
@@ -62,7 +111,14 @@
       "name": "Minimal Day",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Newest/Oct%201/wallhaven-83qdy1_1080x2340-min.png",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Newest/Oct%201/wallhaven-83qdy1_1080x2340.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#4AB6F9",
+        "#2567B3",
+        "#1290B9",
+        "#84DAF9",
+        "#EBFBF1"
+      ]
     },
     {
       "author": "AKB0N",
@@ -70,7 +126,14 @@
       "name": "Deer Minimal",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Newest/Oct%201/wallhaven-83ow2y_1080x2340-min.png",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Newest/Oct%201/wallhaven-83ow2y_1080x2340.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#001A2B",
+        "#8CA7D4",
+        "#B3A3B4",
+        "#D2A397",
+        "#5692C7"
+      ]
     },
     {
       "author": "AKB0N",
@@ -78,7 +141,14 @@
       "name": "Moon Night",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Newest/Oct%201/wallhaven-5wr3m7_1080x2340-min.png",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Newest/Oct%201/wallhaven-5wr3m7_1080x2340.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#2D2A2E",
+        "#916B4F",
+        "#B78B65",
+        "#D4A778",
+        "#52443B"
+      ]
     },
     {
       "author": "AKB0N",
@@ -86,7 +156,15 @@
       "name": "WallHeaven",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Newest/Oct%201/wallhaven-3k85w6_1080x2340-min.png",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Newest/Oct%201/wallhaven-3k85w6_1080x2340.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#010203",
+        "#051B26",
+        "#2C1014",
+        "#AE342F",
+        "#6E2827"
+      ],
+      "amoled": true
     },
     {
       "author": "AKB0N",
@@ -94,7 +172,14 @@
       "name": "Beautiful Evening",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Newest/Oct%201/beautiful-evening-landscape-minimal-8k-ag-1080x2280-min.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Newest/Oct%201/beautiful-evening-landscape-minimal-8k-ag-1080x2280.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#FB9290",
+        "#714888",
+        "#AD5B9B",
+        "#FCE46C",
+        "#313379"
+      ]
     },
     {
       "author": "AKB0N",
@@ -102,7 +187,14 @@
       "name": "Night Door Illustration",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/MIllustration/Dropbox/20210619_171428_resize_66.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/MIllustration/Dropbox/Night%20Door%20Illustration.jpg?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#16298D",
+        "#0E0C52",
+        "#3588B9",
+        "#0B51B0",
+        "#3051ED"
+      ]
     },
     {
       "author": "AKB0N",
@@ -110,7 +202,14 @@
       "name": "Night Desert",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/MIllustration/Dropbox/20210619_171258_resize_17.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/MIllustration/Dropbox/Night%20Desert.jpg?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#DB7057",
+        "#6D2B6C",
+        "#CB5175",
+        "#4A1B53",
+        "#F0B06F"
+      ]
     },
     {
       "author": "Minimalistic Illustration",
@@ -118,7 +217,14 @@
       "name": "Desert 3",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/MIllustration/Dropbox/desert3.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/MIllustration/Dropbox/Desert%203.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#4E0C6E",
+        "#2C0353",
+        "#0D0130",
+        "#8F31AC",
+        "#AE3189"
+      ]
     },
     {
       "author": "Minimalistic Illustration",
@@ -126,7 +232,14 @@
       "name": "Desert",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/MIllustration/Dropbox/desert2.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/MIllustration/Dropbox/Desert%202.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#FDA863",
+        "#B5D8FD",
+        "#ECF2FA",
+        "#6EB4FE",
+        "#EED4D1"
+      ]
     },
     {
       "author": "Minimalistic Illustration",
@@ -134,7 +247,14 @@
       "name": "Desert",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/MIllustration/Dropbox/desert1.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/MIllustration/Dropbox/Desert%201.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#FDA964",
+        "#D3E5FD",
+        "#6EB4FE",
+        "#99CAFD",
+        "#F67152"
+      ]
     },
     {
       "author": "Minimalistic Illustration",
@@ -142,7 +262,14 @@
       "name": "Minimalistic Illustration 5",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/MIllustration/Dropbox/20210508_225938_resize_25.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/MIllustration/Dropbox/orsrc4672.jpg?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#FBD982",
+        "#ED6D24",
+        "#F0A71E",
+        "#F8CA4D",
+        "#C85226"
+      ]
     },
     {
       "author": "Minimalistic Illustration",
@@ -150,7 +277,14 @@
       "name": "Minimalistic Illustration 4",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/MIllustration/Dropbox/20210508_230107_resize_91.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/MIllustration/Dropbox/orsrc4347.jpg?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#ADD57E",
+        "#0D7F43",
+        "#78B143",
+        "#C6DDA7",
+        "#89BB6D"
+      ]
     },
     {
       "author": "Minimalistic Illustration",
@@ -158,7 +292,14 @@
       "name": "Minimalistic Illustration 3",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/MIllustration/Dropbox/20210508_230014_resize_53.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/MIllustration/Dropbox/20210508_233306.jpg?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#F5AAB2",
+        "#EE707B",
+        "#B04755",
+        "#74313B",
+        "#D38994"
+      ]
     },
     {
       "author": "Minimalistic Illustration",
@@ -166,7 +307,14 @@
       "name": "Minimalistic Illustration 2",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/MIllustration/Dropbox/20210508_230127_resize_31.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/MIllustration/Dropbox/orsrc4264.jpg?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#FCF9C6",
+        "#ADD37D",
+        "#F8D87C",
+        "#F5CA4D",
+        "#8AB758"
+      ]
     },
     {
       "author": "Minimalistic Illustration",
@@ -174,7 +322,14 @@
       "name": "Minimalistic Illustration 1",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/MIllustration/Dropbox/20210508_225855_resize_86.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/MIllustration/Dropbox/orsrc5417.jpg?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#C7EDF4",
+        "#8DDCEA",
+        "#3289B7",
+        "#55A4C8",
+        "#204430"
+      ]
     }
   ]
 }
