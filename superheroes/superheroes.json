@@ -1,507 +1,953 @@
-﻿{"Super Heroes": [
-  {
-    "author": "AKB0N",
-    "downloadCount": 0,
-    "name": "President Loki",
-    "thumbUrl": "https://raw.githubusercontent.com/AKB0N/SuperHeroes/main/Superhero-24-small.png",
-    "url": "https://raw.githubusercontent.com/AKB0N/SuperHeroes/main/Superhero-24.jpg",
-    "viewCount": 0
-  },
-  {
-    "author": "AKB0N",
-    "downloadCount": 0,
-    "name": "SpiderMan",
-    "thumbUrl": "https://raw.githubusercontent.com/AKB0N/SuperHeroes/main/Superhero-23-small.png",
-    "url": "https://raw.githubusercontent.com/AKB0N/SuperHeroes/main/Superhero-23.jpg",
-    "viewCount": 0
-  },
-  {
-    "author": "AKB0N",
-    "downloadCount": 0,
-    "name": "Superman",
-    "thumbUrl": "https://raw.githubusercontent.com/AKB0N/SuperHeroes/main/Superhero-22-small.png",
-    "url": "https://raw.githubusercontent.com/AKB0N/SuperHeroes/main/Superhero-22.jpg",
-    "viewCount": 0
-  },
-  {
-    "author": "AKB0N",
-    "downloadCount": 0,
-    "name": "Cult of Loki",
-    "thumbUrl": "https://raw.githubusercontent.com/AKB0N/SuperHeroes/main/Superhero-21-small.png",
-    "url": "https://raw.githubusercontent.com/AKB0N/SuperHeroes/main/Superhero-21.jpg",
-    "viewCount": 0
-  },
-  {
-    "author": "AKB0N",
-    "downloadCount": 0,
-    "name": "Moon Knight",
-    "thumbUrl": "https://raw.githubusercontent.com/AKB0N/SuperHeroes/main/Superhero-20-small.png",
-    "url": "https://raw.githubusercontent.com/AKB0N/SuperHeroes/main/Superhero-20.jpg",
-    "viewCount": 0
-  },
-  {
-    "author": "AKB0N",
-    "downloadCount": 0,
-    "name": "Aruthur-Joker",
-    "thumbUrl": "https://raw.githubusercontent.com/AKB0N/SuperHeroes/main/Superhero-19-small.png",
-    "url": "https://raw.githubusercontent.com/AKB0N/SuperHeroes/main/Superhero-19.jpg",
-    "viewCount": 0
-  },
-  {
-    "author": "AKB0N",
-    "downloadCount": 0,
-    "name": "Moon Knight",
-    "thumbUrl": "https://raw.githubusercontent.com/AKB0N/SuperHeroes/main/Superhero-18-small.png",
-    "url": "https://raw.githubusercontent.com/AKB0N/SuperHeroes/main/Superhero-18.jpeg",
-    "viewCount": 0
-  },
-  {
-    "author": "AKB0N",
-    "downloadCount": 0,
-    "name": "Spider-Man (2099)",
-    "thumbUrl": "https://raw.githubusercontent.com/AKB0N/SuperHeroes/main/Superhero-8-small.png",
-    "url": "https://raw.githubusercontent.com/AKB0N/SuperHeroes/main/Superhero-8.jpg",
-    "viewCount": 0
-  },
-  {
-    "author": "AKB0N",
-    "downloadCount": 0,
-    "name": "Captain America",
-    "thumbUrl": "https://raw.githubusercontent.com/AKB0N/SuperHeroes/main/Superhero-7-small.png",
-    "url": "https://raw.githubusercontent.com/AKB0N/SuperHeroes/main/Superhero-7.jpg",
-    "viewCount": 0
-  },
-  {
-    "author": "AKB0N",
-    "downloadCount": 0,
-    "name": "Iron Man",
-    "thumbUrl": "https://raw.githubusercontent.com/AKB0N/SuperHeroes/main/Superhero-6-small.png",
-    "url": "https://raw.githubusercontent.com/AKB0N/SuperHeroes/main/Superhero-6.jpg",
-    "viewCount": 0
-  },
-  {
-    "author": "AKB0N",
-    "downloadCount": 0,
-    "name": "Chris Evans as Ben 10",
-    "thumbUrl": "https://raw.githubusercontent.com/AKB0N/SuperHeroes/main/Superhero-4-small.png",
-    "url": "https://raw.githubusercontent.com/AKB0N/SuperHeroes/main/Superhero-4.jpg",
-    "viewCount": 0
-  },
-  {
-    "author": "AKB0N",
-    "downloadCount": 0,
-    "name": "Batman (2022)",
-    "thumbUrl": "https://raw.githubusercontent.com/AKB0N/SuperHeroes/main/Superhero-3-small.png",
-    "url": "https://raw.githubusercontent.com/AKB0N/SuperHeroes/main/Superhero-3.jpg",
-    "viewCount": 0
-  },
-  {
-    "author": "AKB0N",
-    "downloadCount": 0,
-    "name": "Batman (2022)",
-    "thumbUrl": "https://raw.githubusercontent.com/AKB0N/SuperHeroes/main/Superhero-2-small.png",
-    "url": "https://raw.githubusercontent.com/AKB0N/SuperHeroes/main/Superhero-2.jpg",
-    "viewCount": 0
-  },
-  {
-    "author": "AKB0N",
-    "downloadCount": 0,
-    "name": "Batman (2022)",
-    "thumbUrl": "https://raw.githubusercontent.com/AKB0N/SuperHeroes/main/Superhero-17-small.png",
-    "url": "https://raw.githubusercontent.com/AKB0N/SuperHeroes/main/Superhero-17.jpg",
-    "viewCount": 0
-  },
-  {
-    "author": "AKB0N",
-    "downloadCount": 0,
-    "name": "Batman (2022)",
-    "thumbUrl": "https://raw.githubusercontent.com/AKB0N/SuperHeroes/main/Superhero-16-small.png",
-    "url": "https://raw.githubusercontent.com/AKB0N/SuperHeroes/main/Superhero-16.jpg",
-    "viewCount": 0
-  },
-  {
-    "author": "AKB0N",
-    "downloadCount": 0,
-    "name": "Spider-Man: No Way Home",
-    "thumbUrl": "https://raw.githubusercontent.com/AKB0N/SuperHeroes/main/Superhero-14-small.png",
-    "url": "https://raw.githubusercontent.com/AKB0N/SuperHeroes/main/Superhero-14.jpg",
-    "viewCount": 0
-  },
-  {
-    "author": "AKB0N",
-    "downloadCount": 0,
-    "name": "Spider-Man",
-    "thumbUrl": "https://raw.githubusercontent.com/AKB0N/SuperHeroes/main/Superhero-13-small.png",
-    "url": "https://raw.githubusercontent.com/AKB0N/SuperHeroes/main/Superhero-13.jpg",
-    "viewCount": 0
-  },
-  {
-    "author": "AKB0N",
-    "downloadCount": 0,
-    "name": "Superman",
-    "thumbUrl": "https://raw.githubusercontent.com/AKB0N/SuperHeroes/main/Superhero-11-small.png",
-    "url": "https://raw.githubusercontent.com/AKB0N/SuperHeroes/main/Superhero-11.jpg",
-    "viewCount": 0
-  },
-  {
-    "author": "AKB0N",
-    "downloadCount": 0,
-    "name": "Batman (2022)",
-    "thumbUrl": "https://raw.githubusercontent.com/AKB0N/SuperHeroes/main/Superhero-1-small.png",
-    "url": "https://raw.githubusercontent.com/AKB0N/SuperHeroes/main/Superhero-1.jpg",
-    "viewCount": 0
-  },
-  {
-    "author": "AKB0N",
-    "downloadCount": 0,
-    "name": "Moon Knight",
-    "thumbUrl": "https://raw.githubusercontent.com/AKB0N/amoled_wallpapers/main/27feb%20(7).jpg",
-    "url": "https://raw.githubusercontent.com/AKB0N/amoled_wallpapers/main/27%20feb%20original%20(7).png",
-    "viewCount": 0
-  },
-  {
-    "author": "AKB0N",
-    "downloadCount": 0,
-    "name": "Avengers Logo",
-    "thumbUrl": "https://raw.githubusercontent.com/AKB0N/amoled_wallpapers/main/jannext%20(1)_resize_4.jpg",
-    "url": "https://raw.githubusercontent.com/AKB0N/amoled_wallpapers/main/jannext%20(1).jpg",
-    "viewCount": 0
-  },
-  {
-    "author": "AKB0N",
-    "downloadCount": 0,
-    "name": "Spiderman NWH9",
-    "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Super%20Heroes/Dec%2023/Spiderman%20NWH9-small.png",
-    "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Super%20Heroes/Dec%2023/Spiderman%20NWH9.jpg",
-    "viewCount": 0
-  },
-  {
-    "author": "AKB0N",
-    "downloadCount": 0,
-    "name": "Spiderman NWH8",
-    "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Super%20Heroes/Dec%2023/Spiderman%20NWH8-small.png",
-    "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Super%20Heroes/Dec%2023/Spiderman%20NWH8.jpg",
-    "viewCount": 0
-  },
-  {
-    "author": "AKB0N",
-    "downloadCount": 0,
-    "name": "Spiderman NWH7",
-    "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Super%20Heroes/Dec%2023/Spiderman%20NWH7-small.png",
-    "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Super%20Heroes/Dec%2023/Spiderman%20NWH7.jpg",
-    "viewCount": 0
-  },
-  {
-    "author": "AKB0N",
-    "downloadCount": 0,
-    "name": "Spiderman NWH6",
-    "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Super%20Heroes/Dec%2023/Spiderman%20NWH6-small.png",
-    "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Super%20Heroes/Dec%2023/Spiderman%20NWH6.jpg",
-    "viewCount": 0
-  },
-  {
-    "author": "AKB0N",
-    "downloadCount": 0,
-    "name": "Spiderman NWH5",
-    "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Super%20Heroes/Dec%2023/Spiderman%20NWH5-small.png",
-    "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Super%20Heroes/Dec%2023/Spiderman%20NWH5.jpg",
-    "viewCount": 0
-  },
-  {
-    "author": "AKB0N",
-    "downloadCount": 0,
-    "name": "Spiderman NWH4",
-    "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Super%20Heroes/Dec%2023/Spiderman%20NWH4-small.png",
-    "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Super%20Heroes/Dec%2023/Spiderman%20NWH4.jpg",
-    "viewCount": 0
-  },
-  {
-    "author": "AKB0N",
-    "downloadCount": 0,
-    "name": "Spiderman NWH3",
-    "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Super%20Heroes/Dec%2023/Spiderman%20NWH3-small.png",
-    "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Super%20Heroes/Dec%2023/Spiderman%20NWH3.jpg",
-    "viewCount": 0
-  },
-  {
-    "author": "AKB0N",
-    "downloadCount": 0,
-    "name": "Spiderman NWH2",
-    "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Super%20Heroes/Dec%2023/Spiderman%20NWH2-small.png",
-    "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Super%20Heroes/Dec%2023/Spiderman%20NWH2.jpg",
-    "viewCount": 0
-  },
-  {
-    "author": "AKB0N",
-    "downloadCount": 0,
-    "name": "Spiderman NWH12",
-    "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Super%20Heroes/Dec%2023/Spiderman%20NWH12-small.png",
-    "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Super%20Heroes/Dec%2023/Spiderman%20NWH12.jpg",
-    "viewCount": 0
-  },
-  {
-    "author": "AKB0N",
-    "downloadCount": 0,
-    "name": "Spiderman NWH114",
-    "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Super%20Heroes/Dec%2023/Spiderman%20NWH114-small.png",
-    "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Super%20Heroes/Dec%2023/Spiderman%20NWH114.jpg",
-    "viewCount": 0
-  },
-  {
-    "author": "AKB0N",
-    "downloadCount": 0,
-    "name": "Spiderman NWH113",
-    "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Super%20Heroes/Dec%2023/Spiderman%20NWH113-small.png",
-    "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Super%20Heroes/Dec%2023/Spiderman%20NWH113.jpg",
-    "viewCount": 0
-  },
-  {
-    "author": "AKB0N",
-    "downloadCount": 0,
-    "name": "Spiderman NWH11",
-    "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Super%20Heroes/Dec%2023/Spiderman%20NWH11-small.png",
-    "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Super%20Heroes/Dec%2023/Spiderman%20NWH11.jpg",
-    "viewCount": 0
-  },
-  {
-    "author": "AKB0N",
-    "downloadCount": 0,
-    "name": "Spiderman NWH10",
-    "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Super%20Heroes/Dec%2023/Spiderman%20NWH10-small.png",
-    "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Super%20Heroes/Dec%2023/Spiderman%20NWH10.jpg",
-    "viewCount": 0
-  },
-  {
-    "author": "AKB0N",
-    "downloadCount": 0,
-    "name": "Spiderman NWH1",
-    "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Super%20Heroes/Dec%2023/Spiderman%20NWH1-small.png",
-    "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Super%20Heroes/Dec%2023/Spiderman%20NWH1.jpg",
-    "viewCount": 0
-  },
-  {
-    "author": "AKB0N",
-    "downloadCount": 0,
-    "name": "Chadwick Boseman as Star-Lord",
-    "thumbUrl": "https://raw.githubusercontent.com/piyushkpv/dec-new/main/new%20(2)_resize_57.jpg",
-    "url": "https://raw.githubusercontent.com/piyushkpv/dec-new/main/new%20(2).jpg",
-    "viewCount": 0
-  },
-  {
-    "author": "AKB0N",
-    "downloadCount": 0,
-    "name": "Art Crack",
-    "thumbUrl": "https://raw.githubusercontent.com/AKB0N/amoled_wallpapers/main/new%20(7)_resize_33.jpg",
-    "url": "https://raw.githubusercontent.com/AKB0N/amoled_wallpapers/main/new%20(7).jpg",
-    "viewCount": 0
-  },
-  {
-    "author": "AKB0N",
-    "downloadCount": 0,
-    "name": "Boba Fett",
-    "thumbUrl": "https://raw.githubusercontent.com/AKB0N/amoled_wallpapers/main/8Nov%20(5)_resize_74.jpg",
-    "url": "https://raw.githubusercontent.com/AKB0N/amoled_wallpapers/main/8Nov%20(5).jpg",
-    "viewCount": 0
-  },
-  {
-    "author": "AKB0N",
-    "downloadCount": 0,
-    "name": "SpiderMan",
-    "thumbUrl": "https://raw.githubusercontent.com/AKB0N/trending/main/trendnov%20(7).jpg",
-    "url": "https://raw.githubusercontent.com/AKB0N/trending/main/novori%20(7).jpg",
-    "viewCount": 0
-  },
-  {
-    "author": "AKB0N",
-    "downloadCount": 0,
-    "name": "SPderAmna",
-    "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Superhero/Oct%2014/spiderman-2099-neon-lights-4k-gc-1080x2160-small.png",
-    "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Superhero/Oct%2014/spiderman-2099-neon-lights-4k-gc-1080x2160.jpg",
-    "viewCount": 0
-  },
-  {
-    "author": "AKB0N",
-    "downloadCount": 0,
-    "name": "Infinity Panther",
-    "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Superhero/Oct%2014/infinity-panther-d0-1080x2160-small.png",
-    "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Superhero/Oct%2014/infinity-panther-d0-1080x2160.jpg",
-    "viewCount": 0
-  },
-  {
-    "author": "AKB0N",
-    "downloadCount": 0,
-    "name": "Halftone",
-    "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Superhero/Oct%2014/halftone-heroes-winter-soldier-black-panther-c4-1080x2160-small.png",
-    "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Superhero/Oct%2014/halftone-heroes-winter-soldier-black-panther-c4-1080x2160.jpg",
-    "viewCount": 0
-  },
-  {
-    "author": "AKB0N",
-    "downloadCount": 0,
-    "name": "Black Panther",
-    "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Superhero/Oct%2014/black-panther-minimal-5k-uz-1080x2160-small.png",
-    "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Superhero/Oct%2014/black-panther-minimal-5k-uz-1080x2160.jpg",
-    "viewCount": 0
-  },
-  {
-    "author": "AKB0N",
-    "downloadCount": 0,
-    "name": "Batman",
-    "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Superhero/Oct%2014/batman-portrait-character-5k-sm-1080x2280-small.png",
-    "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Superhero/Oct%2014/batman-portrait-character-5k-sm-1080x2280.jpg",
-    "viewCount": 0
-  },
-  {
-    "author": "AKB0N",
-    "downloadCount": 0,
-    "name": "Batman",
-    "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Superhero/Oct%2014/bat-man-beyond-4k-hj-1080x2160-small.png",
-    "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Superhero/Oct%2014/bat-man-beyond-4k-hj-1080x2160.jpg",
-    "viewCount": 0
-  },
-  {
-    "author": "AKB0N",
-    "downloadCount": 0,
-    "name": "Batman",
-    "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Superhero/Oct%2014/4k-batman-beyond-2020-ev-1080x2160-small.png",
-    "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Superhero/Oct%2014/4k-batman-beyond-2020-ev-1080x2160.jpg",
-    "viewCount": 0
-  },
-  {
-    "author": "AKB0N",
-    "downloadCount": 0,
-    "name": "Joker",
-    "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Superhero/Oct%2014/2020-joker-always-smile-4k-vr-1080x2160-small.png",
-    "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Superhero/Oct%2014/2020-joker-always-smile-4k-vr-1080x2160.jpg",
-    "viewCount": 0
-  },
-  {
-    "author": "AKB0N",
-    "downloadCount": 0,
-    "name": "Batman",
-    "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Superhero/Oct%2014/2020-batman-beyond-4k-mv-1080x2160-small.png",
-    "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Superhero/Oct%2014/2020-batman-beyond-4k-mv-1080x2160.jpg",
-    "viewCount": 0
-  },
-  {
-    "author": "AKB0N",
-    "downloadCount": 0,
-    "name": "Black Widow",
-    "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Newest/Aug%208/black-widow-minimal-movie-poster-5k-jh-1080x2280-small.png",
-    "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Newest/Aug%208/black-widow-minimal-movie-poster-5k-jh-1080x2280.jpg",
-    "viewCount": 0
-  },
-  {
-    "author": "Marvel",
-    "downloadCount": 0,
-    "name": "Super Hero 15",
-    "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Superhero/Dropbox/Super%20Hero%2015_resize_89.jpg?dl=0",
-    "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Superhero/Dropbox/1%20%282%29.png?dl=0",
-    "viewCount": 0
-  },
-  {
-    "author": "Marvel",
-    "downloadCount": 0,
-    "name": "Super Hero 14",
-    "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Superhero/Dropbox/Super%20Hero%2014_resize_44.jpg?dl=0",
-    "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Superhero/Dropbox/1%20%2820%29.jpg?dl=0",
-    "viewCount": 0
-  },
-  {
-    "author": "Marvel",
-    "downloadCount": 0,
-    "name": "Super Hero 13",
-    "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Superhero/Dropbox/Super%20Hero%2013_resize_78.jpg?dl=0",
-    "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Superhero/Dropbox/1%20%2823%29.jpg?dl=0",
-    "viewCount": 0
-  },
-  {
-    "author": "Marvel & DC",
-    "downloadCount": 0,
-    "name": "Super Hero 12",
-    "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Superhero/Dropbox/Super%20Hero%2012_resize_28.jpg?dl=0",
-    "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Superhero/Dropbox/1%20%2824%29.jpg?dl=0",
-    "viewCount": 0
-  },
-  {
-    "author": "DC",
-    "downloadCount": 0,
-    "name": "Super Hero 11",
-    "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Superhero/Dropbox/Super%20Hero%2011_resize_73.jpg?dl=0",
-    "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Superhero/Dropbox/Superheroes%20%281%29.jpg?dl=0",
-    "viewCount": 0
-  },
-  {
-    "author": "DC",
-    "downloadCount": 0,
-    "name": "Super Hero 10",
-    "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Superhero/Dropbox/Super%20Hero%2010_resize_16.jpg?dl=0",
-    "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Superhero/Dropbox/Superheroes%20%2810%29.jpg?dl=0",
-    "viewCount": 0
-  },
-  {
-    "author": "Marvel",
-    "downloadCount": 0,
-    "name": "Super Hero 09",
-    "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Superhero/Dropbox/Super%20Hero%2009_resize_53.jpg?dl=0",
-    "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Superhero/Dropbox/Superheroes%20%282%29.jpg?dl=0",
-    "viewCount": 0
-  },
-  {
-    "author": "Ubisoft",
-    "downloadCount": 0,
-    "name": "Super Hero 08",
-    "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Superhero/Dropbox/Super%20Hero%2008_resize_96.jpg?dl=0",
-    "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Superhero/Dropbox/Superheroes%20%283%29.jpg?dl=0",
-    "viewCount": 0
-  },
-  {
-    "author": "Marvel",
-    "downloadCount": 0,
-    "name": "Super Hero 06",
-    "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Superhero/Dropbox/Super%20Hero%2006_resize_74.jpg?dl=0",
-    "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Superhero/Dropbox/Superheroes%20%285%29.jpg?dl=0",
-    "viewCount": 0
-  },
-  {
-    "author": "Marvel",
-    "downloadCount": 0,
-    "name": "Super Hero 05",
-    "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Superhero/Dropbox/Super%20Hero%2005_resize_20.jpg?dl=0",
-    "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Superhero/Dropbox/Superheroes%20%286%29.jpg?dl=0",
-    "viewCount": 0
-  },
-  {
-    "author": "Marvel",
-    "downloadCount": 0,
-    "name": "Super Hero 04",
-    "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Superhero/Dropbox/Super%20Hero%2004_resize_58.jpg?dl=0",
-    "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Superhero/Dropbox/Superheroes%20%287%29.jpg?dl=0",
-    "viewCount": 0
-  },
-  {
-    "author": "Marvel",
-    "downloadCount": 0,
-    "name": "Super Hero 03",
-    "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Superhero/Dropbox/Super%20Hero%2003_resize_96.jpg?dl=0",
-    "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Superhero/Dropbox/Superheroes%20%288%29.jpg?dl=0",
-    "viewCount": 0
-  },
-  {
-    "author": "DC",
-    "downloadCount": 0,
-    "name": "Super Hero 02",
-    "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Superhero/Dropbox/Super%20Hero%2002_resize_21.jpg?dl=0",
-    "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Superhero/Dropbox/Superheroes%20%289%29.jpg?dl=0",
-    "viewCount": 0
-  },
-  {
-    "author": "DC",
-    "downloadCount": 0,
-    "name": "Super Hero 01",
-    "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Superhero/Dropbox/Super%20Hero%2001_resize_68.jpg?dl=0",
-    "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Superhero/Dropbox/1%20%288%29.jpg?dl=0",
-    "viewCount": 0
-  }
-]
+{
+  "Super Heroes": [
+    {
+      "author": "AKB0N",
+      "downloadCount": 0,
+      "name": "President Loki",
+      "thumbUrl": "https://raw.githubusercontent.com/AKB0N/SuperHeroes/main/Superhero-24-small.png",
+      "url": "https://raw.githubusercontent.com/AKB0N/SuperHeroes/main/Superhero-24.jpg",
+      "viewCount": 0,
+      "colors": [
+        "#29180B",
+        "#4D3217",
+        "#6E4C27",
+        "#AF7031",
+        "#D1904D"
+      ]
+    },
+    {
+      "author": "AKB0N",
+      "downloadCount": 0,
+      "name": "SpiderMan",
+      "thumbUrl": "https://raw.githubusercontent.com/AKB0N/SuperHeroes/main/Superhero-23-small.png",
+      "url": "https://raw.githubusercontent.com/AKB0N/SuperHeroes/main/Superhero-23.jpg",
+      "viewCount": 0,
+      "colors": [
+        "#182831",
+        "#374650",
+        "#702A32",
+        "#696F76",
+        "#4F121A"
+      ]
+    },
+    {
+      "author": "AKB0N",
+      "downloadCount": 0,
+      "name": "Superman",
+      "thumbUrl": "https://raw.githubusercontent.com/AKB0N/SuperHeroes/main/Superhero-22-small.png",
+      "url": "https://raw.githubusercontent.com/AKB0N/SuperHeroes/main/Superhero-22.jpg",
+      "viewCount": 0,
+      "colors": [
+        "#180E0A",
+        "#4D2D14",
+        "#925027",
+        "#CF904F",
+        "#B16A34"
+      ]
+    },
+    {
+      "author": "AKB0N",
+      "downloadCount": 0,
+      "name": "Cult of Loki",
+      "thumbUrl": "https://raw.githubusercontent.com/AKB0N/SuperHeroes/main/Superhero-21-small.png",
+      "url": "https://raw.githubusercontent.com/AKB0N/SuperHeroes/main/Superhero-21.jpg",
+      "viewCount": 0,
+      "colors": [
+        "#030C08",
+        "#09332B",
+        "#13534B",
+        "#285018",
+        "#2E8D71"
+      ]
+    },
+    {
+      "author": "AKB0N",
+      "downloadCount": 0,
+      "name": "Moon Knight",
+      "thumbUrl": "https://raw.githubusercontent.com/AKB0N/SuperHeroes/main/Superhero-20-small.png",
+      "url": "https://raw.githubusercontent.com/AKB0N/SuperHeroes/main/Superhero-20.jpg",
+      "viewCount": 0,
+      "colors": [
+        "#AFB2B1",
+        "#74756F",
+        "#90928E",
+        "#CDD0CF",
+        "#35322B"
+      ]
+    },
+    {
+      "author": "AKB0N",
+      "downloadCount": 0,
+      "name": "Aruthur-Joker",
+      "thumbUrl": "https://raw.githubusercontent.com/AKB0N/SuperHeroes/main/Superhero-19-small.png",
+      "url": "https://raw.githubusercontent.com/AKB0N/SuperHeroes/main/Superhero-19.jpg",
+      "viewCount": 0,
+      "colors": [
+        "#0C0D1A",
+        "#4F2F2C",
+        "#724539",
+        "#926656",
+        "#B28774"
+      ]
+    },
+    {
+      "author": "AKB0N",
+      "downloadCount": 0,
+      "name": "Moon Knight",
+      "thumbUrl": "https://raw.githubusercontent.com/AKB0N/SuperHeroes/main/Superhero-18-small.png",
+      "url": "https://raw.githubusercontent.com/AKB0N/SuperHeroes/main/Superhero-18.jpeg",
+      "viewCount": 0,
+      "colors": [
+        "#040404",
+        "#2E2E2E",
+        "#4E4D4D",
+        "#6E6E6E",
+        "#8E8E8E"
+      ],
+      "amoled": true
+    },
+    {
+      "author": "AKB0N",
+      "downloadCount": 0,
+      "name": "Spider-Man (2099)",
+      "thumbUrl": "https://raw.githubusercontent.com/AKB0N/SuperHeroes/main/Superhero-8-small.png",
+      "url": "https://raw.githubusercontent.com/AKB0N/SuperHeroes/main/Superhero-8.jpg",
+      "viewCount": 0,
+      "colors": [
+        "#030202",
+        "#303030",
+        "#4C4C4C",
+        "#6F6F6F",
+        "#CD0101"
+      ],
+      "amoled": true
+    },
+    {
+      "author": "AKB0N",
+      "downloadCount": 0,
+      "name": "Captain America",
+      "thumbUrl": "https://raw.githubusercontent.com/AKB0N/SuperHeroes/main/Superhero-7-small.png",
+      "url": "https://raw.githubusercontent.com/AKB0N/SuperHeroes/main/Superhero-7.jpg",
+      "viewCount": 0,
+      "colors": [
+        "#01010C",
+        "#010B4D",
+        "#00108B",
+        "#0F2F6F",
+        "#F4FDFE"
+      ]
+    },
+    {
+      "author": "AKB0N",
+      "downloadCount": 0,
+      "name": "Iron Man",
+      "thumbUrl": "https://raw.githubusercontent.com/AKB0N/SuperHeroes/main/Superhero-6-small.png",
+      "url": "https://raw.githubusercontent.com/AKB0N/SuperHeroes/main/Superhero-6.jpg",
+      "viewCount": 0,
+      "colors": [
+        "#0A0D12",
+        "#08314F",
+        "#0C4C70",
+        "#116990",
+        "#2F2E2E"
+      ]
+    },
+    {
+      "author": "AKB0N",
+      "downloadCount": 0,
+      "name": "Chris Evans as Ben 10",
+      "thumbUrl": "https://raw.githubusercontent.com/AKB0N/SuperHeroes/main/Superhero-4-small.png",
+      "url": "https://raw.githubusercontent.com/AKB0N/SuperHeroes/main/Superhero-4.jpg",
+      "viewCount": 0,
+      "colors": [
+        "#030D11",
+        "#0C4A54",
+        "#2B3031",
+        "#11758A",
+        "#506C6D"
+      ]
+    },
+    {
+      "author": "AKB0N",
+      "downloadCount": 0,
+      "name": "Batman (2022)",
+      "thumbUrl": "https://raw.githubusercontent.com/AKB0N/SuperHeroes/main/Superhero-3-small.png",
+      "url": "https://raw.githubusercontent.com/AKB0N/SuperHeroes/main/Superhero-3.jpg",
+      "viewCount": 0,
+      "colors": [
+        "#FB2A0B",
+        "#020101",
+        "#D42B1B",
+        "#8D2D24",
+        "#4C1810"
+      ]
+    },
+    {
+      "author": "AKB0N",
+      "downloadCount": 0,
+      "name": "Batman (2022)",
+      "thumbUrl": "https://raw.githubusercontent.com/AKB0N/SuperHeroes/main/Superhero-2-small.png",
+      "url": "https://raw.githubusercontent.com/AKB0N/SuperHeroes/main/Superhero-2.jpg",
+      "viewCount": 0,
+      "colors": [
+        "#100000",
+        "#4C0501",
+        "#732713",
+        "#924933",
+        "#AC6A54"
+      ]
+    },
+    {
+      "author": "AKB0N",
+      "downloadCount": 0,
+      "name": "Batman (2022)",
+      "thumbUrl": "https://raw.githubusercontent.com/AKB0N/SuperHeroes/main/Superhero-17-small.png",
+      "url": "https://raw.githubusercontent.com/AKB0N/SuperHeroes/main/Superhero-17.jpg",
+      "viewCount": 0,
+      "colors": [
+        "#090000",
+        "#FCAD34",
+        "#FDD16D",
+        "#531201",
+        "#F17016"
+      ]
+    },
+    {
+      "author": "AKB0N",
+      "downloadCount": 0,
+      "name": "Batman (2022)",
+      "thumbUrl": "https://raw.githubusercontent.com/AKB0N/SuperHeroes/main/Superhero-16-small.png",
+      "url": "https://raw.githubusercontent.com/AKB0N/SuperHeroes/main/Superhero-16.jpg",
+      "viewCount": 0,
+      "colors": [
+        "#060607",
+        "#B3B0AC",
+        "#2D302F",
+        "#D1CEC9",
+        "#4D4F4D"
+      ],
+      "amoled": true
+    },
+    {
+      "author": "AKB0N",
+      "downloadCount": 0,
+      "name": "Spider-Man: No Way Home",
+      "thumbUrl": "https://raw.githubusercontent.com/AKB0N/SuperHeroes/main/Superhero-14-small.png",
+      "url": "https://raw.githubusercontent.com/AKB0N/SuperHeroes/main/Superhero-14.jpg",
+      "viewCount": 0,
+      "colors": [
+        "#0E172A",
+        "#0D2C4F",
+        "#4A0F18",
+        "#0D4772",
+        "#4D3249"
+      ]
+    },
+    {
+      "author": "AKB0N",
+      "downloadCount": 0,
+      "name": "Spider-Man",
+      "thumbUrl": "https://raw.githubusercontent.com/AKB0N/SuperHeroes/main/Superhero-13-small.png",
+      "url": "https://raw.githubusercontent.com/AKB0N/SuperHeroes/main/Superhero-13.jpg",
+      "viewCount": 0,
+      "colors": [
+        "#080912",
+        "#292D32",
+        "#556F89",
+        "#92A9B7",
+        "#344455"
+      ]
+    },
+    {
+      "author": "AKB0N",
+      "downloadCount": 0,
+      "name": "Superman",
+      "thumbUrl": "https://raw.githubusercontent.com/AKB0N/SuperHeroes/main/Superhero-11-small.png",
+      "url": "https://raw.githubusercontent.com/AKB0N/SuperHeroes/main/Superhero-11.jpg",
+      "viewCount": 0,
+      "colors": [
+        "#0B090E",
+        "#283748",
+        "#F33252",
+        "#4D0C15",
+        "#45576E"
+      ]
+    },
+    {
+      "author": "AKB0N",
+      "downloadCount": 0,
+      "name": "Batman (2022)",
+      "thumbUrl": "https://raw.githubusercontent.com/AKB0N/SuperHeroes/main/Superhero-1-small.png",
+      "url": "https://raw.githubusercontent.com/AKB0N/SuperHeroes/main/Superhero-1.jpg",
+      "viewCount": 0,
+      "colors": [
+        "#0B0000",
+        "#4D0000",
+        "#D20000",
+        "#8E0000"
+      ]
+    },
+    {
+      "author": "AKB0N",
+      "downloadCount": 0,
+      "name": "Moon Knight",
+      "thumbUrl": "https://raw.githubusercontent.com/AKB0N/amoled_wallpapers/main/27feb%20(7).jpg",
+      "url": "https://raw.githubusercontent.com/AKB0N/amoled_wallpapers/main/27%20feb%20original%20(7).png",
+      "viewCount": 0,
+      "colors": [
+        "#0B0B0E",
+        "#2D2B30",
+        "#514B4F",
+        "#726B6F",
+        "#94898B"
+      ]
+    },
+    {
+      "author": "AKB0N",
+      "downloadCount": 0,
+      "name": "Avengers Logo",
+      "thumbUrl": "https://raw.githubusercontent.com/AKB0N/amoled_wallpapers/main/jannext%20(1)_resize_4.jpg",
+      "url": "https://raw.githubusercontent.com/AKB0N/amoled_wallpapers/main/jannext%20(1).jpg",
+      "viewCount": 0,
+      "colors": [
+        "#030101",
+        "#2E0103",
+        "#910409",
+        "#CE1113",
+        "#B0354C"
+      ],
+      "amoled": true
+    },
+    {
+      "author": "AKB0N",
+      "downloadCount": 0,
+      "name": "Spiderman NWH9",
+      "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Super%20Heroes/Dec%2023/Spiderman%20NWH9-small.png",
+      "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Super%20Heroes/Dec%2023/Spiderman%20NWH9.jpg",
+      "viewCount": 0,
+      "colors": [
+        "#4C322C",
+        "#0A0A0B",
+        "#6C564F",
+        "#FAEAD1",
+        "#F9CF8F"
+      ]
+    },
+    {
+      "author": "AKB0N",
+      "downloadCount": 0,
+      "name": "Spiderman NWH8",
+      "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Super%20Heroes/Dec%2023/Spiderman%20NWH8-small.png",
+      "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Super%20Heroes/Dec%2023/Spiderman%20NWH8.jpg",
+      "viewCount": 0,
+      "colors": [
+        "#141928",
+        "#132F4F",
+        "#4C2630",
+        "#154A72",
+        "#1873A7"
+      ]
+    },
+    {
+      "author": "AKB0N",
+      "downloadCount": 0,
+      "name": "Spiderman NWH7",
+      "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Super%20Heroes/Dec%2023/Spiderman%20NWH7-small.png",
+      "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Super%20Heroes/Dec%2023/Spiderman%20NWH7.jpg",
+      "viewCount": 0,
+      "colors": [
+        "#091017",
+        "#F4F6F0",
+        "#27322E",
+        "#34708A",
+        "#195071"
+      ]
+    },
+    {
+      "author": "AKB0N",
+      "downloadCount": 0,
+      "name": "Spiderman NWH6",
+      "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Super%20Heroes/Dec%2023/Spiderman%20NWH6-small.png",
+      "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Super%20Heroes/Dec%2023/Spiderman%20NWH6.jpg",
+      "viewCount": 0,
+      "colors": [
+        "#4C4B54",
+        "#AEAFB3",
+        "#2C2D35",
+        "#8E8E94",
+        "#6D6C74"
+      ]
+    },
+    {
+      "author": "AKB0N",
+      "downloadCount": 0,
+      "name": "Spiderman NWH5",
+      "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Super%20Heroes/Dec%2023/Spiderman%20NWH5-small.png",
+      "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Super%20Heroes/Dec%2023/Spiderman%20NWH5.jpg",
+      "viewCount": 0,
+      "colors": [
+        "#112B52",
+        "#051430",
+        "#264A77",
+        "#4B6E93",
+        "#6B90AD"
+      ]
+    },
+    {
+      "author": "AKB0N",
+      "downloadCount": 0,
+      "name": "Spiderman NWH4",
+      "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Super%20Heroes/Dec%2023/Spiderman%20NWH4-small.png",
+      "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Super%20Heroes/Dec%2023/Spiderman%20NWH4.jpg",
+      "viewCount": 0,
+      "colors": [
+        "#062E54",
+        "#B42731",
+        "#0C182B",
+        "#6C2A29",
+        "#8F4E4C"
+      ]
+    },
+    {
+      "author": "AKB0N",
+      "downloadCount": 0,
+      "name": "Spiderman NWH3",
+      "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Super%20Heroes/Dec%2023/Spiderman%20NWH3-small.png",
+      "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Super%20Heroes/Dec%2023/Spiderman%20NWH3.jpg",
+      "viewCount": 0,
+      "colors": [
+        "#705134",
+        "#0E2F4E",
+        "#906E4A",
+        "#D08F32",
+        "#2D0B0B"
+      ]
+    },
+    {
+      "author": "AKB0N",
+      "downloadCount": 0,
+      "name": "Spiderman NWH2",
+      "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Super%20Heroes/Dec%2023/Spiderman%20NWH2-small.png",
+      "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Super%20Heroes/Dec%2023/Spiderman%20NWH2.jpg",
+      "viewCount": 0,
+      "colors": [
+        "#101015",
+        "#2F2A30",
+        "#D1E8F7",
+        "#6D4A31",
+        "#4C1718"
+      ]
+    },
+    {
+      "author": "AKB0N",
+      "downloadCount": 0,
+      "name": "Spiderman NWH12",
+      "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Super%20Heroes/Dec%2023/Spiderman%20NWH12-small.png",
+      "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Super%20Heroes/Dec%2023/Spiderman%20NWH12.jpg",
+      "viewCount": 0,
+      "colors": [
+        "#0B0704",
+        "#4E0903",
+        "#8D0F04",
+        "#322413",
+        "#6E2F09"
+      ]
+    },
+    {
+      "author": "AKB0N",
+      "downloadCount": 0,
+      "name": "Spiderman NWH114",
+      "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Super%20Heroes/Dec%2023/Spiderman%20NWH114-small.png",
+      "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Super%20Heroes/Dec%2023/Spiderman%20NWH114.jpg",
+      "viewCount": 0,
+      "colors": [
+        "#040613",
+        "#4F758A",
+        "#2F556C",
+        "#8FABB4",
+        "#172931"
+      ]
+    },
+    {
+      "author": "AKB0N",
+      "downloadCount": 0,
+      "name": "Spiderman NWH113",
+      "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Super%20Heroes/Dec%2023/Spiderman%20NWH113-small.png",
+      "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Super%20Heroes/Dec%2023/Spiderman%20NWH113.jpg",
+      "viewCount": 0,
+      "colors": [
+        "#0B164E",
+        "#08070C",
+        "#172F8D",
+        "#3151AC",
+        "#292A34"
+      ]
+    },
+    {
+      "author": "AKB0N",
+      "downloadCount": 0,
+      "name": "Spiderman NWH11",
+      "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Super%20Heroes/Dec%2023/Spiderman%20NWH11-small.png",
+      "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Super%20Heroes/Dec%2023/Spiderman%20NWH11.jpg",
+      "viewCount": 0,
+      "colors": [
+        "#1A092C",
+        "#33266D",
+        "#B64FB5",
+        "#C595E6",
+        "#F3B5D1"
+      ]
+    },
+    {
+      "author": "AKB0N",
+      "downloadCount": 0,
+      "name": "Spiderman NWH10",
+      "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Super%20Heroes/Dec%2023/Spiderman%20NWH10-small.png",
+      "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Super%20Heroes/Dec%2023/Spiderman%20NWH10.jpg",
+      "viewCount": 0,
+      "colors": [
+        "#070606",
+        "#FCB101",
+        "#F9F3FC",
+        "#F30103",
+        "#503003"
+      ]
+    },
+    {
+      "author": "AKB0N",
+      "downloadCount": 0,
+      "name": "Spiderman NWH1",
+      "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Super%20Heroes/Dec%2023/Spiderman%20NWH1-small.png",
+      "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Super%20Heroes/Dec%2023/Spiderman%20NWH1.jpg",
+      "viewCount": 0,
+      "colors": [
+        "#2C1611",
+        "#502D17",
+        "#ECEFEF",
+        "#8A542A",
+        "#132530"
+      ]
+    },
+    {
+      "author": "AKB0N",
+      "downloadCount": 0,
+      "name": "Chadwick Boseman as Star-Lord",
+      "thumbUrl": "https://raw.githubusercontent.com/piyushkpv/dec-new/main/new%20(2)_resize_57.jpg",
+      "url": "https://raw.githubusercontent.com/piyushkpv/dec-new/main/new%20(2).jpg",
+      "viewCount": 0,
+      "colors": [
+        "#130F13",
+        "#32272B",
+        "#48334F",
+        "#6E514C",
+        "#478F91"
+      ]
+    },
+    {
+      "author": "AKB0N",
+      "downloadCount": 0,
+      "name": "Art Crack",
+      "thumbUrl": "https://raw.githubusercontent.com/AKB0N/amoled_wallpapers/main/new%20(7)_resize_33.jpg",
+      "url": "https://raw.githubusercontent.com/AKB0N/amoled_wallpapers/main/new%20(7).jpg",
+      "viewCount": 0,
+      "colors": [
+        "#2E2E31",
+        "#4C4D53",
+        "#0D0D10",
+        "#6E6D72",
+        "#8B8C92"
+      ]
+    },
+    {
+      "author": "AKB0N",
+      "downloadCount": 0,
+      "name": "Boba Fett",
+      "thumbUrl": "https://raw.githubusercontent.com/AKB0N/amoled_wallpapers/main/8Nov%20(5)_resize_74.jpg",
+      "url": "https://raw.githubusercontent.com/AKB0N/amoled_wallpapers/main/8Nov%20(5).jpg",
+      "viewCount": 0,
+      "colors": [
+        "#0F354B",
+        "#080E15",
+        "#92CDD8",
+        "#B3E7EC",
+        "#30526D"
+      ]
+    },
+    {
+      "author": "AKB0N",
+      "downloadCount": 0,
+      "name": "SpiderMan",
+      "thumbUrl": "https://raw.githubusercontent.com/AKB0N/trending/main/trendnov%20(7).jpg",
+      "url": "https://raw.githubusercontent.com/AKB0N/trending/main/novori%20(7).jpg",
+      "viewCount": 0,
+      "colors": [
+        "#030202",
+        "#2E070C",
+        "#312B2F",
+        "#AFADAD",
+        "#524E4F"
+      ],
+      "amoled": true
+    },
+    {
+      "author": "AKB0N",
+      "downloadCount": 0,
+      "name": "SPderAmna",
+      "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Superhero/Oct%2014/spiderman-2099-neon-lights-4k-gc-1080x2160-small.png",
+      "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Superhero/Oct%2014/spiderman-2099-neon-lights-4k-gc-1080x2160.jpg",
+      "viewCount": 0,
+      "colors": [
+        "#14162B",
+        "#2D324B",
+        "#4D546D",
+        "#146B94",
+        "#124B73"
+      ]
+    },
+    {
+      "author": "AKB0N",
+      "downloadCount": 0,
+      "name": "Infinity Panther",
+      "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Superhero/Oct%2014/infinity-panther-d0-1080x2160-small.png",
+      "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Superhero/Oct%2014/infinity-panther-d0-1080x2160.jpg",
+      "viewCount": 0,
+      "colors": [
+        "#100C2D",
+        "#2C174E",
+        "#4E2B6F",
+        "#6F338C",
+        "#AE4BB2"
+      ]
+    },
+    {
+      "author": "AKB0N",
+      "downloadCount": 0,
+      "name": "Halftone",
+      "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Superhero/Oct%2014/halftone-heroes-winter-soldier-black-panther-c4-1080x2160-small.png",
+      "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Superhero/Oct%2014/halftone-heroes-winter-soldier-black-panther-c4-1080x2160.jpg",
+      "viewCount": 0,
+      "colors": [
+        "#6E0A26",
+        "#2F1322",
+        "#C7B2B5",
+        "#B18E95",
+        "#503743"
+      ]
+    },
+    {
+      "author": "AKB0N",
+      "downloadCount": 0,
+      "name": "Black Panther",
+      "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Superhero/Oct%2014/black-panther-minimal-5k-uz-1080x2160-small.png",
+      "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Superhero/Oct%2014/black-panther-minimal-5k-uz-1080x2160.jpg",
+      "viewCount": 0,
+      "colors": [
+        "#030006",
+        "#E62D8E",
+        "#EB5075",
+        "#F18D74",
+        "#AA4F7A"
+      ]
+    },
+    {
+      "author": "AKB0N",
+      "downloadCount": 0,
+      "name": "Batman",
+      "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Superhero/Oct%2014/batman-portrait-character-5k-sm-1080x2280-small.png",
+      "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Superhero/Oct%2014/batman-portrait-character-5k-sm-1080x2280.jpg",
+      "viewCount": 0,
+      "colors": [
+        "#060608",
+        "#2F2F2B",
+        "#092A6F",
+        "#4F4D38",
+        "#C51715"
+      ],
+      "amoled": true
+    },
+    {
+      "author": "AKB0N",
+      "downloadCount": 0,
+      "name": "Batman",
+      "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Superhero/Oct%2014/bat-man-beyond-4k-hj-1080x2160-small.png",
+      "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Superhero/Oct%2014/bat-man-beyond-4k-hj-1080x2160.jpg",
+      "viewCount": 0,
+      "colors": [
+        "#041113",
+        "#118C93",
+        "#083648",
+        "#0D5669",
+        "#15ABB3"
+      ]
+    },
+    {
+      "author": "AKB0N",
+      "downloadCount": 0,
+      "name": "Batman",
+      "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Superhero/Oct%2014/4k-batman-beyond-2020-ev-1080x2160-small.png",
+      "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Superhero/Oct%2014/4k-batman-beyond-2020-ev-1080x2160.jpg",
+      "viewCount": 0,
+      "colors": [
+        "#0E0230",
+        "#2D114E",
+        "#F7F9ED",
+        "#4F2F6D",
+        "#74ADFB"
+      ]
+    },
+    {
+      "author": "AKB0N",
+      "downloadCount": 0,
+      "name": "Joker",
+      "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Superhero/Oct%2014/2020-joker-always-smile-4k-vr-1080x2160-small.png",
+      "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Superhero/Oct%2014/2020-joker-always-smile-4k-vr-1080x2160.jpg",
+      "viewCount": 0,
+      "colors": [
+        "#130401",
+        "#4B0606",
+        "#6F5352",
+        "#4D2F2D",
+        "#8E7473"
+      ]
+    },
+    {
+      "author": "AKB0N",
+      "downloadCount": 0,
+      "name": "Batman",
+      "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Superhero/Oct%2014/2020-batman-beyond-4k-mv-1080x2160-small.png",
+      "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Superhero/Oct%2014/2020-batman-beyond-4k-mv-1080x2160.jpg",
+      "viewCount": 0,
+      "colors": [
+        "#060706",
+        "#2C3232",
+        "#4B5153",
+        "#6B7173",
+        "#8C9093"
+      ]
+    },
+    {
+      "author": "AKB0N",
+      "downloadCount": 0,
+      "name": "Black Widow",
+      "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Newest/Aug%208/black-widow-minimal-movie-poster-5k-jh-1080x2280-small.png",
+      "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Newest/Aug%208/black-widow-minimal-movie-poster-5k-jh-1080x2280.jpg",
+      "viewCount": 0,
+      "colors": [
+        "#240A22",
+        "#B50C3C",
+        "#4E0929",
+        "#4D3745",
+        "#66525A"
+      ]
+    },
+    {
+      "author": "Marvel",
+      "downloadCount": 0,
+      "name": "Super Hero 15",
+      "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Superhero/Dropbox/Super%20Hero%2015_resize_89.jpg?dl=0",
+      "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Superhero/Dropbox/1%20%282%29.png?dl=0",
+      "viewCount": 0,
+      "colors": [
+        "#AEA594",
+        "#CCCCCC",
+        "#ECECEC",
+        "#492D2F",
+        "#DBC487"
+      ]
+    },
+    {
+      "author": "Marvel",
+      "downloadCount": 0,
+      "name": "Super Hero 14",
+      "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Superhero/Dropbox/Super%20Hero%2014_resize_44.jpg?dl=0",
+      "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Superhero/Dropbox/1%20%2820%29.jpg?dl=0",
+      "viewCount": 0,
+      "colors": [
+        "#FDFCFB",
+        "#314865",
+        "#2D1A4C",
+        "#6B6F64",
+        "#712346"
+      ]
+    },
+    {
+      "author": "Marvel",
+      "downloadCount": 0,
+      "name": "Super Hero 13",
+      "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Superhero/Dropbox/Super%20Hero%2013_resize_78.jpg?dl=0",
+      "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Superhero/Dropbox/1%20%2823%29.jpg?dl=0",
+      "viewCount": 0,
+      "colors": [
+        "#300F51",
+        "#6D2B6C",
+        "#6F27A9",
+        "#13526C",
+        "#09748C"
+      ]
+    },
+    {
+      "author": "Marvel & DC",
+      "downloadCount": 0,
+      "name": "Super Hero 12",
+      "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Superhero/Dropbox/Super%20Hero%2012_resize_28.jpg?dl=0",
+      "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Superhero/Dropbox/1%20%2824%29.jpg?dl=0",
+      "viewCount": 0,
+      "colors": [
+        "#F0F0F0",
+        "#D1D1D1",
+        "#B2B3B3",
+        "#243444",
+        "#8C9195"
+      ]
+    },
+    {
+      "author": "DC",
+      "downloadCount": 0,
+      "name": "Super Hero 11",
+      "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Superhero/Dropbox/Super%20Hero%2011_resize_73.jpg?dl=0",
+      "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Superhero/Dropbox/Superheroes%20%281%29.jpg?dl=0",
+      "viewCount": 0,
+      "colors": [
+        "#F7CE04",
+        "#0F0C0F",
+        "#D3B00C",
+        "#B09110",
+        "#332A0F"
+      ]
+    },
+    {
+      "author": "DC",
+      "downloadCount": 0,
+      "name": "Super Hero 10",
+      "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Superhero/Dropbox/Super%20Hero%2010_resize_16.jpg?dl=0",
+      "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Superhero/Dropbox/Superheroes%20%2810%29.jpg?dl=0",
+      "viewCount": 0,
+      "colors": [
+        "#040303",
+        "#AB0B03",
+        "#D2D0D0",
+        "#B4B4B4",
+        "#EDEDED"
+      ]
+    },
+    {
+      "author": "Marvel",
+      "downloadCount": 0,
+      "name": "Super Hero 09",
+      "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Superhero/Dropbox/Super%20Hero%2009_resize_53.jpg?dl=0",
+      "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Superhero/Dropbox/Superheroes%20%282%29.jpg?dl=0",
+      "viewCount": 0,
+      "colors": [
+        "#E80B25",
+        "#130506",
+        "#900813",
+        "#4F070C",
+        "#504B4A"
+      ]
+    },
+    {
+      "author": "Ubisoft",
+      "downloadCount": 0,
+      "name": "Super Hero 08",
+      "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Superhero/Dropbox/Super%20Hero%2008_resize_96.jpg?dl=0",
+      "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Superhero/Dropbox/Superheroes%20%283%29.jpg?dl=0",
+      "viewCount": 0,
+      "colors": [
+        "#EEB736",
+        "#502C10",
+        "#301207",
+        "#704E2D",
+        "#B38A28"
+      ]
+    },
+    {
+      "author": "Marvel",
+      "downloadCount": 0,
+      "name": "Super Hero 06",
+      "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Superhero/Dropbox/Super%20Hero%2006_resize_74.jpg?dl=0",
+      "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Superhero/Dropbox/Superheroes%20%285%29.jpg?dl=0",
+      "viewCount": 0,
+      "colors": [
+        "#116BE3",
+        "#0F52B2",
+        "#07152F",
+        "#0B3171",
+        "#8D0A0A"
+      ]
+    },
+    {
+      "author": "Marvel",
+      "downloadCount": 0,
+      "name": "Super Hero 05",
+      "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Superhero/Dropbox/Super%20Hero%2005_resize_20.jpg?dl=0",
+      "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Superhero/Dropbox/Superheroes%20%286%29.jpg?dl=0",
+      "viewCount": 0,
+      "colors": [
+        "#1063D6",
+        "#0E4FAB",
+        "#0A3373",
+        "#091531",
+        "#700B0B"
+      ]
+    },
+    {
+      "author": "Marvel",
+      "downloadCount": 0,
+      "name": "Super Hero 04",
+      "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Superhero/Dropbox/Super%20Hero%2004_resize_58.jpg?dl=0",
+      "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Superhero/Dropbox/Superheroes%20%287%29.jpg?dl=0",
+      "viewCount": 0,
+      "colors": [
+        "#ED2A06",
+        "#901208",
+        "#510B06",
+        "#140302",
+        "#F3A917"
+      ]
+    },
+    {
+      "author": "Marvel",
+      "downloadCount": 0,
+      "name": "Super Hero 03",
+      "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Superhero/Dropbox/Super%20Hero%2003_resize_96.jpg?dl=0",
+      "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Superhero/Dropbox/Superheroes%20%288%29.jpg?dl=0",
+      "viewCount": 0,
+      "colors": [
+        "#86C722",
+        "#67AC09",
+        "#100F06",
+        "#48720C",
+        "#26340B"
+      ]
+    },
+    {
+      "author": "DC",
+      "downloadCount": 0,
+      "name": "Super Hero 02",
+      "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Superhero/Dropbox/Super%20Hero%2002_resize_21.jpg?dl=0",
+      "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Superhero/Dropbox/Superheroes%20%289%29.jpg?dl=0",
+      "viewCount": 0,
+      "colors": [
+        "#110F0F",
+        "#4B1112",
+        "#6E2818",
+        "#2E2B29",
+        "#B03128"
+      ]
+    },
+    {
+      "author": "DC",
+      "downloadCount": 0,
+      "name": "Super Hero 01",
+      "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Superhero/Dropbox/Super%20Hero%2001_resize_68.jpg?dl=0",
+      "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Superhero/Dropbox/1%20%288%29.jpg?dl=0",
+      "viewCount": 0,
+      "colors": [
+        "#010D23",
+        "#024D71",
+        "#0178A9",
+        "#213A52"
+      ]
+    }
+  ]
 }
