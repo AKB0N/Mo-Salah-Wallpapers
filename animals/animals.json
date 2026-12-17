@@ -6,7 +6,14 @@
       "name": "Cute Panda",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/animals/29_nov_1_small_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/animals/29_nov_1.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#142637",
+        "#FEFCF0",
+        "#364556",
+        "#706B70",
+        "#EAD2B3"
+      ]
     },
     {
       "author": "AKB0N",
@@ -14,7 +21,14 @@
       "name": "Giraffe",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/animals/new_6_resize_22_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/animals/new_6.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#F7A550",
+        "#CD712E",
+        "#B25213",
+        "#FCCA8E",
+        "#8F3203"
+      ]
     },
     {
       "author": "AKB0N",
@@ -22,7 +36,15 @@
       "name": "Cutie",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/animals/8nov_6_resize_10_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/animals/8nov_6.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#0B0B09",
+        "#2E322E",
+        "#6D726F",
+        "#8D9390",
+        "#4D524E"
+      ],
+      "amoled": true
     },
     {
       "author": "AKB0N",
@@ -30,7 +52,14 @@
       "name": "Reindeer",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/animals/reindeer-small_thumb.png",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/animals/reindeer.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#4B3A4A",
+        "#6E4F70",
+        "#AC8CB9",
+        "#8E6B95",
+        "#D1AFD0"
+      ]
     },
     {
       "author": "AKB0N",
@@ -38,7 +67,14 @@
       "name": "Reindeer purple",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/animals/reindeer_purple-small_thumb.png",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/animals/reindeer_purple.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#11032F",
+        "#34176D",
+        "#786A8F",
+        "#57486F",
+        "#EDE9F1"
+      ]
     },
     {
       "author": "AKB0N",
@@ -46,7 +82,14 @@
       "name": "Reindeer dawn",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/animals/reindeer_dawn-small_thumb.png",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/animals/reindeer_dawn.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#F59690",
+        "#072654",
+        "#124B8B",
+        "#4D6395",
+        "#B18A96"
+      ]
     },
     {
       "author": "AKB0N",
@@ -54,7 +97,14 @@
       "name": "Reindeer blue",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/animals/reindeer_blue-small_thumb.png",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/animals/reindeer_blue.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#3B4F59",
+        "#6B93B0",
+        "#51758B",
+        "#172C38",
+        "#59A6D5"
+      ]
     },
     {
       "author": "AKB0N",
@@ -62,7 +112,14 @@
       "name": "Magical Reindeer",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/animals/magical_reindeer-small_thumb.png",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/animals/magical_reindeer.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#0C0D14",
+        "#293551",
+        "#2B6E8E",
+        "#464B71",
+        "#2F8DB1"
+      ]
     },
     {
       "author": "AKB0N",
@@ -70,7 +127,14 @@
       "name": "Intruder",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/animals/intruder-small_thumb.png",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/animals/intruder.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#0E2731",
+        "#144D6B",
+        "#F18CB4",
+        "#AF73AE",
+        "#F0ADD0"
+      ]
     },
     {
       "author": "AKB0N",
@@ -78,7 +142,14 @@
       "name": "In Wild",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/animals/in_wild-small_thumb.png",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/animals/in_wild.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#2BF5A8",
+        "#0C3129",
+        "#106C53",
+        "#18916E",
+        "#1BD190"
+      ]
     },
     {
       "author": "AKB0N",
@@ -86,7 +157,14 @@
       "name": "Baby Reindeer",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/animals/baby_reindeer-small_thumb.png",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/animals/baby_reindeer.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#D16C45",
+        "#8F4A3A",
+        "#502B30",
+        "#CD8370",
+        "#020101"
+      ]
     },
     {
       "author": "AKB0N",
@@ -94,7 +172,15 @@
       "name": "Pink JellyFish",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/animals/pink-jellyfish-dark-8k-2s-1080x2280-small_thumb.png",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/animals/pink-jellyfish-dark-8k-2s-1080x2280.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#050108",
+        "#4E0432",
+        "#FD526D",
+        "#FB304E",
+        "#6F084E"
+      ],
+      "amoled": true
     },
     {
       "author": "AKB0N",
@@ -102,7 +188,14 @@
       "name": "pennant",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/animals/pennant-coralfish-5k-vj-1080x2280-small_thumb.png",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/animals/pennant-coralfish-5k-vj-1080x2280.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#135593",
+        "#0B356D",
+        "#290E2F",
+        "#2F91B3",
+        "#2C314B"
+      ]
     },
     {
       "author": "AKB0N",
@@ -110,7 +203,14 @@
       "name": "Owl",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/animals/owl-glowing-eyes-s0-1536x864-small_thumb.png",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/animals/owl-glowing-eyes-s0-1536x864.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#0C0F15",
+        "#0D4F70",
+        "#0B354C",
+        "#282B2F",
+        "#2A7491"
+      ]
     },
     {
       "author": "AKB0N",
@@ -118,7 +218,14 @@
       "name": "Tiger",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/animals/lynxes-4k-nj-1080x2160-small_thumb.png",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/animals/lynxes-4k-nj-1080x2160.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#4E4B2F",
+        "#906D4F",
+        "#AF8F71",
+        "#CBAB8D",
+        "#33291A"
+      ]
     },
     {
       "author": "AKB0N",
@@ -126,7 +233,14 @@
       "name": "Horses",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/animals/horses-dawn-minimal-4k-b6-1080x2280-small_thumb.png",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/animals/horses-dawn-minimal-4k-b6-1080x2280.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#061934",
+        "#51758F",
+        "#8F9898",
+        "#EDB270",
+        "#2E3644"
+      ]
     },
     {
       "author": "AKB0N",
@@ -134,7 +248,14 @@
       "name": "Desert",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/animals/desert-camels-minimal-5k-d0-1080x2280-small_thumb.png",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/animals/desert-camels-minimal-5k-d0-1080x2280.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#928DC8",
+        "#330D4D",
+        "#726FB6",
+        "#502B72",
+        "#AFADD8"
+      ]
     },
     {
       "author": "AKB0N",
@@ -142,7 +263,14 @@
       "name": "Deer Silhouette",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/animals/deer-silhouette-evening-5k-ju-1080x2280-small_thumb.png",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/animals/deer-silhouette-evening-5k-ju-1080x2280.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#0B0403",
+        "#FAD12A",
+        "#FCFDFB",
+        "#B14C0A",
+        "#EF900E"
+      ]
     },
     {
       "author": "AKB0N",
@@ -150,7 +278,14 @@
       "name": "Bird",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/animals/cute-little-bird-4k-3s-1080x2280-small_thumb.png",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/animals/cute-little-bird-4k-3s-1080x2280.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#F88C50",
+        "#D17956",
+        "#914F31",
+        "#93736D",
+        "#AF938E"
+      ]
     },
     {
       "author": "AKB0N",
@@ -158,7 +293,14 @@
       "name": "Cats",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/animals/cute-kitten-4k-im-1080x2160-small_thumb.png",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/animals/cute-kitten-4k-im-1080x2160.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#CAB6AC",
+        "#AE968D",
+        "#8E756F",
+        "#4A586C",
+        "#69798E"
+      ]
     },
     {
       "author": "AKB0N",
@@ -166,7 +308,14 @@
       "name": "Cats",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/animals/cats-like-the-night-ab-small_thumb.png",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/animals/cats-like-the-night-ab.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#091627",
+        "#2E2A4B",
+        "#56276A",
+        "#752A88",
+        "#442919"
+      ]
     },
     {
       "author": "AKB0N",
@@ -174,7 +323,15 @@
       "name": "Puffy",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/animals/r_3_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/animals/3.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#080808",
+        "#2F2F2F",
+        "#4D4D4D",
+        "#8E8E8E",
+        "#707070"
+      ],
+      "amoled": true
     },
     {
       "author": "AKB0N",
@@ -182,7 +339,15 @@
       "name": "Fear",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/animals/r_7_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/animals/7.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#020202",
+        "#322E2E",
+        "#514E4F",
+        "#706D6E",
+        "#A88C6F"
+      ],
+      "amoled": true
     },
     {
       "author": "Animal",
@@ -190,7 +355,14 @@
       "name": "Animal 22",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/animals/animal_22_resize_24_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/animals/144062.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#1A2F69",
+        "#030812",
+        "#344E89",
+        "#516A97",
+        "#92AFD0"
+      ]
     },
     {
       "author": "Animal",
@@ -198,7 +370,14 @@
       "name": "Animal 21",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/animals/animal_21_resize_75_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/animals/144059.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#B7AEA9",
+        "#D5CDC8",
+        "#8D6C52",
+        "#988F89",
+        "#0E0A07"
+      ]
     },
     {
       "author": "Animal",
@@ -206,7 +385,14 @@
       "name": "Animal 20",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/animals/animal_20_resize_26_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/animals/144052.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#91704E",
+        "#6D532F",
+        "#D0CDB1",
+        "#AD916E",
+        "#100702"
+      ]
     },
     {
       "author": "Animal",
@@ -214,7 +400,14 @@
       "name": "Animal 19",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/animals/animal_19_resize_67_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/animals/78048.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#11110C",
+        "#332F2C",
+        "#544E4B",
+        "#8E6E51",
+        "#AE8C6F"
+      ]
     },
     {
       "author": "Animal",
@@ -222,7 +415,14 @@
       "name": "Animal 18",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/animals/animal_18_resize_21_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/animals/78042.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#4E9149",
+        "#32752D",
+        "#AB936F",
+        "#2E342E",
+        "#728E69"
+      ]
     },
     {
       "author": "Animal",
@@ -230,7 +430,14 @@
       "name": "Animal 17",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/animals/animal_17_resize_71_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/animals/78011.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#050504",
+        "#D5D7D0",
+        "#2F302B",
+        "#B1B4AC",
+        "#93958B"
+      ]
     },
     {
       "author": "Animal",
@@ -238,7 +445,14 @@
       "name": "Animal 16",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/animals/animal_16_resize_11_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/animals/78004.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#928F70",
+        "#AEA891",
+        "#746C54",
+        "#CEC7B3",
+        "#544937"
+      ]
     },
     {
       "author": "Animal",
@@ -246,7 +460,14 @@
       "name": "Animal 15",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/animals/animal_15_resize_65_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/animals/78000.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#FAF9F7",
+        "#70522F",
+        "#8E540C",
+        "#A9762E",
+        "#4F3411"
+      ]
     },
     {
       "author": "Animal",
@@ -254,7 +475,14 @@
       "name": "Animal 14",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/animals/animal_14_resize_0_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/animals/73797.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#111111",
+        "#2D2D2D",
+        "#707070",
+        "#505050",
+        "#8E8E8E"
+      ]
     },
     {
       "author": "Animal",
@@ -262,7 +490,14 @@
       "name": "Animal 13",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/animals/animal_13_resize_26_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/animals/57298.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#090E0E",
+        "#19272C",
+        "#374A51",
+        "#51676F",
+        "#718890"
+      ]
     },
     {
       "author": "Animal",
@@ -270,7 +505,15 @@
       "name": "Animal 12",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/animals/animal_12_resize_91_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/animals/57289.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#050407",
+        "#282832",
+        "#3C4356",
+        "#EDF5FC",
+        "#6A6C73"
+      ],
+      "amoled": true
     },
     {
       "author": "Animal",
@@ -278,7 +521,14 @@
       "name": "Animal 11",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/animals/animal_11_resize_1_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/animals/57287.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#ADB1B5",
+        "#8B9298",
+        "#F4F6F3",
+        "#CACCCC",
+        "#566772"
+      ]
     },
     {
       "author": "Animal",
@@ -286,7 +536,14 @@
       "name": "Animal 10",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/animals/animal_10_resize_13_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/animals/57284.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#03050E",
+        "#162C4E",
+        "#2D4A70",
+        "#4A6D93",
+        "#6C91B3"
+      ]
     },
     {
       "author": "Animal",
@@ -294,7 +551,14 @@
       "name": "Animal 09",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/animals/animal_09_resize_53_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/animals/57280.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#144B72",
+        "#91AFCA",
+        "#6E92B1",
+        "#B1C6DA",
+        "#346991"
+      ]
     },
     {
       "author": "Animal",
@@ -302,7 +566,14 @@
       "name": "Animal 08",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/animals/animal_08_resize_4_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/animals/38044.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#5274B6",
+        "#B3CAFC",
+        "#94AAF8",
+        "#90352E",
+        "#4F3832"
+      ]
     },
     {
       "author": "Animal",
@@ -310,7 +581,14 @@
       "name": "Animal 07",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/animals/animal_07_resize_66_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/animals/38028.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#F9FAF5",
+        "#524D51",
+        "#D3D1CF",
+        "#ECAFB0",
+        "#B1AEAF"
+      ]
     },
     {
       "author": "Animal",
@@ -318,7 +596,14 @@
       "name": "Animal 06",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/animals/animal_06_resize_25_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/animals/24541.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#6D5230",
+        "#332718",
+        "#F5D492",
+        "#E8B76D",
+        "#C89750"
+      ]
     },
     {
       "author": "Animal",
@@ -326,7 +611,14 @@
       "name": "Animal 05",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/animals/animal_05_resize_34_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/animals/24531.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#E55555",
+        "#D52F39",
+        "#B15032",
+        "#EB8C77",
+        "#F7AC93"
+      ]
     },
     {
       "author": "Animal",
@@ -334,7 +626,14 @@
       "name": "Animal 04",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/animals/animal_04_resize_73_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/animals/24526.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#080414",
+        "#FBEDB1",
+        "#2E1429",
+        "#F5CF8F",
+        "#532833"
+      ]
     },
     {
       "author": "Animal",
@@ -342,7 +641,14 @@
       "name": "Animal 03",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/animals/animal_03_resize_14_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/animals/24521.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#4B4E53",
+        "#2D2F34",
+        "#6B6E72",
+        "#111013",
+        "#8E898C"
+      ]
     },
     {
       "author": "Animal",
@@ -350,7 +656,14 @@
       "name": "Animal 02",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/animals/animal_02_resize_29_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/animals/24519.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#313131",
+        "#4E4E4E",
+        "#161616",
+        "#8F8F8F",
+        "#707070"
+      ]
     },
     {
       "author": "Animal",
@@ -358,7 +671,15 @@
       "name": "Animal 01",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/animals/animal_01_resize_63_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/animals/24517.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#050505",
+        "#6F6F6F",
+        "#505050",
+        "#2F2F2F",
+        "#8D8D8D"
+      ],
+      "amoled": true
     }
   ]
 }
