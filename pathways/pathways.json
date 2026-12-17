@@ -6,7 +6,14 @@
       "name": "Pathways 8",
       "thumbUrl": "https://dl.dropboxusercontent.com/s/on75e4xm898nyc2/IMG_20201228_095501_033_resize_30.jpg?dl=0",
       "url": "https://dl.dropboxusercontent.com/s/styd3frkdsjitg8/IMG_20201228_095501_033.jpg?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#30283E",
+        "#8D505B",
+        "#E3B983",
+        "#EB745C",
+        "#55454D"
+      ]
     },
     {
       "author": "Pathways",
@@ -14,7 +21,14 @@
       "name": "Pathways 7",
       "thumbUrl": "https://dl.dropboxusercontent.com/s/22e9ry5q4ccaael/IMG_20201228_095506_468_resize_65.jpg?dl=0",
       "url": "https://dl.dropboxusercontent.com/s/1i2mwyt3loqm8zi/IMG_20201228_095506_468.jpg?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#EF8A8E",
+        "#432B39",
+        "#D92C64",
+        "#E96969",
+        "#854465"
+      ]
     },
     {
       "author": "Pathways",
@@ -22,7 +36,14 @@
       "name": "Pathways 6",
       "thumbUrl": "https://dl.dropboxusercontent.com/s/3h52799gy813rlf/IMG_20201228_095504_050_resize_27.jpg?dl=0",
       "url": "https://dl.dropboxusercontent.com/s/h1qrlwgj5rc7syp/IMG_20201228_095504_050.jpg?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#010101",
+        "#E73A1D",
+        "#E75B44",
+        "#ECECEC",
+        "#CFCFCF"
+      ]
     },
     {
       "author": "Pathways",
@@ -30,7 +51,14 @@
       "name": "Pathways 5",
       "thumbUrl": "https://dl.dropboxusercontent.com/s/gb289kastxyyjra/IMG_20201228_095502_563_resize_89.jpg?dl=0",
       "url": "https://dl.dropboxusercontent.com/s/7qn7qpud8zhx50b/IMG_20201228_095502_563.jpg?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#CAEE6A",
+        "#242321",
+        "#B0E603",
+        "#97C712",
+        "#548B18"
+      ]
     },
     {
       "author": "Pathways",
@@ -38,7 +66,14 @@
       "name": "Pathways 4",
       "thumbUrl": "https://dl.dropboxusercontent.com/s/mdiojgji0epui90/IMG_20201228_095459_433_resize_71.jpg?dl=0",
       "url": "https://dl.dropboxusercontent.com/s/jy3gkd9d0vy7a9u/IMG_20201228_095459_433.jpg?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#A8B0CE",
+        "#394475",
+        "#5A6792",
+        "#FA706D",
+        "#7783A6"
+      ]
     },
     {
       "author": "Pathways",
@@ -46,7 +81,13 @@
       "name": "Pathways 3",
       "thumbUrl": "https://dl.dropboxusercontent.com/s/12a34ziauo8ybla/IMG_20201228_095508_897_resize_6.jpg?dl=0",
       "url": "https://dl.dropboxusercontent.com/s/77n282tmewu6ksc/IMG_20201228_095508_897.jpg?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#FECED6",
+        "#FF96A6",
+        "#D16B74",
+        "#BA474E"
+      ]
     },
     {
       "author": "Pathways",
@@ -54,7 +95,14 @@
       "name": "Pathways 2",
       "thumbUrl": "https://dl.dropboxusercontent.com/s/1vw8a24dyu5twgq/IMG_20201228_095509_960_resize_38.jpg?dl=0",
       "url": "https://dl.dropboxusercontent.com/s/hbyjtr3drh3mitr/IMG_20201228_095509_960.jpg?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#C7A37F",
+        "#F7D6A9",
+        "#9B99AE",
+        "#263C52",
+        "#4E7268"
+      ]
     },
     {
       "author": "Pathways",
@@ -62,7 +110,13 @@
       "name": "Pathways 1",
       "thumbUrl": "https://dl.dropboxusercontent.com/s/gupg9c30u2my5ff/IMG_20201228_095513_445_resize_87.jpg?dl=0",
       "url": "https://dl.dropboxusercontent.com/s/nlijs2ccuj95fc6/IMG_20201228_095513_445.jpg?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#EB7A38",
+        "#B0531C",
+        "#753408",
+        "#FAA417"
+      ]
     }
   ]
 }
