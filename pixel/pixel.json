@@ -6,7 +6,14 @@
       "name": "Flowers as Pixel 6",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/pixel/flow_light_thumbnail_thumb.png",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/pixel/flow_light.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#BDBCC5",
+        "#747384",
+        "#59596C",
+        "#9B9AA4",
+        "#535533"
+      ]
     },
     {
       "author": "Pashapuma",
@@ -14,7 +21,14 @@
       "name": "Flowers as Pixel 6 Dark",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/pixel/flow_dark_thumbnail_thumb.png",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/pixel/flow_dark.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#242423",
+        "#6E6C86",
+        "#494956",
+        "#52522A",
+        "#908B96"
+      ]
     },
     {
       "author": "Pashapuma",
@@ -22,7 +36,14 @@
       "name": "Pistachio as Pixel 6",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/pixel/pistachios_light_thumbnail_thumb.png",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/pixel/pistachios_light.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#B6C5AC",
+        "#78905A",
+        "#FBFAED",
+        "#B2AB6E",
+        "#E2DEAD"
+      ]
     },
     {
       "author": "Pashapuma",
@@ -30,7 +51,12 @@
       "name": "Pistachio as Pixel 6 Dark",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/pixel/pistachios_dark_thumbnail_thumb.png",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/pixel/pistachios_dark.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#242424",
+        "#72716D",
+        "#474939"
+      ]
     },
     {
       "author": "Pashapuma",
@@ -38,7 +64,14 @@
       "name": "Flowers Pixel 6 Pro",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/pixel/flowers_pixel6_1_thumbnail_thumb.png",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/pixel/flowers_pixel6_1.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#D18377",
+        "#B5504D",
+        "#A92F30",
+        "#B55313",
+        "#970615"
+      ]
     },
     {
       "author": "Pashapuma",
@@ -46,7 +79,14 @@
       "name": "Flowers Pixel 6 Pro Dark",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/pixel/flowers_pixel6_2_thumbnail_thumb.png",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/pixel/flowers_pixel6_2.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#40140A",
+        "#A95051",
+        "#91112E",
+        "#6C2E34",
+        "#A94B10"
+      ]
     },
     {
       "author": "Pashapuma",
@@ -54,7 +94,13 @@
       "name": "Flowers Pixel 6 Pro 2",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/pixel/flowers_pixel6_3_thumbnail_thumb.png",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/pixel/flowers_pixel6_3.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#72565A",
+        "#493235",
+        "#2E1A1B",
+        "#A37A62"
+      ]
     },
     {
       "author": "Pashapuma",
@@ -62,7 +108,12 @@
       "name": "Flowers Pixel 6 Pro 2 Dark",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/pixel/flowers_pixel6_4_thumbnail_thumb.png",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/pixel/flowers_pixel6_4.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#332729",
+        "#524635",
+        "#796151"
+      ]
     },
     {
       "author": "Pashapuma",
@@ -70,7 +121,14 @@
       "name": "Flowers Pixel 6 Pro 3",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/pixel/flowers_pixel6_5_thumbnail_thumb.png",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/pixel/flowers_pixel6_5.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#4D3A3A",
+        "#704D49",
+        "#B1716C",
+        "#8C8C54",
+        "#E78B8A"
+      ]
     },
     {
       "author": "Pashapuma",
@@ -78,7 +136,13 @@
       "name": "Flowers Pixel 6 Pro 3 Dark",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/pixel/flowers_pixel6_6_thumbnail_thumb.png",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/pixel/flowers_pixel6_6.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#311818",
+        "#4E322D",
+        "#6C4A45",
+        "#68501A"
+      ]
     },
     {
       "author": "Pashapuma",
@@ -86,7 +150,14 @@
       "name": "Flowers Pixel 6 Pro 4",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/pixel/flowers_pixel6_7_thumbnail_thumb.png",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/pixel/flowers_pixel6_7.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#E9E6ED",
+        "#CDC9CC",
+        "#9AAAAE",
+        "#97907C",
+        "#C9A999"
+      ]
     },
     {
       "author": "Pashapuma",
@@ -94,7 +165,12 @@
       "name": "Flowers Pixel 6 Pro 4 Dark",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/pixel/flowers_pixel6_8_thumbnail_thumb.png",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/pixel/flowers_pixel6_8.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#241D2B",
+        "#707173",
+        "#505053"
+      ]
     },
     {
       "author": "Pashapuma",
@@ -102,7 +178,14 @@
       "name": "Flowers Pixel 6 Pro 5",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/pixel/flowers_pixel6_9_thumbnail_thumb.png",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/pixel/flowers_pixel6_9.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#D3EABC",
+        "#8A994E",
+        "#B5C893",
+        "#A6B172",
+        "#687A11"
+      ]
     },
     {
       "author": "Pashapuma",
@@ -110,7 +193,12 @@
       "name": "Flowers Pixel 6 Pro 5 Dark",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/pixel/flowers_pixel6_10_thumbnail_thumb.png",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/pixel/flowers_pixel6_10.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#2C3E28",
+        "#4C6733",
+        "#1A4301"
+      ]
     },
     {
       "author": "Pashapuma",
@@ -118,7 +206,14 @@
       "name": "Flowers Pixel 6 Pro 6",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/pixel/flowers_pixel6_11_thumbnail_thumb.png",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/pixel/flowers_pixel6_11.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#FACD97",
+        "#F2B46F",
+        "#E89A4A",
+        "#C77D27",
+        "#9D6F0D"
+      ]
     },
     {
       "author": "Pashapuma",
@@ -126,7 +221,15 @@
       "name": "Flowers Pixel 6 Pro 6 Dark",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/pixel/flowers_pixel6_12_thumbnail_thumb.png",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/pixel/flowers_pixel6_12.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#000000",
+        "#CE8E4D",
+        "#B17431",
+        "#724C28",
+        "#503316"
+      ],
+      "amoled": true
     },
     {
       "author": "Pashapuma",
@@ -134,7 +237,14 @@
       "name": "Pixel 5a Black",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/pixel/googlep5a_thumbnail_thumb.png",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/pixel/googlep5a.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#000000",
+        "#0287F9",
+        "#02AA4C",
+        "#FFC911",
+        "#FE4331"
+      ]
     },
     {
       "author": "Pashapuma",
@@ -142,7 +252,14 @@
       "name": "Pixel 5a Grey",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/pixel/googlep5a_2_thumbnail_thumb.png",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/pixel/googlep5a_2.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#414141",
+        "#84ACFE",
+        "#37AC6C",
+        "#F6CE4E",
+        "#EB665A"
+      ]
     },
     {
       "author": "Pashapuma",
@@ -150,7 +267,14 @@
       "name": "Pixel 5a White",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/pixel/googlep5a_3_thumbnail_thumb.png",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/pixel/googlep5a_3.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#FEFEFE",
+        "#92B9ED",
+        "#51A970",
+        "#EFC674",
+        "#DA6F71"
+      ]
     },
     {
       "author": "Pashapuma",
@@ -158,7 +282,14 @@
       "name": "Pixel 6 1",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/pixel/pixel6_1_thumbnail_thumb.png",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/pixel/pixel6_1.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#F4BC93",
+        "#839587",
+        "#ECDFD6",
+        "#785E93",
+        "#E0805F"
+      ]
     },
     {
       "author": "Pashapuma",
@@ -166,7 +297,14 @@
       "name": "Pixel 6 2",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/pixel/pixel6_2_thumbnail_thumb.png",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/pixel/pixel6_2.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#3A5938",
+        "#778DC4",
+        "#CAC5B2",
+        "#7FB2E6",
+        "#26252B"
+      ]
     },
     {
       "author": "Pashapuma",
@@ -174,7 +312,14 @@
       "name": "pixel 5 balance 2",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/pixel/pix5_new_balance_thumbnail_thumb.png",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/pixel/pix5_new_balance.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#41424F",
+        "#5A5E6B",
+        "#9597A9",
+        "#757787",
+        "#B6C9D1"
+      ]
     },
     {
       "author": "Pashapuma",
@@ -182,7 +327,14 @@
       "name": "pixel 5 balance",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/pixel/pix5_new_thumbnail_thumb.png",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/pixel/pix5_new.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#263B83",
+        "#3855AB",
+        "#4D70D0",
+        "#71708C",
+        "#6E94EE"
+      ]
     },
     {
       "author": "Pashapuma",
@@ -190,7 +342,12 @@
       "name": "pixel 5 pulley green",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/pixel/pulley_green_thumbnail_thumb.png",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/pixel/pulley_green.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#7F938C",
+        "#9BABA1",
+        "#C4CABD"
+      ]
     },
     {
       "author": "Pashapuma",
@@ -198,7 +355,13 @@
       "name": "pixel 5 pulley red",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/pixel/pulley_red_thumbnail_thumb.png",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/pixel/pulley_red.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#D8564E",
+        "#DC7171",
+        "#E9A9B3",
+        "#D88895"
+      ]
     },
     {
       "author": "Pashapuma",
@@ -206,7 +369,12 @@
       "name": "pixel 5 pulley round",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/pixel/pulley_roud_v1_thumbnail_thumb.png",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/pixel/pulley_roud_v1.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#5B83BE",
+        "#8AABCF",
+        "#B3D0E3"
+      ]
     },
     {
       "author": "Pashapuma",
@@ -214,7 +382,14 @@
       "name": "pixel 5 pulley round 2",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/pixel/pulley_roud_v2_thumbnail_thumb.png",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/pixel/pulley_roud_v2.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#161616",
+        "#758996",
+        "#596872",
+        "#3A444B",
+        "#B4D1E4"
+      ]
     },
     {
       "author": "Pashapuma",
@@ -222,7 +397,15 @@
       "name": "pixel 5 pulley round 3",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/pixel/pulley_roud_v3_thumbnail_thumb.png",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/pixel/pulley_roud_v3.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#000000",
+        "#717491",
+        "#53566C",
+        "#363847",
+        "#B4B9E4"
+      ],
+      "amoled": true
     },
     {
       "author": "Pashapuma",
@@ -230,7 +413,12 @@
       "name": "pixel 5 pulley",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/pixel/pulley_v1_thumbnail_thumb.png",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/pixel/pulley_v1.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#5B83BE",
+        "#87A9CE",
+        "#B3D0E2"
+      ]
     },
     {
       "author": "Pashapuma",
@@ -238,7 +426,12 @@
       "name": "pixel 5 pulley 2",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/pixel/pulley_v2_thumbnail_thumb.png",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/pixel/pulley_v2.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#181818",
+        "#494949",
+        "#6D6D6D"
+      ]
     },
     {
       "author": "Pashapuma",
@@ -246,7 +439,15 @@
       "name": "pixel 5 pulley 3",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/pixel/pulley_v3_thumbnail_thumb.png",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/pixel/pulley_v3.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#000001",
+        "#29394B",
+        "#121B25",
+        "#537295",
+        "#F8C18E"
+      ],
+      "amoled": true
     },
     {
       "author": "Pashapuma",
@@ -254,7 +455,14 @@
       "name": "pixel 5 light 20:9",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/pixel/p5new20_9_light_thumbnail_thumb.png",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/pixel/p5new20_9_light.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#F9F9F9",
+        "#FD867A",
+        "#5DBA76",
+        "#5D95E1",
+        "#FFD854"
+      ]
     },
     {
       "author": "Pashapuma",
@@ -262,7 +470,14 @@
       "name": "pixel 5 light 18:9",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/pixel/p5new_light_thumbnail_thumb.png",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/pixel/p5new_light.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#F9F9F9",
+        "#FE7B6E",
+        "#74C489",
+        "#5D94E1",
+        "#FED547"
+      ]
     },
     {
       "author": "Pashapuma",
@@ -270,7 +485,14 @@
       "name": "pixel 5 grey 20:9",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/pixel/p5new20_9_grey_thumbnail_thumb.png",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/pixel/p5new20_9_grey.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#FD867A",
+        "#5EB977",
+        "#414141",
+        "#FED855",
+        "#5E95E1"
+      ]
     },
     {
       "author": "Pashapuma",
@@ -278,7 +500,14 @@
       "name": "pixel 5 grey 18:9",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/pixel/p5new_grey_thumbnail_thumb.png",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/pixel/p5new_grey.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#FD7B6E",
+        "#414141",
+        "#75C48A",
+        "#5E95E1",
+        "#FED446"
+      ]
     },
     {
       "author": "Pashapuma",
@@ -286,7 +515,14 @@
       "name": "pixel 5 20:9",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/pixel/p5new20_9_thumbnail_thumb.png",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/pixel/p5new20_9.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#0A0C14",
+        "#FD4A39",
+        "#42AE5F",
+        "#4788F4",
+        "#FFC501"
+      ]
     },
     {
       "author": "Pashapuma",
@@ -294,7 +530,14 @@
       "name": "pixel 5 18:9",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/pixel/p5new_thumbnail_thumb.png",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/pixel/p5new.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#0A0D14",
+        "#FD4A39",
+        "#4788F4",
+        "#42AE5F",
+        "#FFC501"
+      ]
     },
     {
       "author": "Pashapuma",
@@ -302,7 +545,14 @@
       "name": "pixel 5 18:9 1",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/pixel/p5_1_thumbnail_thumb.png",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/pixel/p5_18_9_1.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#000101",
+        "#36A851",
+        "#EC5043",
+        "#FABC05",
+        "#3E88F1"
+      ]
     },
     {
       "author": "Pashapuma",
@@ -310,7 +560,14 @@
       "name": "pixel 5 18:9 2",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/pixel/p5_2_thumbnail_thumb.png",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/pixel/p5_18_9_2.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#404040",
+        "#36A851",
+        "#EC4F42",
+        "#FABC05",
+        "#3F88F1"
+      ]
     },
     {
       "author": "Pashapuma",
@@ -318,7 +575,14 @@
       "name": "pixel 5 18:9 3",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/pixel/p5_3_thumbnail_thumb.png",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/pixel/p5_18_9_3.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#FAFAFA",
+        "#7CBB8C",
+        "#F2D06B",
+        "#E08B83",
+        "#83AAE4"
+      ]
     },
     {
       "author": "Pashapuma",
@@ -326,7 +590,14 @@
       "name": "pixel 5 1",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/pixel/p5_1_thumbnail_thumb_1.png",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/pixel/p5_1.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#000101",
+        "#36A851",
+        "#EC5043",
+        "#FABC05",
+        "#3E88F1"
+      ]
     },
     {
       "author": "Pashapuma",
@@ -334,7 +605,14 @@
       "name": "pixel 5 2",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/pixel/p5_2_thumbnail_thumb_1.png",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/pixel/p5_2.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#404040",
+        "#36A851",
+        "#EC4F42",
+        "#FABC05",
+        "#3F88F1"
+      ]
     },
     {
       "author": "Pashapuma",
@@ -342,7 +620,14 @@
       "name": "pixel 5 3",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/pixel/p5_3_thumbnail_thumb_1.png",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/pixel/p5_3.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#FAFAFA",
+        "#7CBB8C",
+        "#F2D06B",
+        "#E08B83",
+        "#83AAE4"
+      ]
     },
     {
       "author": "Pashapuma",
@@ -350,7 +635,14 @@
       "name": "pixel 4a new 1",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/pixel/pixel4a_bubbles_1_thumbnail_thumb.png",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/pixel/pixel4a_bubbles_1.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#FD4A22",
+        "#333532",
+        "#0080FF",
+        "#15A75C",
+        "#FFC0AE"
+      ]
     },
     {
       "author": "Pashapuma",
@@ -358,7 +650,14 @@
       "name": "pixel 4a new 2",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/pixel/pixel4a_bubbles_2_thumbnail_thumb.png",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/pixel/pixel4a_bubbles_2.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#E04624",
+        "#000000",
+        "#0573E0",
+        "#199556",
+        "#E6B1A0"
+      ]
     },
     {
       "author": "Pashapuma",
@@ -366,7 +665,14 @@
       "name": "pixel 4a new 3",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/pixel/pixel4a_bubbles_3_thumbnail_thumb.png",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/pixel/pixel4a_bubbles_3.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#E58784",
+        "#CCCACD",
+        "#8CB6F6",
+        "#94D493",
+        "#EDBAB4"
+      ]
     },
     {
       "author": "Pashapuma",
@@ -374,7 +680,12 @@
       "name": "pixel 4a new 4",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/pixel/pixel4a_bubbles_4_thumbnail_thumb.png",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/pixel/pixel4a_bubbles_4.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#FAD2CF",
+        "#F9F6F6",
+        "#CEEAD6"
+      ]
     },
     {
       "author": "Pashapuma",
@@ -382,7 +693,14 @@
       "name": "pixel 4a new 5",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/pixel/pixel4a_bubbles_5_thumbnail_thumb.png",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/pixel/pixel4a_bubbles_5.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#300F07",
+        "#020202",
+        "#011830",
+        "#D44322",
+        "#046CD3"
+      ]
     },
     {
       "author": "Pashapuma",
@@ -390,7 +708,14 @@
       "name": "pixel 4a new 6",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/pixel/pixel4a_bubbles_6_thumbnail_thumb.png",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/pixel/pixel4a_bubbles_6.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#423730",
+        "#11302F",
+        "#F44823",
+        "#71382F",
+        "#067AF3"
+      ]
     },
     {
       "author": "Pashapuma",
@@ -398,7 +723,14 @@
       "name": "pixel 4a new 7",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/pixel/pixel4a_bubbles_7_thumbnail_thumb.png",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/pixel/pixel4a_bubbles_7.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#D0BCBE",
+        "#E38D8A",
+        "#90B7F4",
+        "#96D495",
+        "#F2D898"
+      ]
     },
     {
       "author": "Pashapuma",
@@ -406,7 +738,12 @@
       "name": "pixel 4a new 8",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/pixel/pixel4a_bubbles_8_thumbnail_thumb.png",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/pixel/pixel4a_bubbles_8.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#F8F5F4",
+        "#FAD6D4",
+        "#D1EBD8"
+      ]
     },
     {
       "author": "Pashapuma",
@@ -414,7 +751,14 @@
       "name": "pixel 4a new 9",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/pixel/pixel4a_bubbles_9_thumbnail_thumb.png",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/pixel/pixel4a_bubbles_9.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#E9684B",
+        "#333532",
+        "#8AB4F8",
+        "#34A96D",
+        "#F8C3B4"
+      ]
     },
     {
       "author": "Pashapuma",
@@ -422,7 +766,14 @@
       "name": "pixel 4a new 10",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/pixel/pixel4a_bubbles_10_thumbnail_thumb.png",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/pixel/pixel4a_bubbles_10.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#524945",
+        "#D67262",
+        "#8E574F",
+        "#5BB374",
+        "#88B1F4"
+      ]
     },
     {
       "author": "Pashapuma",
@@ -430,7 +781,14 @@
       "name": "pixel 1",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/pixel/wall_pixmaterial_thumbnail_thumb.png",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/pixel/wall_pixmaterial.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#CCCEAF",
+        "#FAE3C3",
+        "#E8B095",
+        "#A6ADB3",
+        "#CF6954"
+      ]
     },
     {
       "author": "Pashapuma",
@@ -438,7 +796,14 @@
       "name": "pixel 2",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/pixel/wall_pixmaterial_dark_thumbnail_thumb.png",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/pixel/wall_pixmaterial_dark.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#465552",
+        "#303640",
+        "#8F564F",
+        "#694342",
+        "#66836D"
+      ]
     },
     {
       "author": "Pashapuma",
@@ -446,7 +811,14 @@
       "name": "pixel 3",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/pixel/wall_pixmaterial_2_thumbnail_thumb.png",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/pixel/wall_pixmaterial_2.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#F4E5CD",
+        "#9EA89C",
+        "#E4BC9D",
+        "#B6C5BC",
+        "#C9774A"
+      ]
     },
     {
       "author": "Pashapuma",
@@ -454,7 +826,14 @@
       "name": "pixel 4",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/pixel/wall_pixmaterial_2_dark_thumbnail_thumb.png",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/pixel/wall_pixmaterial_2_dark.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#2E3A44",
+        "#7990AE",
+        "#8B4545",
+        "#667891",
+        "#4B5769"
+      ]
     },
     {
       "author": "Pashapuma",
@@ -462,7 +841,14 @@
       "name": "pixel 5",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/pixel/pix_material_r3_light_thumbnail_thumb.png",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/pixel/pix_material_r3_light.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#ECE3C6",
+        "#C2C9AF",
+        "#E9C99B",
+        "#E27403",
+        "#056458"
+      ]
     },
     {
       "author": "Pashapuma",
@@ -470,7 +856,14 @@
       "name": "pixel 6",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/pixel/pix_material_r3_dark_thumbnail_thumb.png",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/pixel/pix_material_r3_dark.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#242828",
+        "#4E372C",
+        "#2C524E",
+        "#B0673D",
+        "#E7B691"
+      ]
     },
     {
       "author": "Pashapuma",
@@ -478,7 +871,14 @@
       "name": "pixel 7",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/pixel/aspix1_thumbnail_thumb.png",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/pixel/aspix1.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#FAE3C3",
+        "#D5D3B3",
+        "#8BB193",
+        "#B1B3B0",
+        "#E4927A"
+      ]
     },
     {
       "author": "Pashapuma",
@@ -486,7 +886,14 @@
       "name": "pixel 8",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/pixel/aspix2_thumbnail_thumb.png",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/pixel/aspix2.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#D4D2B2",
+        "#FAE3C3",
+        "#B1B6B0",
+        "#DB8C73",
+        "#788DA9"
+      ]
     },
     {
       "author": "Pashapuma",
@@ -494,7 +901,14 @@
       "name": "pixel 9",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/pixel/aspix3_thumbnail_thumb.png",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/pixel/aspix3.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#47494B",
+        "#67846D",
+        "#8E564F",
+        "#5B72A4",
+        "#465574"
+      ]
     },
     {
       "author": "Pashapuma",
@@ -502,7 +916,12 @@
       "name": "pixel 10",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/pixel/aspix4_thumbnail_thumb.png",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/pixel/aspix4.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#484A4B",
+        "#4F6287",
+        "#83524D"
+      ]
     },
     {
       "author": "Pashapuma",
@@ -510,7 +929,10 @@
       "name": "pixel 4a",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/pixel/pixel4a_1_thumbnail_thumb.png",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/pixel/pixel4a_1.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#C4BFEC"
+      ]
     },
     {
       "author": "Pashapuma",
@@ -518,7 +940,11 @@
       "name": "pixel 4a 2",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/pixel/pixel4a_2_thumbnail_thumb.png",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/pixel/pixel4a_2.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#DCDCDC",
+        "#A4BBE4"
+      ]
     },
     {
       "author": "Pashapuma",
@@ -526,7 +952,13 @@
       "name": "pixel 4a 3",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/pixel/pixel4a_3_thumbnail_thumb.png",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/pixel/pixel4a_3.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#242424",
+        "#4E4D56",
+        "#9492A7",
+        "#666471"
+      ]
     },
     {
       "author": "Pashapuma",
@@ -534,7 +966,14 @@
       "name": "pixel 4a 4",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/pixel/pixel4a_4_thumbnail_thumb.png",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/pixel/pixel4a_4.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#010101",
+        "#2F2E35",
+        "#676674",
+        "#464550"
+      ],
+      "amoled": true
     },
     {
       "author": "Pashapuma",
@@ -542,7 +981,10 @@
       "name": "pixel 4a 5",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/pixel/pixel4a_5_thumbnail_thumb.png",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/pixel/pixel4a_5.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#DADADC"
+      ]
     },
     {
       "author": "Pashapuma",
@@ -550,7 +992,10 @@
       "name": "pixel 4a 6",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/pixel/pixel4a_6_thumbnail_thumb.png",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/pixel/pixel4a_6.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#C4BFEC"
+      ]
     },
     {
       "author": "Pashapuma",
@@ -558,7 +1003,11 @@
       "name": "pixel 4a 7",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/pixel/pixel4a_7_thumbnail_thumb.png",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/pixel/pixel4a_7.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#242424",
+        "#494656"
+      ]
     },
     {
       "author": "Pashapuma",
@@ -566,7 +1015,14 @@
       "name": "pixel 4a bubbles",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/pixel/pixel4a_prew_1_thumbnail_thumb.png",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/pixel/pixel4a_prew_1.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#EEC6BE",
+        "#FC342C",
+        "#323532",
+        "#4B8DF1",
+        "#66C164"
+      ]
     },
     {
       "author": "Pashapuma",
@@ -574,7 +1030,14 @@
       "name": "pixel 4a bubbles 2",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/pixel/pixel4a_prew_2_thumbnail_thumb.png",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/pixel/pixel4a_prew_2.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#CCCACD",
+        "#E58784",
+        "#8CB6F6",
+        "#94D493",
+        "#F2D892"
+      ]
     },
     {
       "author": "Pashapuma",
@@ -582,7 +1045,14 @@
       "name": "pixel 4a bubbles 3",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/pixel/pixel4a_outline_thumbnail_thumb.png",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/pixel/pixel4a_outline.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#333532",
+        "#F7312A",
+        "#082C2E",
+        "#D5AFA8",
+        "#498DF2"
+      ]
     },
     {
       "author": "Pashapuma",
@@ -590,7 +1060,14 @@
       "name": "pixel 4a bubbles 4",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/pixel/pixel4a_outline_amoled_thumbnail_thumb.png",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/pixel/pixel4a_outline_amoled.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#0C0303",
+        "#2E272B",
+        "#F83029",
+        "#F0B832",
+        "#498DF2"
+      ]
     },
     {
       "author": "Pashapuma",
@@ -598,7 +1075,14 @@
       "name": "pixel 4a bubbles 5",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/pixel/pixel4a_outline_light_thumbnail_thumb.png",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/pixel/pixel4a_outline_light.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#CBC6C9",
+        "#E9D098",
+        "#D57974",
+        "#70A2ED",
+        "#9BC69B"
+      ]
     }
   ]
 }
