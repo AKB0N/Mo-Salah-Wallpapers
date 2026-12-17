@@ -6,7 +6,14 @@
       "name": "iPhone 13 pro max",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/ios/9-small_thumb.png",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/ios/9_1.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#03706D",
+        "#01142B",
+        "#013449",
+        "#11AE8C",
+        "#0891AE"
+      ]
     },
     {
       "author": "Apple",
@@ -14,7 +21,14 @@
       "name": "iPhone 13 pro max",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/ios/8-small_thumb.png",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/ios/8_1.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#0C154F",
+        "#0E2C8F",
+        "#0E50CD",
+        "#3054AE",
+        "#2873EF"
+      ]
     },
     {
       "author": "Apple",
@@ -22,7 +36,14 @@
       "name": "iPhone 13 pro max",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/ios/7-small_thumb.png",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/ios/7_1.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#2C032F",
+        "#52116D",
+        "#71051B",
+        "#8C28B0",
+        "#B035D2"
+      ]
     },
     {
       "author": "Apple",
@@ -30,7 +51,14 @@
       "name": "iPhone 13 pro max",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/ios/6-small_thumb.png",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/ios/6.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#6C3104",
+        "#8E4E05",
+        "#AF8E09",
+        "#CAB00A",
+        "#F0E931"
+      ]
     },
     {
       "author": "Apple",
@@ -38,7 +66,14 @@
       "name": "iPhone 13 pro max",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/ios/5-small_thumb.png",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/ios/5_1.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#015192",
+        "#00356B",
+        "#00B0CA",
+        "#001049",
+        "#008BB5"
+      ]
     },
     {
       "author": "Apple",
@@ -46,7 +81,14 @@
       "name": "iPhone 13 pro max",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/ios/4-small_thumb.png",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/ios/4_1.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#172A35",
+        "#91186D",
+        "#303A6F",
+        "#0C0C11",
+        "#4C1B58"
+      ]
     },
     {
       "author": "Apple",
@@ -54,7 +96,14 @@
       "name": "iPhone 13 pro max",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/ios/3-small_thumb.png",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/ios/3_1.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#F1B1CF",
+        "#F892B1",
+        "#D3728F",
+        "#D0338F",
+        "#92016B"
+      ]
     },
     {
       "author": "Apple",
@@ -62,7 +111,14 @@
       "name": "iPhone 13 pro max",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/ios/2-small_thumb.png",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/ios/2_1.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#6DD2F1",
+        "#90D8CF",
+        "#0190CF",
+        "#34C6EE",
+        "#06B6E7"
+      ]
     },
     {
       "author": "Apple",
@@ -70,7 +126,14 @@
       "name": "iPhone 13 pro max",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/ios/1-small_thumb.png",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/ios/1_1.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#6E010E",
+        "#D62E8A",
+        "#F06E92",
+        "#8F0F31",
+        "#B20B4F"
+      ]
     },
     {
       "author": "Apple",
@@ -78,7 +141,14 @@
       "name": "iOS 14",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/ios/1_resize_45_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/ios/1_2.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#CD4E45",
+        "#DC904C",
+        "#8F58A7",
+        "#4E5796",
+        "#ADB5C7"
+      ]
     },
     {
       "author": "Apple",
@@ -86,7 +156,14 @@
       "name": "iOS 14",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/ios/2_resize_52_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/ios/2_2.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#0D0D14",
+        "#2D3052",
+        "#4A4E70",
+        "#6C718E",
+        "#8D92AB"
+      ]
     },
     {
       "author": "Apple",
@@ -94,7 +171,14 @@
       "name": "iOS 14",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/ios/3_resize_59_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/ios/3_2.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#090F2C",
+        "#132E6F",
+        "#71A528",
+        "#265191",
+        "#58C533"
+      ]
     },
     {
       "author": "Apple",
@@ -102,7 +186,14 @@
       "name": "iOS 14",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/ios/4_resize_58_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/ios/4_2.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#37394E",
+        "#B2B6C6",
+        "#525568",
+        "#9296AB",
+        "#73768A"
+      ]
     },
     {
       "author": "Apple",
@@ -110,7 +201,14 @@
       "name": "iOS 14",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/ios/5_resize_10_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/ios/5_2.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#150607",
+        "#4F0B0F",
+        "#692B6F",
+        "#554D93",
+        "#4B6FAB"
+      ]
     },
     {
       "author": "Apple",
@@ -118,7 +216,14 @@
       "name": "iOS 14",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/ios/6_resize_36_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/ios/6_1.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#5850B9",
+        "#93B52D",
+        "#ADB4C9",
+        "#2B7117",
+        "#9096AC"
+      ]
     },
     {
       "author": "Apple",
@@ -126,7 +231,14 @@
       "name": "iPad Pro 2020",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/ios/ipad_pro_202042421010100_resize_45_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/ios/ipad_pro_202042421010100.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#0E96EA",
+        "#141771",
+        "#71AEEC",
+        "#9212C9",
+        "#720BAE"
+      ]
     },
     {
       "author": "Apple",
@@ -134,7 +246,14 @@
       "name": "iPad Pro 2020",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/ios/ipad_pro_202042461010100_resize_26_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/ios/ipad_pro_202042461010100.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#080C2E",
+        "#09AEF2",
+        "#4B0372",
+        "#0E3070",
+        "#0D70CD"
+      ]
     },
     {
       "author": "Apple",
@@ -142,7 +261,14 @@
       "name": "iPad Pro 2020",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/ios/ipad_pro_202042441010100_resize_24_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/ios/ipad_pro_202042441010100.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#4F0231",
+        "#F77109",
+        "#0F0212",
+        "#302E70",
+        "#70024B"
+      ]
     },
     {
       "author": "Apple",
@@ -150,7 +276,14 @@
       "name": "iPad Pro 2020",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/ios/ipad_pro_202042431010100_resize_32_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/ios/ipad_pro_202042431010100.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#FFB102",
+        "#B40036",
+        "#2D0C2F",
+        "#FC318D",
+        "#F57104"
+      ]
     },
     {
       "author": "Apple",
@@ -158,7 +291,14 @@
       "name": "iPad Pro 2020",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/ios/ipad_pro_202042451010100_resize_59_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/ios/ipad_pro_202042451010100.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#0DAFF6",
+        "#100A52",
+        "#8B05B4",
+        "#0E2E8F",
+        "#0970D1"
+      ]
     },
     {
       "author": "Apple",
@@ -166,7 +306,14 @@
       "name": "iPhone 11,11Pro",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/ios/apple_iphone_xs16601010100_resize_29_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/ios/apple_iphone_xs16601010100.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#010101",
+        "#8F6E71",
+        "#B06A35",
+        "#B092AE",
+        "#CEB1CC"
+      ]
     },
     {
       "author": "Apple",
@@ -174,7 +321,14 @@
       "name": "iPhone 11,11 Pro",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/ios/apple_iphone_xs16591010100_resize_93_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/ios/apple_iphone_xs16591010100.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#010101",
+        "#502A4F",
+        "#9092AE",
+        "#B58F53",
+        "#724E50"
+      ]
     },
     {
       "author": "Apple",
@@ -182,7 +336,14 @@
       "name": "iPhone 11,11Pro",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/ios/iphone_xs20051010100_resize_4_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/ios/iphone_xs20051010100.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#040303",
+        "#312C12",
+        "#506F4D",
+        "#4E522E",
+        "#6C8F52"
+      ]
     },
     {
       "author": "Apple",
@@ -190,7 +351,14 @@
       "name": "iPhone XR",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/ios/apple_iphone_xr16561010100_resize_8_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/ios/apple_iphone_xr16561010100.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#1A1926",
+        "#352E48",
+        "#554E6B",
+        "#73708D",
+        "#938BAA"
+      ]
     },
     {
       "author": "Apple",
@@ -198,7 +366,14 @@
       "name": "iPhone XR",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/ios/apple_iphone_xr16571010100_resize_47_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/ios/apple_iphone_xr16571010100.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#16376D",
+        "#284F8C",
+        "#2A6AAF",
+        "#4C2C58",
+        "#0B1631"
+      ]
     },
     {
       "author": "Apple",
@@ -206,7 +381,14 @@
       "name": "iPhone XR",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/ios/apple_iphone_xr16581010100_resize_33_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/ios/apple_iphone_xr16581010100.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#8F010E",
+        "#D10D29",
+        "#520218",
+        "#D02E4A",
+        "#F14C52"
+      ]
     },
     {
       "author": "Apple",
@@ -214,7 +396,14 @@
       "name": "iPhone XR",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/ios/apple_iphone_xr16531010100_resize_57_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/ios/apple_iphone_xr16531010100.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#FBB304",
+        "#F6B32E",
+        "#D18E70",
+        "#D88C09",
+        "#ED93CD"
+      ]
     },
     {
       "author": "Apple",
@@ -222,7 +411,14 @@
       "name": "iPhone XR",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/ios/apple_iphone_xr16541010100_resize_22_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/ios/apple_iphone_xr16541010100.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#697495",
+        "#ADACB8",
+        "#CAC8D2",
+        "#515771",
+        "#32334D"
+      ]
     },
     {
       "author": "Apple",
@@ -230,7 +426,14 @@
       "name": "iPhone XR",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/ios/apple_iphone_xr16551010100_resize_37_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/ios/apple_iphone_xr16551010100.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#B12A11",
+        "#D34A2F",
+        "#E96E4F",
+        "#F6916D",
+        "#6F0D09"
+      ]
     },
     {
       "author": "Apple",
@@ -238,7 +441,14 @@
       "name": "iPhone 10",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/ios/iphone_x4621010100_resize_21_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/ios/iphone_x4621010100.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#F8F0ED",
+        "#F9088C",
+        "#0652B0",
+        "#D1D9E9",
+        "#FA3173"
+      ]
     },
     {
       "author": "Apple",
@@ -246,7 +456,14 @@
       "name": "iPhone 10",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/ios/iphone_x4631010100_resize_99_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/ios/iphone_x4631010100.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#EBE8EA",
+        "#054DA8",
+        "#F16732",
+        "#2CCBAD",
+        "#D0CFD2"
+      ]
     },
     {
       "author": "Apple",
@@ -254,7 +471,14 @@
       "name": "iPhone 10",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/ios/iphone_102971010100_resize_69_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/ios/iphone_102971010100.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#F5D5E4",
+        "#030210",
+        "#F7B2CC",
+        "#F891AE",
+        "#F20252"
+      ]
     },
     {
       "author": "Apple",
@@ -262,7 +486,14 @@
       "name": "iPhone 10",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/ios/iphone_102961010100_resize_0_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/ios/iphone_102961010100.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#B7E6FE",
+        "#01070C",
+        "#EA2FB4",
+        "#F1D5E9",
+        "#D14CCA"
+      ]
     },
     {
       "author": "Apple",
@@ -270,7 +501,14 @@
       "name": "iPhone 10",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/ios/iphone_102821010100_resize_16_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/ios/iphone_102821010100.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#EEF1C7",
+        "#F1EE90",
+        "#FE5105",
+        "#04010E",
+        "#D00401"
+      ]
     },
     {
       "author": "Apple",
@@ -278,7 +516,14 @@
       "name": "iPhone 10",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/ios/iphone_102951010100_resize_99_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/ios/iphone_102951010100.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#8F2C72",
+        "#D8B095",
+        "#B14C77",
+        "#C87287",
+        "#6A125B"
+      ]
     },
     {
       "author": "Apple",
@@ -286,7 +531,14 @@
       "name": "iPhone 8,8Plus",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/ios/iphone_8_plus2921010100_resize_18_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/ios/iphone_8_plus2921010100.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#072D8B",
+        "#B167B6",
+        "#7153A9",
+        "#D678C3",
+        "#34429B"
+      ]
     },
     {
       "author": "Apple",
@@ -294,7 +546,14 @@
       "name": "iPhone 8,8Plus",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/ios/iphone_82911010100_resize_9_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/ios/iphone_82911010100.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#EC888C",
+        "#B36C93",
+        "#524798",
+        "#905490",
+        "#302874"
+      ]
     },
     {
       "author": "Apple",
@@ -302,7 +561,14 @@
       "name": "iPhone 8,8Plus",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/ios/iphone_82931010100_resize_50_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/ios/iphone_82931010100.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#E5D001",
+        "#D37301",
+        "#D08D30",
+        "#B07030",
+        "#6D2F0A"
+      ]
     },
     {
       "author": "Apple",
@@ -310,7 +576,14 @@
       "name": "iPhone 8,8Plus",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/ios/iphone_82831010100_resize_76_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/ios/iphone_82831010100.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#AD8DD7",
+        "#7090B2",
+        "#358C92",
+        "#896FBB",
+        "#CECAD2"
+      ]
     },
     {
       "author": "Apple",
@@ -318,7 +591,15 @@
       "name": "iPhone 7,7Plus",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/ios/iphone_77611010100_resize_89_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/ios/iphone_77611010100.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#000001",
+        "#03082D",
+        "#3371CE",
+        "#030B6D",
+        "#4C98E5"
+      ],
+      "amoled": true
     },
     {
       "author": "Apple",
@@ -326,7 +607,15 @@
       "name": "iPhone 7,7Plus",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/ios/iphone_77601010100_resize_8_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/ios/iphone_77601010100.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#010001",
+        "#CB722C",
+        "#E8B548",
+        "#2E0D05",
+        "#D0904F"
+      ],
+      "amoled": true
     },
     {
       "author": "Apple",
@@ -334,7 +623,15 @@
       "name": "iPhone 7,7Plus",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/ios/iphone_77591010100_resize_91_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/ios/iphone_77591010100.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#010001",
+        "#B5286E",
+        "#92274C",
+        "#75182E",
+        "#2B0512"
+      ],
+      "amoled": true
     },
     {
       "author": "Apple",
@@ -342,7 +639,15 @@
       "name": "iPhone 6,6Plus",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/ios/iphone_618551010100_resize_49_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/ios/iphone_618551010100.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#010101",
+        "#B5B4A9",
+        "#93928C",
+        "#70706C",
+        "#52524F"
+      ],
+      "amoled": true
     },
     {
       "author": "Apple",
@@ -350,7 +655,14 @@
       "name": "iPhone 6,6Plus",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/ios/iphone_618621010100_resize_88_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/ios/iphone_618621010100.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#CBCCD1",
+        "#AAAEB8",
+        "#888D97",
+        "#696D76",
+        "#4A4D57"
+      ]
     },
     {
       "author": "Apple",
@@ -358,7 +670,14 @@
       "name": "iPhone 6,6Plus",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/ios/iphone_618591010100_resize_96_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/ios/iphone_618591010100.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#E9EFF2",
+        "#C5D4DC",
+        "#95A7B2",
+        "#748994",
+        "#4F6A78"
+      ]
     },
     {
       "author": "Apple",
@@ -366,7 +685,15 @@
       "name": "iPhone 6,6Plus",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/ios/iphone_618571010100_resize_41_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/ios/iphone_618571010100.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#030000",
+        "#300704",
+        "#70312A",
+        "#924D32",
+        "#B26B4E"
+      ],
+      "amoled": true
     },
     {
       "author": "Apple",
@@ -374,7 +701,15 @@
       "name": "iPhone 6,6Plus",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/ios/iphone_618561010100_resize_70_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/ios/iphone_618561010100.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#030102",
+        "#2F1628",
+        "#532D48",
+        "#8A4D77",
+        "#A76897"
+      ],
+      "amoled": true
     },
     {
       "author": "Apple",
@@ -382,7 +717,14 @@
       "name": "iPhone 6,6Plus",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/ios/iphone_618521010100_resize_40_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/ios/iphone_618521010100.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#FFFFFD",
+        "#CED250",
+        "#E7E774",
+        "#B2B72B",
+        "#F4F1AE"
+      ]
     },
     {
       "author": "Apple",
@@ -390,7 +732,14 @@
       "name": "iPhone 6,6Plus",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/ios/iphone_618531010100_resize_10_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/ios/iphone_618531010100.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#FFFEFD",
+        "#FAD2CD",
+        "#F2B5AF",
+        "#D2938F",
+        "#B37470"
+      ]
     },
     {
       "author": "Apple",
@@ -398,7 +747,14 @@
       "name": "1",
       "thumbUrl": "https://akb0n.imgix.net/ios/1.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/ios/1.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#010002",
+        "#702E16",
+        "#92502F",
+        "#32182E",
+        "#50324B"
+      ]
     },
     {
       "author": "Apple",
@@ -406,7 +762,14 @@
       "name": "2",
       "thumbUrl": "https://akb0n.imgix.net/ios/2.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/ios/2.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#0070D2",
+        "#93CCCD",
+        "#6EB1CC",
+        "#A8D990",
+        "#3292C8"
+      ]
     },
     {
       "author": "Apple",
@@ -414,7 +777,14 @@
       "name": "3",
       "thumbUrl": "https://akb0n.imgix.net/ios/3.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/ios/3.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#6B8BCD",
+        "#2F8FEC",
+        "#928BBA",
+        "#D18693",
+        "#EF7C6C"
+      ]
     },
     {
       "author": "Apple",
@@ -422,7 +792,14 @@
       "name": "4",
       "thumbUrl": "https://akb0n.imgix.net/ios/4.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/ios/4.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#F95549",
+        "#2C4B7F",
+        "#D4267A",
+        "#8F3883",
+        "#F31353"
+      ]
     },
     {
       "author": "Apple",
@@ -430,7 +807,14 @@
       "name": "5",
       "thumbUrl": "https://akb0n.imgix.net/ios/5.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/ios/5.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#4F98E4",
+        "#6F3671",
+        "#D64657",
+        "#B03B68",
+        "#EFB144"
+      ]
     },
     {
       "author": "Apple",
@@ -438,7 +822,14 @@
       "name": "6",
       "thumbUrl": "https://akb0n.imgix.net/ios/6.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/ios/6.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#FF1333",
+        "#EBCECF",
+        "#FB938B",
+        "#FE6F72",
+        "#FF3154"
+      ]
     },
     {
       "author": "Apple",
@@ -446,7 +837,14 @@
       "name": "7",
       "thumbUrl": "https://akb0n.imgix.net/ios/7.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/ios/7.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#54092F",
+        "#2C0014",
+        "#4E2F6D",
+        "#D42A4D",
+        "#911430"
+      ]
     },
     {
       "author": "Apple",
@@ -454,7 +852,14 @@
       "name": "8",
       "thumbUrl": "https://akb0n.imgix.net/ios/8.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/ios/8.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#300950",
+        "#4E0B71",
+        "#342F69",
+        "#19002A",
+        "#6F0C8E"
+      ]
     },
     {
       "author": "Apple",
@@ -462,7 +867,14 @@
       "name": "9",
       "thumbUrl": "https://akb0n.imgix.net/ios/9.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/ios/9.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#F9544E",
+        "#55B0E6",
+        "#3796CF",
+        "#F60F4F",
+        "#D12579"
+      ]
     },
     {
       "author": "Apple",
@@ -470,7 +882,14 @@
       "name": "10",
       "thumbUrl": "https://akb0n.imgix.net/ios/10.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/ios/10.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#0F326C",
+        "#A6F8FB",
+        "#18528C",
+        "#1925A6",
+        "#4FB4D0"
+      ]
     },
     {
       "author": "Apple",
@@ -478,7 +897,14 @@
       "name": "11",
       "thumbUrl": "https://akb0n.imgix.net/ios/11.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/ios/11.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#031728",
+        "#2B252F",
+        "#B7C9CE",
+        "#30B5D1",
+        "#70A7B7"
+      ]
     },
     {
       "author": "Apple",
@@ -486,7 +912,14 @@
       "name": "12",
       "thumbUrl": "https://akb0n.imgix.net/ios/12.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/ios/12.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#0C0F22",
+        "#510308",
+        "#547288",
+        "#6F8FAA",
+        "#344658"
+      ]
     },
     {
       "author": "Apple",
@@ -494,7 +927,14 @@
       "name": "13",
       "thumbUrl": "https://akb0n.imgix.net/ios/13.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/ios/13.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#670B33",
+        "#231B2F",
+        "#513272",
+        "#8B121A",
+        "#6C4290"
+      ]
     },
     {
       "author": "Apple",
@@ -502,7 +942,14 @@
       "name": "14",
       "thumbUrl": "https://akb0n.imgix.net/ios/14.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/ios/14.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#D2AC56",
+        "#B6C6CA",
+        "#73A9C2",
+        "#174D67",
+        "#0A2735"
+      ]
     },
     {
       "author": "Apple",
@@ -510,7 +957,14 @@
       "name": "15",
       "thumbUrl": "https://akb0n.imgix.net/ios/15.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/ios/15.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#121111",
+        "#2D2B2F",
+        "#4E0F0D",
+        "#762A0D",
+        "#4F3E41"
+      ]
     },
     {
       "author": "Apple",
@@ -518,7 +972,14 @@
       "name": "16",
       "thumbUrl": "https://akb0n.imgix.net/ios/16.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/ios/16.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#06060F",
+        "#557188",
+        "#6F8EAB",
+        "#6E060C",
+        "#CF6D13"
+      ]
     },
     {
       "author": "Apple",
@@ -526,7 +987,14 @@
       "name": "17",
       "thumbUrl": "https://akb0n.imgix.net/ios/17.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/ios/17.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#000101",
+        "#FF4F00",
+        "#053C59",
+        "#FE1301",
+        "#6F0DFC"
+      ]
     },
     {
       "author": "Apple",
@@ -534,7 +1002,14 @@
       "name": "18",
       "thumbUrl": "https://akb0n.imgix.net/ios/18.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/ios/18.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#080407",
+        "#120F5A",
+        "#354764",
+        "#B56B2A",
+        "#B12829"
+      ]
     },
     {
       "author": "Apple",
@@ -542,7 +1017,15 @@
       "name": "19",
       "thumbUrl": "https://akb0n.imgix.net/ios/19.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/ios/19.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#000000",
+        "#132733",
+        "#909295",
+        "#586774",
+        "#2F4755"
+      ],
+      "amoled": true
     },
     {
       "author": "Apple",
@@ -550,7 +1033,14 @@
       "name": "20",
       "thumbUrl": "https://akb0n.imgix.net/ios/20.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/ios/20.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#07010C",
+        "#31062F",
+        "#373451",
+        "#AE092C",
+        "#E4CFD3"
+      ]
     },
     {
       "author": "Apple",
@@ -558,7 +1048,14 @@
       "name": "21",
       "thumbUrl": "https://akb0n.imgix.net/ios/21.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/ios/21.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#010001",
+        "#352F8E",
+        "#2C5AED",
+        "#EA358C",
+        "#0C0E31"
+      ]
     },
     {
       "author": "Apple",
@@ -566,7 +1063,14 @@
       "name": "22",
       "thumbUrl": "https://akb0n.imgix.net/ios/22.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/ios/22.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#B8B8B9",
+        "#293849",
+        "#722119",
+        "#D48C36",
+        "#8FADCE"
+      ]
     },
     {
       "author": "Apple",
@@ -574,7 +1078,14 @@
       "name": "23",
       "thumbUrl": "https://akb0n.imgix.net/ios/23.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/ios/23.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#560502",
+        "#70706F",
+        "#8F8E8E",
+        "#880702",
+        "#5E2121"
+      ]
     },
     {
       "author": "Apple",
@@ -582,7 +1093,14 @@
       "name": "24",
       "thumbUrl": "https://akb0n.imgix.net/ios/24.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/ios/24.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#2E0507",
+        "#6B1414",
+        "#B12D27",
+        "#D1364C",
+        "#CA5208"
+      ]
     },
     {
       "author": "Apple",
@@ -590,7 +1108,14 @@
       "name": "25",
       "thumbUrl": "https://akb0n.imgix.net/ios/25.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/ios/25.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#030409",
+        "#53050B",
+        "#537388",
+        "#D17013",
+        "#6D8DA9"
+      ]
     },
     {
       "author": "Apple",
@@ -598,7 +1123,14 @@
       "name": "26",
       "thumbUrl": "https://akb0n.imgix.net/ios/26.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/ios/26.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#0C032D",
+        "#FF8B02",
+        "#F24F0F",
+        "#3237F0",
+        "#E6332D"
+      ]
     },
     {
       "author": "Apple",
@@ -606,7 +1138,14 @@
       "name": "27",
       "thumbUrl": "https://akb0n.imgix.net/ios/27.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/ios/27.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#B6B3B4",
+        "#CFCDCD",
+        "#2B3548",
+        "#121824",
+        "#8C1A13"
+      ]
     },
     {
       "author": "Apple",
@@ -614,7 +1153,14 @@
       "name": "28",
       "thumbUrl": "https://akb0n.imgix.net/ios/28.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/ios/28.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#CDFEFF",
+        "#000002",
+        "#336EB1",
+        "#163172",
+        "#6AE6FC"
+      ]
     },
     {
       "author": "Apple",
@@ -622,7 +1168,14 @@
       "name": "29",
       "thumbUrl": "https://akb0n.imgix.net/ios/29.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/ios/29.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#530A31",
+        "#2F0116",
+        "#4E2F6D",
+        "#D42A4E",
+        "#8F1430"
+      ]
     },
     {
       "author": "Apple",
@@ -630,7 +1183,14 @@
       "name": "30",
       "thumbUrl": "https://akb0n.imgix.net/ios/30.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/ios/30.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#320A02",
+        "#6D0C13",
+        "#FE718A",
+        "#AF042F",
+        "#EE134B"
+      ]
     },
     {
       "author": "Apple",
@@ -638,7 +1198,14 @@
       "name": "31",
       "thumbUrl": "https://akb0n.imgix.net/ios/31.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/ios/31.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#FD6564",
+        "#6D39B6",
+        "#18E54A",
+        "#FBB530",
+        "#0CADD0"
+      ]
     },
     {
       "author": "Apple",
@@ -646,7 +1213,14 @@
       "name": "32",
       "thumbUrl": "https://akb0n.imgix.net/ios/32.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/ios/32.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#CF484D",
+        "#30568B",
+        "#9194B7",
+        "#48A8BA",
+        "#5176AD"
+      ]
     },
     {
       "author": "Apple",
@@ -654,7 +1228,14 @@
       "name": "33",
       "thumbUrl": "https://akb0n.imgix.net/ios/33.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/ios/33.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#03B4AC",
+        "#F7AD4F",
+        "#076F76",
+        "#07294D",
+        "#F9C672"
+      ]
     },
     {
       "author": "Apple",
@@ -662,7 +1243,14 @@
       "name": "34",
       "thumbUrl": "https://akb0n.imgix.net/ios/34.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/ios/34.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#0D0D4C",
+        "#EE31FA",
+        "#036ECA",
+        "#03478E",
+        "#0B020A"
+      ]
     },
     {
       "author": "Apple",
@@ -670,7 +1258,14 @@
       "name": "35",
       "thumbUrl": "https://akb0n.imgix.net/ios/35.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/ios/35.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#2C2B38",
+        "#F5D0D6",
+        "#030205",
+        "#8D97A9",
+        "#AFB7CB"
+      ]
     },
     {
       "author": "Apple",
@@ -678,7 +1273,14 @@
       "name": "36",
       "thumbUrl": "https://akb0n.imgix.net/ios/36.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/ios/36.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#CCCACA",
+        "#C7692D",
+        "#0E1725",
+        "#8D090D",
+        "#578A97"
+      ]
     },
     {
       "author": "Apple",
@@ -686,7 +1288,14 @@
       "name": "37",
       "thumbUrl": "https://akb0n.imgix.net/ios/37.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/ios/37.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#060B1C",
+        "#E14C32",
+        "#8F3C8B",
+        "#3044B0",
+        "#C93E65"
+      ]
     },
     {
       "author": "Apple",
@@ -694,7 +1303,14 @@
       "name": "38",
       "thumbUrl": "https://akb0n.imgix.net/ios/38.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/ios/38.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#170303",
+        "#E3AF46",
+        "#51080D",
+        "#ACB4C7",
+        "#8E53AA"
+      ]
     },
     {
       "author": "Apple",
@@ -702,7 +1318,14 @@
       "name": "39",
       "thumbUrl": "https://akb0n.imgix.net/ios/39.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/ios/39.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#D1D6E8",
+        "#D76DA5",
+        "#2D138D",
+        "#D4B0D0",
+        "#4F08C9"
+      ]
     },
     {
       "author": "Apple",
@@ -710,7 +1333,14 @@
       "name": "40",
       "thumbUrl": "https://akb0n.imgix.net/ios/40.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/ios/40.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#2F70AF",
+        "#518ED0",
+        "#70AFEE",
+        "#0C2B4F",
+        "#1C558D"
+      ]
     },
     {
       "author": "Apple",
@@ -718,7 +1348,14 @@
       "name": "41",
       "thumbUrl": "https://akb0n.imgix.net/ios/41.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/ios/41.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#000000",
+        "#905032",
+        "#6F4B4D",
+        "#4F191A",
+        "#B36F31"
+      ]
     },
     {
       "author": "Apple",
@@ -726,7 +1363,14 @@
       "name": "42",
       "thumbUrl": "https://akb0n.imgix.net/ios/42.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/ios/42.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#09070C",
+        "#4CB19D",
+        "#4D2A33",
+        "#8CB59D",
+        "#919482"
+      ]
     },
     {
       "author": "Apple",
@@ -734,7 +1378,15 @@
       "name": "43",
       "thumbUrl": "https://akb0n.imgix.net/ios/43.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/ios/43.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#040307",
+        "#072C2C",
+        "#2E112A",
+        "#084D4B",
+        "#09736B"
+      ],
+      "amoled": true
     },
     {
       "author": "Apple",
@@ -742,7 +1394,14 @@
       "name": "45",
       "thumbUrl": "https://akb0n.imgix.net/ios/45.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/ios/45.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#0D3210",
+        "#D5CEB3",
+        "#115627",
+        "#307649",
+        "#CBB217"
+      ]
     },
     {
       "author": "Apple",
@@ -750,7 +1409,14 @@
       "name": "46",
       "thumbUrl": "https://akb0n.imgix.net/ios/46.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/ios/46.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#010F17",
+        "#324655",
+        "#F9B96E",
+        "#715247",
+        "#4E3A36"
+      ]
     },
     {
       "author": "Apple",
@@ -758,7 +1424,14 @@
       "name": "47",
       "thumbUrl": "https://akb0n.imgix.net/ios/47.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/ios/47.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#EF731B",
+        "#E6E4E6",
+        "#D02E01",
+        "#F2534F",
+        "#701661"
+      ]
     },
     {
       "author": "Apple",
@@ -766,7 +1439,14 @@
       "name": "48",
       "thumbUrl": "https://akb0n.imgix.net/ios/48.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/ios/48.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#0A3071",
+        "#031452",
+        "#2C669A",
+        "#CD726C",
+        "#30304F"
+      ]
     },
     {
       "author": "Apple",
@@ -774,7 +1454,14 @@
       "name": "49",
       "thumbUrl": "https://akb0n.imgix.net/ios/49.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/ios/49.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#0F0E13",
+        "#2B2736",
+        "#4D4659",
+        "#6B657A",
+        "#8C8896"
+      ]
     },
     {
       "author": "Apple",
@@ -782,7 +1469,14 @@
       "name": "50",
       "thumbUrl": "https://akb0n.imgix.net/ios/50.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/ios/50.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#D73331",
+        "#335272",
+        "#4F7092",
+        "#748AA8",
+        "#0E0001"
+      ]
     },
     {
       "author": "Apple",
@@ -790,7 +1484,14 @@
       "name": "51",
       "thumbUrl": "https://akb0n.imgix.net/ios/51.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/ios/51.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#4E2B69",
+        "#B52E8F",
+        "#D2D2D0",
+        "#B191B3",
+        "#91D3CF"
+      ]
     },
     {
       "author": "Apple",
@@ -798,7 +1499,14 @@
       "name": "52",
       "thumbUrl": "https://akb0n.imgix.net/ios/52.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/ios/52.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#173293",
+        "#E46F31",
+        "#841D6C",
+        "#3972B2",
+        "#AD3250"
+      ]
     },
     {
       "author": "Apple",
@@ -806,7 +1514,14 @@
       "name": "53",
       "thumbUrl": "https://akb0n.imgix.net/ios/53.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/ios/53.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#D5C9B6",
+        "#F0E5D5",
+        "#FF5634",
+        "#FF8D50",
+        "#FBCB92"
+      ]
     },
     {
       "author": "Apple",
@@ -814,7 +1529,14 @@
       "name": "54",
       "thumbUrl": "https://akb0n.imgix.net/ios/54.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/ios/54.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#57B3E8",
+        "#2D060D",
+        "#144977",
+        "#212454",
+        "#F96757"
+      ]
     },
     {
       "author": "Apple",
@@ -822,7 +1544,14 @@
       "name": "55",
       "thumbUrl": "https://akb0n.imgix.net/ios/55.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/ios/55.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#E4312B",
+        "#4B708E",
+        "#34506A",
+        "#6E8AAE",
+        "#ABA3B4"
+      ]
     },
     {
       "author": "Apple",
@@ -830,7 +1559,14 @@
       "name": "56",
       "thumbUrl": "https://akb0n.imgix.net/ios/56.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/ios/56.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#040D13",
+        "#102C33",
+        "#235057",
+        "#316D73",
+        "#D4502D"
+      ]
     },
     {
       "author": "Apple",
@@ -838,7 +1574,14 @@
       "name": "57",
       "thumbUrl": "https://akb0n.imgix.net/ios/57.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/ios/57.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#010101",
+        "#4B544C",
+        "#2D312C",
+        "#568851",
+        "#4E4A1D"
+      ]
     },
     {
       "author": "Apple",
@@ -846,7 +1589,14 @@
       "name": "58",
       "thumbUrl": "https://akb0n.imgix.net/ios/58.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/ios/58.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#AA576A",
+        "#4D5591",
+        "#376D70",
+        "#6E4C6E",
+        "#D04C54"
+      ]
     },
     {
       "author": "Apple",
@@ -854,7 +1604,14 @@
       "name": "59",
       "thumbUrl": "https://akb0n.imgix.net/ios/59.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/ios/59.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#B1326F",
+        "#F5B3A8",
+        "#CF5091",
+        "#CA314C",
+        "#970F91"
+      ]
     },
     {
       "author": "Apple",
@@ -862,7 +1619,14 @@
       "name": "60",
       "thumbUrl": "https://akb0n.imgix.net/ios/60.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/ios/60.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#2850A7",
+        "#F8F0EE",
+        "#D1D7E6",
+        "#E83276",
+        "#E7363A"
+      ]
     },
     {
       "author": "Apple",
@@ -870,7 +1634,14 @@
       "name": "61",
       "thumbUrl": "https://akb0n.imgix.net/ios/61.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/ios/61.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#6FE9A7",
+        "#F3F2F2",
+        "#254897",
+        "#F6DBCB",
+        "#3B4C70"
+      ]
     },
     {
       "author": "Apple",
@@ -878,7 +1649,14 @@
       "name": "62",
       "thumbUrl": "https://akb0n.imgix.net/ios/62.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/ios/62.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#08192B",
+        "#11396A",
+        "#14548C",
+        "#2C6CAF",
+        "#528FCD"
+      ]
     },
     {
       "author": "Apple",
@@ -886,7 +1664,14 @@
       "name": "63",
       "thumbUrl": "https://akb0n.imgix.net/ios/63.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/ios/63.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#D06F93",
+        "#AF306D",
+        "#B1508D",
+        "#950F50",
+        "#EC6E73"
+      ]
     },
     {
       "author": "Apple",
@@ -894,7 +1679,14 @@
       "name": "64",
       "thumbUrl": "https://akb0n.imgix.net/ios/64.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/ios/64.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#CE154A",
+        "#8F0834",
+        "#EB93AF",
+        "#CC74AE",
+        "#52154C"
+      ]
     },
     {
       "author": "Apple",
@@ -902,7 +1694,14 @@
       "name": "65",
       "thumbUrl": "https://akb0n.imgix.net/ios/65.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/ios/65.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#8F3090",
+        "#AF4D8E",
+        "#917091",
+        "#CC060F",
+        "#AD9390"
+      ]
     },
     {
       "author": "Apple",
@@ -910,7 +1709,14 @@
       "name": "66",
       "thumbUrl": "https://akb0n.imgix.net/ios/66.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/ios/66.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#D2116B",
+        "#B00F50",
+        "#CF318D",
+        "#D150B0",
+        "#EE6FAC"
+      ]
     },
     {
       "author": "Apple",
@@ -918,7 +1724,14 @@
       "name": "67",
       "thumbUrl": "https://akb0n.imgix.net/ios/67.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/ios/67.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#F1CB49",
+        "#F5FDF6",
+        "#70CF87",
+        "#97EED8",
+        "#ADD7B2"
+      ]
     },
     {
       "author": "Apple",
@@ -926,7 +1739,14 @@
       "name": "68",
       "thumbUrl": "https://akb0n.imgix.net/ios/68.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/ios/68.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#FDF4F7",
+        "#F3702F",
+        "#F6914C",
+        "#8D1193",
+        "#EB3131"
+      ]
     },
     {
       "author": "Apple",
@@ -934,7 +1754,14 @@
       "name": "69",
       "thumbUrl": "https://akb0n.imgix.net/ios/69.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/ios/69.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#FDF1F7",
+        "#8D1194",
+        "#F3712E",
+        "#EB322C",
+        "#F3B1F5"
+      ]
     },
     {
       "author": "Apple",
@@ -942,7 +1769,14 @@
       "name": "70",
       "thumbUrl": "https://akb0n.imgix.net/ios/70.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/ios/70.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#933559",
+        "#4C256D",
+        "#EA6F50",
+        "#F2AB6B",
+        "#B45058"
+      ]
     },
     {
       "author": "Apple",
@@ -950,7 +1784,14 @@
       "name": "71",
       "thumbUrl": "https://akb0n.imgix.net/ios/71.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/ios/71.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#2571B0",
+        "#34A6CE",
+        "#1C4A76",
+        "#509090",
+        "#1139A4"
+      ]
     },
     {
       "author": "Apple",
@@ -958,7 +1799,14 @@
       "name": "72",
       "thumbUrl": "https://akb0n.imgix.net/ios/72.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/ios/72.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#010101",
+        "#2F3027",
+        "#4E7237",
+        "#52716D",
+        "#B0B0AB"
+      ]
     },
     {
       "author": "Apple",
@@ -966,7 +1814,14 @@
       "name": "73",
       "thumbUrl": "https://akb0n.imgix.net/ios/73.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/ios/73.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#000000",
+        "#905032",
+        "#6F4B4D",
+        "#4F191A",
+        "#B36F31"
+      ]
     },
     {
       "author": "Apple",
@@ -974,7 +1829,14 @@
       "name": "74",
       "thumbUrl": "https://akb0n.imgix.net/ios/74.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/ios/74.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#010001",
+        "#D6AD39",
+        "#2D1537",
+        "#714831",
+        "#934C4D"
+      ]
     },
     {
       "author": "Apple",
@@ -982,7 +1844,14 @@
       "name": "75",
       "thumbUrl": "https://akb0n.imgix.net/ios/75.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/ios/75.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#000000",
+        "#332731",
+        "#52334E",
+        "#AEAECB",
+        "#A86F30"
+      ]
     },
     {
       "author": "Apple",
@@ -990,7 +1859,14 @@
       "name": "76",
       "thumbUrl": "https://akb0n.imgix.net/ios/76.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/ios/76.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#01080F",
+        "#0A2D4D",
+        "#174673",
+        "#3371AC",
+        "#73A5CB"
+      ]
     },
     {
       "author": "Apple",
@@ -998,7 +1874,14 @@
       "name": "77",
       "thumbUrl": "https://akb0n.imgix.net/ios/77.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/ios/77.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#190D06",
+        "#4C3728",
+        "#89674A",
+        "#AE8C71",
+        "#74350B"
+      ]
     },
     {
       "author": "Apple",
@@ -1006,7 +1889,15 @@
       "name": "78",
       "thumbUrl": "https://akb0n.imgix.net/ios/78.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/ios/78.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#0D0907",
+        "#31241B",
+        "#6A554D",
+        "#937158",
+        "#AF9175"
+      ],
+      "amoled": true
     },
     {
       "author": "Apple",
@@ -1014,7 +1905,14 @@
       "name": "79",
       "thumbUrl": "https://akb0n.imgix.net/ios/79.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/ios/79.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#0F0F13",
+        "#28282F",
+        "#494855",
+        "#73748A",
+        "#9292AB"
+      ]
     },
     {
       "author": "Apple",
@@ -1022,7 +1920,15 @@
       "name": "80",
       "thumbUrl": "https://akb0n.imgix.net/ios/80.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/ios/80.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#0B0B0D",
+        "#2B2A31",
+        "#4D4B53",
+        "#716C71",
+        "#8F91A4"
+      ],
+      "amoled": true
     },
     {
       "author": "Apple",
@@ -1030,7 +1936,14 @@
       "name": "81",
       "thumbUrl": "https://akb0n.imgix.net/ios/81.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/ios/81.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#0B1013",
+        "#232F37",
+        "#4D6775",
+        "#6F8A98",
+        "#8CA7B3"
+      ]
     },
     {
       "author": "Apple",
@@ -1038,7 +1951,15 @@
       "name": "82",
       "thumbUrl": "https://akb0n.imgix.net/ios/82.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/ios/82.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#060B0D",
+        "#18252C",
+        "#314852",
+        "#506976",
+        "#7191AD"
+      ],
+      "amoled": true
     },
     {
       "author": "Apple",
@@ -1046,7 +1967,14 @@
       "name": "83",
       "thumbUrl": "https://akb0n.imgix.net/ios/83.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/ios/83.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#32198A",
+        "#5527CE",
+        "#6D2F93",
+        "#6E50B4",
+        "#D0C3F4"
+      ]
     },
     {
       "author": "Apple",
@@ -1054,7 +1982,14 @@
       "name": "84",
       "thumbUrl": "https://akb0n.imgix.net/ios/84.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/ios/84.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#10032D",
+        "#2A0B4F",
+        "#4D2D92",
+        "#4D1170",
+        "#6F16B1"
+      ]
     },
     {
       "author": "Apple",
@@ -1062,7 +1997,14 @@
       "name": "85",
       "thumbUrl": "https://akb0n.imgix.net/ios/85.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/ios/85.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#020103",
+        "#EF1231",
+        "#EFB865",
+        "#EF904E",
+        "#900421"
+      ]
     },
     {
       "author": "Apple",
@@ -1070,7 +2012,13 @@
       "name": "86",
       "thumbUrl": "https://akb0n.imgix.net/ios/86.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/ios/86.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#181927",
+        "#4D0317",
+        "#2E2A49",
+        "#731447"
+      ]
     },
     {
       "author": "Apple",
@@ -1078,7 +2026,14 @@
       "name": "87",
       "thumbUrl": "https://akb0n.imgix.net/ios/87.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/ios/87.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#6B718E",
+        "#535670",
+        "#F6F6F7",
+        "#F88DB4",
+        "#FDADD1"
+      ]
     },
     {
       "author": "Apple",
@@ -1086,7 +2041,13 @@
       "name": "88",
       "thumbUrl": "https://akb0n.imgix.net/ios/88.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/ios/88.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#D48C4A",
+        "#F2AB53",
+        "#FFC971",
+        "#BE712A"
+      ]
     },
     {
       "author": "Apple",
@@ -1094,7 +2055,14 @@
       "name": "89",
       "thumbUrl": "https://akb0n.imgix.net/ios/89.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/ios/89.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#488DEF",
+        "#EF71F7",
+        "#9090F6",
+        "#CB8BF7",
+        "#6E73EE"
+      ]
     },
     {
       "author": "Apple",
@@ -1102,7 +2070,10 @@
       "name": "90",
       "thumbUrl": "https://akb0n.imgix.net/ios/90.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/ios/90.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#C85447"
+      ]
     },
     {
       "author": "Apple",
@@ -1110,7 +2081,14 @@
       "name": "91",
       "thumbUrl": "https://akb0n.imgix.net/ios/91.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/ios/91.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#E98949",
+        "#D88EC6",
+        "#F69790",
+        "#D3666D",
+        "#F5C293"
+      ]
     },
     {
       "author": "Apple",
@@ -1118,7 +2096,12 @@
       "name": "92",
       "thumbUrl": "https://akb0n.imgix.net/ios/92.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/ios/92.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#CDD7F1",
+        "#97B5E3",
+        "#7299D3"
+      ]
     },
     {
       "author": "Apple",
@@ -1126,7 +2109,11 @@
       "name": "93",
       "thumbUrl": "https://akb0n.imgix.net/ios/93.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/ios/93.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#EA6A71",
+        "#EC9665"
+      ]
     },
     {
       "author": "Apple",
@@ -1134,7 +2121,13 @@
       "name": "94",
       "thumbUrl": "https://akb0n.imgix.net/ios/94.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/ios/94.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#F4AF4D",
+        "#D88E72",
+        "#C47089",
+        "#E58FA9"
+      ]
     },
     {
       "author": "Apple",
@@ -1142,7 +2135,12 @@
       "name": "95",
       "thumbUrl": "https://akb0n.imgix.net/ios/95.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/ios/95.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#D57154",
+        "#EF9A67",
+        "#AA585B"
+      ]
     },
     {
       "author": "Apple",
@@ -1150,7 +2148,11 @@
       "name": "96",
       "thumbUrl": "https://akb0n.imgix.net/ios/96.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/ios/96.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#D65646",
+        "#E48966"
+      ]
     },
     {
       "author": "Apple",
@@ -1158,7 +2160,12 @@
       "name": "97",
       "thumbUrl": "https://akb0n.imgix.net/ios/97.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/ios/97.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#F08F35",
+        "#CF7537",
+        "#DD8A62"
+      ]
     },
     {
       "author": "Apple",
@@ -1166,7 +2173,14 @@
       "name": "98",
       "thumbUrl": "https://akb0n.imgix.net/ios/98.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/ios/98.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#56CDFB",
+        "#4AAAD5",
+        "#2D6C8E",
+        "#378BB0",
+        "#AEC2E7"
+      ]
     },
     {
       "author": "Apple",
@@ -1174,7 +2188,13 @@
       "name": "99",
       "thumbUrl": "https://akb0n.imgix.net/ios/99.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/ios/99.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#B3694E",
+        "#D9844E",
+        "#B5778A",
+        "#885F8A"
+      ]
     },
     {
       "author": "Apple",
@@ -1182,7 +2202,15 @@
       "name": "100",
       "thumbUrl": "https://akb0n.imgix.net/ios/100.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/ios/100.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#05070A",
+        "#1A2633",
+        "#2D4658",
+        "#4D758A",
+        "#6696AA"
+      ],
+      "amoled": true
     },
     {
       "author": "Apple",
@@ -1190,7 +2218,15 @@
       "name": "101",
       "thumbUrl": "https://akb0n.imgix.net/ios/101.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/ios/101.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#050608",
+        "#29314D",
+        "#3B476D",
+        "#586898",
+        "#778BC9"
+      ],
+      "amoled": true
     },
     {
       "author": "Apple",
@@ -1198,7 +2234,15 @@
       "name": "102",
       "thumbUrl": "https://akb0n.imgix.net/ios/102.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/ios/102.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#040606",
+        "#1A2829",
+        "#324B49",
+        "#50726C",
+        "#6A948A"
+      ],
+      "amoled": true
     },
     {
       "author": "Apple",
@@ -1206,7 +2250,15 @@
       "name": "103",
       "thumbUrl": "https://akb0n.imgix.net/ios/103.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/ios/103.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#080606",
+        "#362926",
+        "#69544F",
+        "#89746F",
+        "#A89590"
+      ],
+      "amoled": true
     },
     {
       "author": "Apple",
@@ -1214,7 +2266,14 @@
       "name": "104",
       "thumbUrl": "https://akb0n.imgix.net/ios/104.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/ios/104.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#03302A",
+        "#056B3B",
+        "#024E6D",
+        "#3276B1",
+        "#086994"
+      ]
     },
     {
       "author": "Apple",
@@ -1222,7 +2281,14 @@
       "name": "105",
       "thumbUrl": "https://akb0n.imgix.net/ios/105.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/ios/105.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#024C31",
+        "#056F53",
+        "#028F76",
+        "#051007",
+        "#03CF4C"
+      ]
     },
     {
       "author": "Apple",
@@ -1230,7 +2296,13 @@
       "name": "106",
       "thumbUrl": "https://akb0n.imgix.net/ios/106.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/ios/106.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#001511",
+        "#024D2F",
+        "#068D55",
+        "#16D290"
+      ]
     },
     {
       "author": "Apple",
@@ -1238,7 +2310,14 @@
       "name": "107",
       "thumbUrl": "https://akb0n.imgix.net/ios/107.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/ios/107.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#124F31",
+        "#05261D",
+        "#31B16E",
+        "#2A8D56",
+        "#32D28A"
+      ]
     },
     {
       "author": "Apple",
@@ -1246,7 +2325,14 @@
       "name": "108",
       "thumbUrl": "https://akb0n.imgix.net/ios/108.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/ios/108.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#ED6F0D",
+        "#EAAA2F",
+        "#D195B8",
+        "#E7C7C9",
+        "#2B0F0E"
+      ]
     },
     {
       "author": "Apple",
@@ -1254,7 +2340,14 @@
       "name": "109",
       "thumbUrl": "https://akb0n.imgix.net/ios/109.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/ios/109.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#B194E9",
+        "#C8CAD3",
+        "#300101",
+        "#AF1A2A",
+        "#0A1129"
+      ]
     },
     {
       "author": "Apple",
@@ -1262,7 +2355,14 @@
       "name": "110",
       "thumbUrl": "https://akb0n.imgix.net/ios/110.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/ios/110.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#B1B1D6",
+        "#034D92",
+        "#ACD691",
+        "#071730",
+        "#C4CCB8"
+      ]
     },
     {
       "author": "Apple",
@@ -1270,7 +2370,14 @@
       "name": "111",
       "thumbUrl": "https://akb0n.imgix.net/ios/111.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/ios/111.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#7172B4",
+        "#2F2EAB",
+        "#504EB2",
+        "#B190E7",
+        "#9188CC"
+      ]
     },
     {
       "author": "Apple",
@@ -1278,7 +2385,14 @@
       "name": "112",
       "thumbUrl": "https://akb0n.imgix.net/ios/112.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/ios/112.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#0D52AD",
+        "#4F53CB",
+        "#326BB0",
+        "#D1B1F3",
+        "#035770"
+      ]
     },
     {
       "author": "Apple",
@@ -1286,7 +2400,14 @@
       "name": "113",
       "thumbUrl": "https://akb0n.imgix.net/ios/113.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/ios/113.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#FC70D7",
+        "#F7F4FC",
+        "#064CB0",
+        "#FCB3E5",
+        "#922FD0"
+      ]
     },
     {
       "author": "Apple",
@@ -1294,7 +2415,14 @@
       "name": "114",
       "thumbUrl": "https://akb0n.imgix.net/ios/114.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/ios/114.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#050709",
+        "#242E36",
+        "#55718C",
+        "#3B5468",
+        "#748EA7"
+      ]
     },
     {
       "author": "Apple",
@@ -1302,7 +2430,15 @@
       "name": "115",
       "thumbUrl": "https://akb0n.imgix.net/ios/115.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/ios/115.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#030304",
+        "#2E364A",
+        "#4C556C",
+        "#69748A",
+        "#171C27"
+      ],
+      "amoled": true
     },
     {
       "author": "Apple",
@@ -1310,7 +2446,15 @@
       "name": "116",
       "thumbUrl": "https://akb0n.imgix.net/ios/116.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/ios/116.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#040504",
+        "#27322C",
+        "#345249",
+        "#517268",
+        "#739288"
+      ],
+      "amoled": true
     },
     {
       "author": "Apple",
@@ -1318,7 +2462,15 @@
       "name": "117",
       "thumbUrl": "https://akb0n.imgix.net/ios/117.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/ios/117.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#080504",
+        "#2A1815",
+        "#4E322D",
+        "#70514A",
+        "#90716A"
+      ],
+      "amoled": true
     },
     {
       "author": "Apple",
@@ -1326,7 +2478,14 @@
       "name": "118",
       "thumbUrl": "https://akb0n.imgix.net/ios/118.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/ios/118.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#042D35",
+        "#0E130A",
+        "#774903",
+        "#946906",
+        "#05508E"
+      ]
     },
     {
       "author": "Apple",
@@ -1334,7 +2493,14 @@
       "name": "119",
       "thumbUrl": "https://akb0n.imgix.net/ios/119.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/ios/119.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#92DAFE",
+        "#FEC771",
+        "#ADECD2",
+        "#FBE6DA",
+        "#70D0AD"
+      ]
     },
     {
       "author": "Apple",
@@ -1342,7 +2508,14 @@
       "name": "120",
       "thumbUrl": "https://akb0n.imgix.net/ios/120.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/ios/120.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#050610",
+        "#2E314D",
+        "#726F8E",
+        "#53526F",
+        "#384791"
+      ]
     },
     {
       "author": "Apple",
@@ -1350,7 +2523,14 @@
       "name": "121",
       "thumbUrl": "https://akb0n.imgix.net/ios/121.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/ios/121.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#2A2F51",
+        "#141932",
+        "#4A4E74",
+        "#8F91B0",
+        "#6E7091"
+      ]
     },
     {
       "author": "Apple",
@@ -1358,7 +2538,14 @@
       "name": "122",
       "thumbUrl": "https://akb0n.imgix.net/ios/122.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/ios/122.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#030F2A",
+        "#05304F",
+        "#0B136F",
+        "#0374B0",
+        "#044B71"
+      ]
     },
     {
       "author": "Apple",
@@ -1366,7 +2553,14 @@
       "name": "123",
       "thumbUrl": "https://akb0n.imgix.net/ios/123.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/ios/123.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#0F326C",
+        "#A5F8FC",
+        "#1925A5",
+        "#17508B",
+        "#4EB4CF"
+      ]
     },
     {
       "author": "Apple",
@@ -1374,7 +2568,14 @@
       "name": "124",
       "thumbUrl": "https://akb0n.imgix.net/ios/124.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/ios/124.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#071211",
+        "#273517",
+        "#29554B",
+        "#3A7266",
+        "#475318"
+      ]
     },
     {
       "author": "Apple",
@@ -1382,7 +2583,14 @@
       "name": "125",
       "thumbUrl": "https://akb0n.imgix.net/ios/125.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/ios/125.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#B3D7D1",
+        "#03344C",
+        "#6BA899",
+        "#6C9656",
+        "#00182C"
+      ]
     },
     {
       "author": "Apple",
@@ -1390,7 +2598,14 @@
       "name": "126",
       "thumbUrl": "https://akb0n.imgix.net/ios/126.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/ios/126.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#2E0507",
+        "#6B1414",
+        "#B22C27",
+        "#D2364C",
+        "#CA5207"
+      ]
     },
     {
       "author": "Apple",
@@ -1398,7 +2613,14 @@
       "name": "127",
       "thumbUrl": "https://akb0n.imgix.net/ios/127.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/ios/127.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#D32E31",
+        "#ED524A",
+        "#B20E12",
+        "#FECDB1",
+        "#FAAC94"
+      ]
     },
     {
       "author": "Apple",
@@ -1406,7 +2628,14 @@
       "name": "128",
       "thumbUrl": "https://akb0n.imgix.net/ios/128.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/ios/128.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#130D07",
+        "#4E2B0A",
+        "#73706C",
+        "#52504B",
+        "#8E4716"
+      ]
     },
     {
       "author": "Apple",
@@ -1414,7 +2643,14 @@
       "name": "129",
       "thumbUrl": "https://akb0n.imgix.net/ios/129.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/ios/129.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#D5C8B5",
+        "#F0E5D5",
+        "#FF5533",
+        "#FCCC92",
+        "#FF8F52"
+      ]
     },
     {
       "author": "Apple",
@@ -1422,7 +2658,14 @@
       "name": "130",
       "thumbUrl": "https://akb0n.imgix.net/ios/130.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/ios/130.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#2E0C12",
+        "#1E1543",
+        "#4D1850",
+        "#322572",
+        "#6C0D03"
+      ]
     },
     {
       "author": "Apple",
@@ -1430,7 +2673,14 @@
       "name": "131",
       "thumbUrl": "https://akb0n.imgix.net/ios/131.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/ios/131.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#F3E9EA",
+        "#4E6FDB",
+        "#3052D2",
+        "#EEB5D4",
+        "#D1CFF0"
+      ]
     },
     {
       "author": "Apple",
@@ -1438,7 +2688,14 @@
       "name": "132",
       "thumbUrl": "https://akb0n.imgix.net/ios/132.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/ios/132.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#06020E",
+        "#32052F",
+        "#373351",
+        "#F3346B",
+        "#B2012A"
+      ]
     },
     {
       "author": "Apple",
@@ -1446,7 +2703,14 @@
       "name": "133",
       "thumbUrl": "https://akb0n.imgix.net/ios/133.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/ios/133.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#F4D0AC",
+        "#A9296C",
+        "#8E114D",
+        "#ED928E",
+        "#D36D89"
+      ]
     },
     {
       "author": "Apple",
@@ -1454,7 +2718,14 @@
       "name": "134",
       "thumbUrl": "https://akb0n.imgix.net/ios/134.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/ios/134.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#2D0D11",
+        "#650935",
+        "#4F306E",
+        "#37234E",
+        "#8C0D16"
+      ]
     },
     {
       "author": "Apple",
@@ -1462,7 +2733,14 @@
       "name": "135",
       "thumbUrl": "https://akb0n.imgix.net/ios/135.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/ios/135.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#FD8BD0",
+        "#B073F5",
+        "#FC9097",
+        "#FEC9D3",
+        "#FC5469"
+      ]
     },
     {
       "author": "Apple",
@@ -1470,7 +2748,14 @@
       "name": "136",
       "thumbUrl": "https://akb0n.imgix.net/ios/136.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/ios/136.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#0E2833",
+        "#0B4558",
+        "#AC3516",
+        "#4C314F",
+        "#6E4C76"
+      ]
     },
     {
       "author": "Apple",
@@ -1478,7 +2763,14 @@
       "name": "137",
       "thumbUrl": "https://akb0n.imgix.net/ios/137.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/ios/137.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#94CEEC",
+        "#E4E2E3",
+        "#FA5700",
+        "#D18ACC",
+        "#6ABADA"
+      ]
     },
     {
       "author": "Apple",
@@ -1486,7 +2778,14 @@
       "name": "138",
       "thumbUrl": "https://akb0n.imgix.net/ios/138.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/ios/138.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#8C3700",
+        "#C61E14",
+        "#530918",
+        "#8D0E29",
+        "#C14A01"
+      ]
     },
     {
       "author": "Apple",
@@ -1494,7 +2793,14 @@
       "name": "139",
       "thumbUrl": "https://akb0n.imgix.net/ios/139.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/ios/139.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#F8D0B1",
+        "#FCCD75",
+        "#FF9C71",
+        "#FD96AC",
+        "#F49307"
+      ]
     },
     {
       "author": "Apple",
@@ -1502,7 +2808,14 @@
       "name": "140",
       "thumbUrl": "https://akb0n.imgix.net/ios/140.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/ios/140.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#2A0926",
+        "#1334C8",
+        "#B00E15",
+        "#702CA7",
+        "#C93831"
+      ]
     },
     {
       "author": "Apple",
@@ -1510,7 +2823,14 @@
       "name": "141",
       "thumbUrl": "https://akb0n.imgix.net/ios/141.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/ios/141.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#ADB1B3",
+        "#676B6D",
+        "#C7CBCD",
+        "#909496",
+        "#E2E6E8"
+      ]
     },
     {
       "author": "Apple",
@@ -1518,7 +2838,14 @@
       "name": "142",
       "thumbUrl": "https://akb0n.imgix.net/ios/142.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/ios/142.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#4B4F51",
+        "#2F3335",
+        "#6C7072",
+        "#161A1C",
+        "#878B8D"
+      ]
     },
     {
       "author": "Apple",
@@ -1526,7 +2853,12 @@
       "name": "143",
       "thumbUrl": "https://akb0n.imgix.net/ios/143.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/ios/143.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#014BA7",
+        "#2597D6",
+        "#49CBEB"
+      ]
     },
     {
       "author": "Apple",
@@ -1534,7 +2866,13 @@
       "name": "144",
       "thumbUrl": "https://akb0n.imgix.net/ios/144.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/ios/144.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#0751A7",
+        "#001667",
+        "#2279BB",
+        "#2BA0D2"
+      ]
     },
     {
       "author": "Apple",
@@ -1542,7 +2880,12 @@
       "name": "145",
       "thumbUrl": "https://akb0n.imgix.net/ios/145.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/ios/145.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#AD3832",
+        "#7B1420",
+        "#C45B46"
+      ]
     },
     {
       "author": "Apple",
@@ -1550,7 +2893,12 @@
       "name": "146",
       "thumbUrl": "https://akb0n.imgix.net/ios/146.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/ios/146.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#6E1414",
+        "#390812",
+        "#923324"
+      ]
     },
     {
       "author": "Apple",
@@ -1558,7 +2906,14 @@
       "name": "147",
       "thumbUrl": "https://akb0n.imgix.net/ios/147.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/ios/147.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#480219",
+        "#2DECFE",
+        "#A80503",
+        "#4E8CF9",
+        "#FA9995"
+      ]
     },
     {
       "author": "Apple",
@@ -1566,7 +2921,14 @@
       "name": "148",
       "thumbUrl": "https://akb0n.imgix.net/ios/148.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/ios/148.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#1035CC",
+        "#270928",
+        "#8D0715",
+        "#6F30A8",
+        "#C93B8F"
+      ]
     },
     {
       "author": "Apple",
@@ -1574,7 +2936,14 @@
       "name": "149",
       "thumbUrl": "https://akb0n.imgix.net/ios/149.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/ios/149.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#ACB0B2",
+        "#676B6D",
+        "#C8CCCE",
+        "#8D9193",
+        "#E2E6E8"
+      ]
     },
     {
       "author": "Apple",
@@ -1582,7 +2951,14 @@
       "name": "150",
       "thumbUrl": "https://akb0n.imgix.net/ios/150.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/ios/150.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#4C5052",
+        "#2E3234",
+        "#15191B",
+        "#6F7375",
+        "#888C8E"
+      ]
     },
     {
       "author": "Apple",
@@ -1590,7 +2966,13 @@
       "name": "151",
       "thumbUrl": "https://akb0n.imgix.net/ios/151.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/ios/151.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#014CA7",
+        "#2597D5",
+        "#38C2E8",
+        "#5BE3F6"
+      ]
     },
     {
       "author": "Apple",
@@ -1598,7 +2980,12 @@
       "name": "152",
       "thumbUrl": "https://akb0n.imgix.net/ios/152.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/ios/152.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#013792",
+        "#00145A",
+        "#196DB4"
+      ]
     },
     {
       "author": "Apple",
@@ -1606,7 +2993,12 @@
       "name": "153",
       "thumbUrl": "https://akb0n.imgix.net/ios/153.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/ios/153.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#B3433A",
+        "#79131F",
+        "#D5664A"
+      ]
     },
     {
       "author": "Apple",
@@ -1614,7 +3006,12 @@
       "name": "154",
       "thumbUrl": "https://akb0n.imgix.net/ios/154.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/ios/154.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#6D1414",
+        "#370812",
+        "#963323"
+      ]
     },
     {
       "author": "Apple",
@@ -1622,7 +3019,14 @@
       "name": "155",
       "thumbUrl": "https://akb0n.imgix.net/ios/155.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/ios/155.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#DFE8E6",
+        "#786E87",
+        "#B0A9B8",
+        "#574B6A",
+        "#39284C"
+      ]
     },
     {
       "author": "Apple",
@@ -1630,7 +3034,14 @@
       "name": "156",
       "thumbUrl": "https://akb0n.imgix.net/ios/156.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/ios/156.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#34322F",
+        "#544F47",
+        "#777067",
+        "#978F88",
+        "#B3B0AB"
+      ]
     },
     {
       "author": "Apple",
@@ -1638,7 +3049,14 @@
       "name": "157",
       "thumbUrl": "https://akb0n.imgix.net/ios/157.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/ios/157.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#FCFCFC",
+        "#8B97A8",
+        "#CCD1D8",
+        "#69788E",
+        "#334968"
+      ]
     },
     {
       "author": "Apple",
@@ -1646,7 +3064,14 @@
       "name": "158",
       "thumbUrl": "https://akb0n.imgix.net/ios/158.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/ios/158.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#2E2D2E",
+        "#4D4C4F",
+        "#6B6B6F",
+        "#878A93",
+        "#A2A8B0"
+      ]
     },
     {
       "author": "Apple",
@@ -1654,7 +3079,14 @@
       "name": "159",
       "thumbUrl": "https://akb0n.imgix.net/ios/159.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/ios/159.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#2C2E33",
+        "#474B54",
+        "#6F7789",
+        "#8993AA",
+        "#A8B7CB"
+      ]
     },
     {
       "author": "Apple",
@@ -1662,7 +3094,13 @@
       "name": "160",
       "thumbUrl": "https://akb0n.imgix.net/ios/160.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/ios/160.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#47474D",
+        "#6D6C72",
+        "#87868A",
+        "#1E1D21"
+      ]
     },
     {
       "author": "Apple",
@@ -1670,7 +3108,14 @@
       "name": "161",
       "thumbUrl": "https://akb0n.imgix.net/ios/161.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/ios/161.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#2E2D2F",
+        "#151516",
+        "#4D4D50",
+        "#6B6C71",
+        "#8A8B90"
+      ]
     },
     {
       "author": "Apple",
@@ -1678,7 +3123,12 @@
       "name": "162",
       "thumbUrl": "https://akb0n.imgix.net/ios/162.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/ios/162.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#090B0F",
+        "#272B35",
+        "#434958"
+      ]
     },
     {
       "author": "Apple",
@@ -1686,7 +3136,14 @@
       "name": "163",
       "thumbUrl": "https://akb0n.imgix.net/ios/163.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/ios/163.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#4E5669",
+        "#2A2E37",
+        "#69748C",
+        "#8995AF",
+        "#A2AFC7"
+      ]
     },
     {
       "author": "Apple",
@@ -1694,7 +3151,14 @@
       "name": "164",
       "thumbUrl": "https://akb0n.imgix.net/ios/164.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/ios/164.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#282C33",
+        "#6D768A",
+        "#464B57",
+        "#8A95AB",
+        "#A8B4C7"
+      ]
     },
     {
       "author": "Apple",
@@ -1702,7 +3166,13 @@
       "name": "165",
       "thumbUrl": "https://akb0n.imgix.net/ios/165.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/ios/165.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#988DC7",
+        "#756AB0",
+        "#554B98",
+        "#352C7C"
+      ]
     },
     {
       "author": "Apple",
@@ -1710,7 +3180,12 @@
       "name": "166",
       "thumbUrl": "https://akb0n.imgix.net/ios/166.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/ios/166.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#C6A97B",
+        "#A78957",
+        "#8C6C33"
+      ]
     },
     {
       "author": "Apple",
@@ -1718,7 +3193,13 @@
       "name": "167",
       "thumbUrl": "https://akb0n.imgix.net/ios/167.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/ios/167.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#CB8B8D",
+        "#B56E73",
+        "#984A50",
+        "#7C2930"
+      ]
     },
     {
       "author": "Apple",
@@ -1726,7 +3207,14 @@
       "name": "168",
       "thumbUrl": "https://akb0n.imgix.net/ios/168.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/ios/168.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#70918F",
+        "#E8DFE8",
+        "#90A9A9",
+        "#517471",
+        "#2E5955"
+      ]
     },
     {
       "author": "Apple",
@@ -1734,7 +3222,14 @@
       "name": "169",
       "thumbUrl": "https://akb0n.imgix.net/ios/169.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/ios/169.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#DEEBDB",
+        "#DCB26C",
+        "#ECD4AC",
+        "#D0944E",
+        "#934D10"
+      ]
     },
     {
       "author": "Apple",
@@ -1742,7 +3237,12 @@
       "name": "170",
       "thumbUrl": "https://akb0n.imgix.net/ios/170.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/ios/170.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#6E94B7",
+        "#4E7BA4",
+        "#265A89"
+      ]
     },
     {
       "author": "Apple",
@@ -1750,7 +3250,14 @@
       "name": "171",
       "thumbUrl": "https://akb0n.imgix.net/ios/171.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/ios/171.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#B6EB2C",
+        "#97C82A",
+        "#7687FF",
+        "#78A824",
+        "#015A24"
+      ]
     },
     {
       "author": "Apple",
@@ -1758,7 +3265,14 @@
       "name": "172",
       "thumbUrl": "https://akb0n.imgix.net/ios/172.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/ios/172.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#B6EB2E",
+        "#98C92A",
+        "#77A825",
+        "#7686FF",
+        "#FB5B57"
+      ]
     },
     {
       "author": "Apple",
@@ -1766,7 +3280,14 @@
       "name": "173",
       "thumbUrl": "https://akb0n.imgix.net/ios/173.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/ios/173.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#4F504F",
+        "#6D6F6E",
+        "#8B8F91",
+        "#A7ADB2",
+        "#C8CFD5"
+      ]
     },
     {
       "author": "Apple",
@@ -1774,7 +3295,14 @@
       "name": "174",
       "thumbUrl": "https://akb0n.imgix.net/ios/174.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/ios/174.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#4E0318",
+        "#2CE9FE",
+        "#2FAFFE",
+        "#FA2E07",
+        "#FC8A2F"
+      ]
     },
     {
       "author": "Apple",
@@ -1782,7 +3310,14 @@
       "name": "175",
       "thumbUrl": "https://akb0n.imgix.net/ios/175.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/ios/175.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#AFB4B3",
+        "#CFD2D1",
+        "#8C9493",
+        "#6B7473",
+        "#4B5453"
+      ]
     },
     {
       "author": "Apple",
@@ -1790,7 +3325,14 @@
       "name": "176",
       "thumbUrl": "https://akb0n.imgix.net/ios/176.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/ios/176.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#B2C8D4",
+        "#5290AB",
+        "#31748F",
+        "#8DADB7",
+        "#E7EBF3"
+      ]
     },
     {
       "author": "Apple",
@@ -1798,7 +3340,14 @@
       "name": "177",
       "thumbUrl": "https://akb0n.imgix.net/ios/177.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/ios/177.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#D1D7CC",
+        "#ABB895",
+        "#92B370",
+        "#4E922F",
+        "#74A94E"
+      ]
     },
     {
       "author": "Apple",
@@ -1806,7 +3355,14 @@
       "name": "178",
       "thumbUrl": "https://akb0n.imgix.net/ios/178.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/ios/178.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#EBAEAF",
+        "#EB7370",
+        "#CE9292",
+        "#FEE7EA",
+        "#B1514D"
+      ]
     },
     {
       "author": "Apple",
@@ -1814,7 +3370,14 @@
       "name": "179",
       "thumbUrl": "https://akb0n.imgix.net/ios/179.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/ios/179.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#CBB393",
+        "#E9D1C7",
+        "#90730E",
+        "#B1922D",
+        "#CAAB50"
+      ]
     },
     {
       "author": "Apple",
@@ -1822,7 +3385,14 @@
       "name": "180",
       "thumbUrl": "https://akb0n.imgix.net/ios/180.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/ios/180.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#8F0202",
+        "#FA0302",
+        "#05EDFE",
+        "#04AFFD",
+        "#F74ED0"
+      ]
     },
     {
       "author": "Apple",
@@ -1830,7 +3400,14 @@
       "name": "181",
       "thumbUrl": "https://akb0n.imgix.net/ios/181.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/ios/181.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#900202",
+        "#064CF9",
+        "#E80308",
+        "#FC2F31",
+        "#F62CB3"
+      ]
     },
     {
       "author": "Apple",
@@ -1838,7 +3415,14 @@
       "name": "182",
       "thumbUrl": "https://akb0n.imgix.net/ios/182.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/ios/182.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#7194D1",
+        "#5070AF",
+        "#091317",
+        "#112B54",
+        "#35548E"
+      ]
     },
     {
       "author": "Apple",
@@ -1846,7 +3430,11 @@
       "name": "183",
       "thumbUrl": "https://akb0n.imgix.net/ios/183.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/ios/183.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#0C0C0E",
+        "#2B2B2F"
+      ]
     },
     {
       "author": "Apple",
@@ -1854,7 +3442,14 @@
       "name": "184",
       "thumbUrl": "https://akb0n.imgix.net/ios/184.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/ios/184.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#4B71C8",
+        "#2C6F2B",
+        "#4AB24F",
+        "#4A4D96",
+        "#323672"
+      ]
     },
     {
       "author": "Apple",
@@ -1862,7 +3457,14 @@
       "name": "185",
       "thumbUrl": "https://akb0n.imgix.net/ios/185.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/ios/185.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#4C72C9",
+        "#4AB24F",
+        "#2C6F2B",
+        "#4B4F95",
+        "#1B4A19"
+      ]
     },
     {
       "author": "Apple",
@@ -1870,7 +3472,14 @@
       "name": "186",
       "thumbUrl": "https://akb0n.imgix.net/ios/186.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/ios/186.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#6DCEEC",
+        "#8DDAD2",
+        "#132FCE",
+        "#050D2E",
+        "#07176F"
+      ]
     },
     {
       "author": "Apple",
@@ -1878,7 +3487,14 @@
       "name": "187",
       "thumbUrl": "https://akb0n.imgix.net/ios/187.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/ios/187.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#020C30",
+        "#01166B",
+        "#8CD0FC",
+        "#6CB2FC",
+        "#5091F1"
+      ]
     },
     {
       "author": "Apple",
@@ -1886,7 +3502,14 @@
       "name": "188",
       "thumbUrl": "https://akb0n.imgix.net/ios/188.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/ios/188.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#31CAAA",
+        "#70DBB1",
+        "#0C142D",
+        "#132CB0",
+        "#2B51B7"
+      ]
     },
     {
       "author": "Apple",
@@ -1894,7 +3517,14 @@
       "name": "189",
       "thumbUrl": "https://akb0n.imgix.net/ios/189.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/ios/189.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#010F10",
+        "#0E322A",
+        "#05104F",
+        "#68B4FB",
+        "#5291EF"
+      ]
     },
     {
       "author": "Apple",
@@ -1902,7 +3532,14 @@
       "name": "190",
       "thumbUrl": "https://akb0n.imgix.net/ios/190.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/ios/190.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#46ACEB",
+        "#000035",
+        "#11B8B8",
+        "#09066F",
+        "#4A38C9"
+      ]
     },
     {
       "author": "Apple",
@@ -1910,7 +3547,14 @@
       "name": "191",
       "thumbUrl": "https://akb0n.imgix.net/ios/191.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/ios/191.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#011015",
+        "#11044D",
+        "#FDF0FE",
+        "#094750",
+        "#51348B"
+      ]
     },
     {
       "author": "Apple",
@@ -1918,7 +3562,14 @@
       "name": "192",
       "thumbUrl": "https://akb0n.imgix.net/ios/192.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/ios/192.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#002235",
+        "#F9BC69",
+        "#F8CF8F",
+        "#FCEED1",
+        "#164A68"
+      ]
     },
     {
       "author": "Apple",
@@ -1926,7 +3577,14 @@
       "name": "193",
       "thumbUrl": "https://akb0n.imgix.net/ios/193.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/ios/193.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#04080A",
+        "#2B1A04",
+        "#042A34",
+        "#FAF5CE",
+        "#4E3513"
+      ]
     },
     {
       "author": "Apple",
@@ -1934,7 +3592,14 @@
       "name": "194",
       "thumbUrl": "https://akb0n.imgix.net/ios/194.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/ios/194.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#D087B4",
+        "#09001B",
+        "#120E4F",
+        "#EFAEBA",
+        "#7050B0"
+      ]
     },
     {
       "author": "Apple",
@@ -1942,7 +3607,14 @@
       "name": "195",
       "thumbUrl": "https://akb0n.imgix.net/ios/195.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/ios/195.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#09060D",
+        "#F8CCFE",
+        "#8E4C71",
+        "#2A2653",
+        "#6B3654"
+      ]
     },
     {
       "author": "Apple",
@@ -1950,7 +3622,14 @@
       "name": "196",
       "thumbUrl": "https://akb0n.imgix.net/ios/196.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/ios/196.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#001926",
+        "#F7AEB0",
+        "#F7CECC",
+        "#01334F",
+        "#0E6D8F"
+      ]
     },
     {
       "author": "Apple",
@@ -1958,7 +3637,14 @@
       "name": "197",
       "thumbUrl": "https://akb0n.imgix.net/ios/197.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/ios/197.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#040A0F",
+        "#310E11",
+        "#D3EEFE",
+        "#032733",
+        "#6F322F"
+      ]
     },
     {
       "author": "Apple",
@@ -1966,7 +3652,14 @@
       "name": "198",
       "thumbUrl": "https://akb0n.imgix.net/ios/198.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/ios/198.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#000019",
+        "#4DB7EC",
+        "#8ADBFE",
+        "#1173DA",
+        "#00164E"
+      ]
     },
     {
       "author": "Apple",
@@ -1974,7 +3667,14 @@
       "name": "199",
       "thumbUrl": "https://akb0n.imgix.net/ios/199.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/ios/199.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#030E13",
+        "#032C31",
+        "#91FEFF",
+        "#034B52",
+        "#016D74"
+      ]
     },
     {
       "author": "Apple",
@@ -1982,7 +3682,14 @@
       "name": "200",
       "thumbUrl": "https://akb0n.imgix.net/ios/200.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/ios/200.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#B691D0",
+        "#0B102D",
+        "#E3A492",
+        "#5147D0",
+        "#312890"
+      ]
     },
     {
       "author": "Apple",
@@ -1990,7 +3697,14 @@
       "name": "201",
       "thumbUrl": "https://akb0n.imgix.net/ios/201.png?ixlib=rb-1.2.1&q=80&w=200",
       "url": "https://raw.githubusercontent.com/akb0n/Mo-Salah-Wallpapers/master/ios/201.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#14070E",
+        "#261533",
+        "#EFD1FC",
+        "#B38FCD",
+        "#4F2B31"
+      ]
     }
   ]
 }
