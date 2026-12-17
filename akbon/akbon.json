@@ -6,7 +6,14 @@
       "name": "Graddy Lines (Blue)",
       "thumbUrl": "https://dl.dropboxusercontent.com/s/sid1eic48rbnopb/20201007_215050_resize_54.jpg?dl=0",
       "url": "https://dl.dropboxusercontent.com/s/vb4w3fdeglp7cgn/20201007_215050.jpg?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#01020A",
+        "#16314E",
+        "#26516F",
+        "#020B43",
+        "#3B81A7"
+      ]
     },
     {
       "author": "PiyushKPV",
@@ -14,7 +21,14 @@
       "name": "Graddy Lines (Red)",
       "thumbUrl": "https://dl.dropboxusercontent.com/s/txj4h28igs8rvej/20201007_215036_resize_43.jpg?dl=0",
       "url": "https://dl.dropboxusercontent.com/s/l3eya8oiv8hm94i/20201007_215036.jpg?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#0B0101",
+        "#44070B",
+        "#73364B",
+        "#542532",
+        "#8F496C"
+      ]
     },
     {
       "author": "PiyushKPV",
@@ -22,7 +36,14 @@
       "name": "Graddy Lines (Purple)",
       "thumbUrl": "https://dl.dropboxusercontent.com/s/sbf7nijnv8w9066/20201007_215018_resize_0.jpg?dl=0",
       "url": "https://dl.dropboxusercontent.com/s/le0i1hkz5jqnxlh/20201007_215018.jpg?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#05010B",
+        "#2C2B52",
+        "#1E0242",
+        "#4A4F8A",
+        "#676AB3"
+      ]
     },
     {
       "author": "PiyushKPV",
@@ -30,7 +51,11 @@
       "name": "Curly Paper (Dark)",
       "thumbUrl": "https://dl.dropboxusercontent.com/s/zkzktbtv6xr6fds/20201007_090016_resize_64.jpg?dl=0",
       "url": "https://dl.dropboxusercontent.com/s/o1vpq9esc2cg3sm/20201007_090016.png?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#B2B2B2",
+        "#F0F0F0"
+      ]
     },
     {
       "author": "PiyushKPV",
@@ -38,7 +63,14 @@
       "name": "Curly Paper (Green)",
       "thumbUrl": "https://dl.dropboxusercontent.com/s/1vzapgnz5hjq02y/20201007_085834_resize_10.jpg?dl=0",
       "url": "https://dl.dropboxusercontent.com/s/10hcw0uvznndohf/20201007_085834.png?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#F0F1F1",
+        "#15D599",
+        "#16ABD3",
+        "#91EACE",
+        "#4EE7B7"
+      ]
     },
     {
       "author": "PiyushKPV",
@@ -46,7 +78,14 @@
       "name": "Curly Paper (Blue)",
       "thumbUrl": "https://dl.dropboxusercontent.com/s/jfzcon7g0qn2u9z/20201007_085823_resize_7.jpg?dl=0",
       "url": "https://dl.dropboxusercontent.com/s/z616srd7rkmh1nk/20201007_085823.png?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#F0F1F1",
+        "#5493FD",
+        "#19D1FE",
+        "#34BCE5",
+        "#A7E7F6"
+      ]
     },
     {
       "author": "PiyushKPV",
@@ -54,7 +93,15 @@
       "name": "Minimo 03",
       "thumbUrl": "https://dl.dropboxusercontent.com/s/zp7y69w5mgncxkt/20200806_232833_resize_76.jpg?dl=0",
       "url": "https://dl.dropboxusercontent.com/s/qb5x0iknd8vjbtv/20200806_232833.png?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#010202",
+        "#00D077",
+        "#242424",
+        "#30E4B3",
+        "#074D30"
+      ],
+      "amoled": true
     },
     {
       "author": "PiyushKPV",
@@ -62,7 +109,15 @@
       "name": "Minimo 02",
       "thumbUrl": "https://dl.dropboxusercontent.com/s/deus1agvuji9hwl/20200806_232817_resize_21.jpg?dl=0",
       "url": "https://dl.dropboxusercontent.com/s/baca05ubq4r8d6q/20200806_232817.png?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#020202",
+        "#FF2F76",
+        "#FF8AB1",
+        "#252424",
+        "#891530"
+      ],
+      "amoled": true
     },
     {
       "author": "PiyushKPV",
@@ -70,7 +125,15 @@
       "name": "Minimo 01",
       "thumbUrl": "https://dl.dropboxusercontent.com/s/7yc3gzdw3bojgsz/20200806_232905_resize_26.jpg?dl=0",
       "url": "https://dl.dropboxusercontent.com/s/2ympmyk4plb351t/20200806_232905.png?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#020202",
+        "#8F55FF",
+        "#252426",
+        "#C4A6FE",
+        "#30254F"
+      ],
+      "amoled": true
     },
     {
       "author": "PiyushKPV",
@@ -78,7 +141,14 @@
       "name": "Bubbly 03",
       "thumbUrl": "https://dl.dropboxusercontent.com/s/o5s8o80jv5z29w0/20200806_231223_resize_19.jpg?dl=0",
       "url": "https://dl.dropboxusercontent.com/s/33fwf07e8em37u7/20200806_231223.png?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#090A0A",
+        "#4ACB8F",
+        "#26BC76",
+        "#154B31",
+        "#0C8D4F"
+      ]
     },
     {
       "author": "PiyushKPV",
@@ -86,7 +156,14 @@
       "name": "Bubbly 02",
       "thumbUrl": "https://dl.dropboxusercontent.com/s/cnaji6rjwhulwpm/20200806_231205_resize_68.jpg?dl=0",
       "url": "https://dl.dropboxusercontent.com/s/tmmzqmsygtvsrou/20200806_231205.png?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#0A0909",
+        "#FE8799",
+        "#522C31",
+        "#EB6A7C",
+        "#AD5965"
+      ]
     },
     {
       "author": "PiyushKPV",
@@ -94,7 +171,14 @@
       "name": "Bubbly 01",
       "thumbUrl": "https://dl.dropboxusercontent.com/s/rey023qrc89jepz/20200806_231149_resize_65.jpg?dl=0",
       "url": "https://dl.dropboxusercontent.com/s/kr06d6kkijryclj/20200806_231149.png?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#09090A",
+        "#9594FE",
+        "#2F2E50",
+        "#6C6CB0",
+        "#49486F"
+      ]
     }
   ]
 }
