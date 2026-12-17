@@ -6,7 +6,14 @@
       "name": "Biker Girl",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/amoled_13432-small_thumb.png",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/amoled_13432.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#020001",
+        "#EC8DA8",
+        "#D466B6",
+        "#F4ADC8",
+        "#B74B97"
+      ]
     },
     {
       "author": "AKB0N",
@@ -14,7 +21,14 @@
       "name": "Green Leaf",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/29_nov_20_small_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/29_nov_20.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#020702",
+        "#90AE05",
+        "#CCD40E",
+        "#104D04",
+        "#306E06"
+      ]
     },
     {
       "author": "AKB0N",
@@ -22,7 +36,15 @@
       "name": "Curls Rainbo",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/jannext_18_resize_14_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/jannext_18.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#030203",
+        "#2C2B2E",
+        "#4D4C4E",
+        "#FEEBD4",
+        "#B2D4FA"
+      ],
+      "amoled": true
     },
     {
       "author": "AKB0N",
@@ -30,7 +52,14 @@
       "name": "Mask Man",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/jannext_17_resize_68_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/jannext_17.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#2C264F",
+        "#6E2B52",
+        "#4D1235",
+        "#4E4973",
+        "#160D2F"
+      ]
     },
     {
       "author": "AKB0N",
@@ -38,7 +67,15 @@
       "name": "OTB",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/jannext_14_resize_40_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/jannext_14.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#010101",
+        "#F7F7F7",
+        "#CFCFCF",
+        "#919191",
+        "#AEAEAE"
+      ],
+      "amoled": true
     },
     {
       "author": "AKB0N",
@@ -46,7 +83,15 @@
       "name": "Retro Naruto",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/jannext_10_resize_9_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/jannext_10.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#030103",
+        "#2D0A2B",
+        "#678E96",
+        "#F3AF2E",
+        "#F89309"
+      ],
+      "amoled": true
     },
     {
       "author": "AKB0N",
@@ -54,7 +99,15 @@
       "name": "Colour Burst",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/jan_3_resize_79_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/jan_3.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#040404",
+        "#2C2834",
+        "#9151B2",
+        "#501150",
+        "#AF6DCD"
+      ],
+      "amoled": true
     },
     {
       "author": "AKB0N",
@@ -62,7 +115,15 @@
       "name": "Feather",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/jan_resize_95_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/jan.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#030202",
+        "#6D584C",
+        "#322D2C",
+        "#97856A",
+        "#CDAF90"
+      ],
+      "amoled": true
     },
     {
       "author": "AKB0N",
@@ -70,7 +131,15 @@
       "name": "Samurai",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/samurai-small_thumb.png",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/samurai.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#000000",
+        "#C50120",
+        "#F9F9F9",
+        "#920116",
+        "#500008"
+      ],
+      "amoled": true
     },
     {
       "author": "AKB0N",
@@ -78,7 +147,15 @@
       "name": "Red Mountain",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/red_mountain-small_thumb.png",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/red_mountain.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#000000",
+        "#2C0201",
+        "#6E0602",
+        "#AF0E02",
+        "#E11302"
+      ],
+      "amoled": true
     },
     {
       "author": "AKB0N",
@@ -86,7 +163,15 @@
       "name": "Orange wave",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/orange_wave-small_thumb.png",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/orange_wave.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#000000",
+        "#FA4E02",
+        "#FC8902",
+        "#CE2E08",
+        "#4F1306"
+      ],
+      "amoled": true
     },
     {
       "author": "AKB0N",
@@ -94,7 +179,15 @@
       "name": "Orange sun",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/orange_sun-small_thumb.png",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/orange_sun.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#000000",
+        "#F19000",
+        "#722C00",
+        "#2C0200",
+        "#D56C00"
+      ],
+      "amoled": true
     },
     {
       "author": "AKB0N",
@@ -102,7 +195,15 @@
       "name": "Orange sun Amoled",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/orange_sun_amoled-small_thumb.png",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/orange_sun_amoled.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#000000",
+        "#EC7049",
+        "#F2B06A",
+        "#7595C9",
+        "#71362A"
+      ],
+      "amoled": true
     },
     {
       "author": "AKB0N",
@@ -110,7 +211,15 @@
       "name": "Knife",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/knife-small_thumb.png",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/knife.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#000000",
+        "#515151",
+        "#6D6D6D",
+        "#2F2F2F",
+        "#F8F8F8"
+      ],
+      "amoled": true
     },
     {
       "author": "AKB0N",
@@ -118,7 +227,15 @@
       "name": "Devil Boy",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/devil_boy-small_thumb.png",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/devil_boy.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#020201",
+        "#4F0806",
+        "#B7B7B7",
+        "#900D08",
+        "#D00F0A"
+      ],
+      "amoled": true
     },
     {
       "author": "AKB0N",
@@ -126,7 +243,14 @@
       "name": "Car.",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/car-small_thumb.png",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/car.jpeg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#0C0B14",
+        "#312C4C",
+        "#4F326B",
+        "#6D358C",
+        "#8D50AF"
+      ]
     },
     {
       "author": "AKB0N",
@@ -134,7 +258,14 @@
       "name": "Bike.",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/bike-small_thumb.png",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/bike.jpeg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#141314",
+        "#2F2E2E",
+        "#4F4F4F",
+        "#6D6D6D",
+        "#D3D3D3"
+      ]
     },
     {
       "author": "AKB0N",
@@ -142,7 +273,14 @@
       "name": "Angry Today",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/angry_today-small_thumb.png",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/angry_today.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#070605",
+        "#322809",
+        "#56480F",
+        "#162A30",
+        "#F0CF29"
+      ]
     },
     {
       "author": "AKB0N",
@@ -150,7 +288,14 @@
       "name": "Angry Bird",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/angry_bird-small_thumb.png",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/angry_bird.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#414244",
+        "#28292B",
+        "#E62D33",
+        "#6B2B2E",
+        "#6B6B6C"
+      ]
     },
     {
       "author": "AKB0N",
@@ -158,7 +303,15 @@
       "name": "Amoled night bat",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/amoled_night_bat-small_thumb.png",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/amoled_night_bat.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#010000",
+        "#C52122",
+        "#540808",
+        "#F8F8F8",
+        "#8E191A"
+      ],
+      "amoled": true
     },
     {
       "author": "AKB0N",
@@ -166,7 +319,14 @@
       "name": "Amoled itachi",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/amoled_itachi-small_thumb.png",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/amoled_itachi.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#000000",
+        "#6D0A0A",
+        "#2F0303",
+        "#AC1313"
+      ],
+      "amoled": true
     },
     {
       "author": "AKB0N",
@@ -174,7 +334,15 @@
       "name": "Amoled car.",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/amoled_car-small_thumb.png",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/amoled_car.jpeg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#060608",
+        "#2F2D52",
+        "#2D1231",
+        "#6F5174",
+        "#0D2F6F"
+      ],
+      "amoled": true
     },
     {
       "author": "AKB0N",
@@ -182,7 +350,15 @@
       "name": "Amoled Batman",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/amoled_batman-small_thumb.png",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/amoled_batman.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#060607",
+        "#282C32",
+        "#4A4E54",
+        "#656C75",
+        "#4B3519"
+      ],
+      "amoled": true
     },
     {
       "author": "AKB0N",
@@ -190,7 +366,14 @@
       "name": "Amoled night bat",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/amoled_itachi_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/amoled_night_bat_1.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#020000",
+        "#2F0404",
+        "#6E1213",
+        "#A51718"
+      ],
+      "amoled": true
     },
     {
       "author": "AKB0N",
@@ -198,7 +381,15 @@
       "name": "Amoled car.",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/amoled_batman_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/amoled_car_1.jpeg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#060607",
+        "#292C32",
+        "#484D54",
+        "#686E75",
+        "#898F96"
+      ],
+      "amoled": true
     },
     {
       "author": "AKB0N",
@@ -206,7 +397,15 @@
       "name": "Road Light",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/ra-1_1_-small_thumb.png",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/ra-1_1.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#020201",
+        "#4D0502",
+        "#2C2C28",
+        "#02142A",
+        "#F5F8F7"
+      ],
+      "amoled": true
     },
     {
       "author": "AKB0N",
@@ -214,7 +413,15 @@
       "name": "Biker",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/ra-1_23_-small_thumb.png",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/ra-1_23.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#010101",
+        "#232222",
+        "#B31D1E",
+        "#722121",
+        "#F91B1C"
+      ],
+      "amoled": true
     },
     {
       "author": "AKB0N",
@@ -222,7 +429,15 @@
       "name": "Zig Ziag",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/ra-1_21_-small_thumb.png",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/ra-1_21.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#020002",
+        "#0445D0",
+        "#B101B1",
+        "#D20204",
+        "#2C0204"
+      ],
+      "amoled": true
     },
     {
       "author": "AKB0N",
@@ -230,7 +445,14 @@
       "name": "Amoled Abstract",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/ra-1_20_-small_thumb.png",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/ra-1_20.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#020104",
+        "#05042E",
+        "#2D0A05",
+        "#07156C",
+        "#AF0D11"
+      ]
     },
     {
       "author": "AKB0N",
@@ -238,7 +460,15 @@
       "name": "Shape",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/ra-1_14_-small_thumb.png",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/ra-1_14.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#01030C",
+        "#300719",
+        "#AF0E53",
+        "#700930",
+        "#F46F2A"
+      ],
+      "amoled": true
     },
     {
       "author": "AKB0N",
@@ -246,7 +476,15 @@
       "name": "Goku",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/ra-1_11_-small_thumb.png",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/ra-1_11.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#010101",
+        "#2A190A",
+        "#515050",
+        "#B46B36",
+        "#71482C"
+      ],
+      "amoled": true
     },
     {
       "author": "AKB0N",
@@ -254,7 +492,14 @@
       "name": "Abstract",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/ra-1_9_-small_thumb.png",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/ra-1_9.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#02010E",
+        "#0F2EAE",
+        "#051278",
+        "#2C45CD",
+        "#7159E6"
+      ]
     },
     {
       "author": "AKB0N",
@@ -262,7 +507,15 @@
       "name": "Neon",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/ra-1_7_-small_thumb.png",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/ra-1_7.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#030404",
+        "#1A2D2E",
+        "#2A4C4D",
+        "#376B69",
+        "#502828"
+      ],
+      "amoled": true
     },
     {
       "author": "AKB0N",
@@ -270,7 +523,15 @@
       "name": "Orange Flasg",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/ra-1_5_-small_thumb.png",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/ra-1_5.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#000000",
+        "#FB9102",
+        "#CF3402",
+        "#B10F02",
+        "#2F0802"
+      ],
+      "amoled": true
     },
     {
       "author": "AKB0N",
@@ -278,7 +539,14 @@
       "name": "Red Amoled",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/ra-1_4_-small_thumb.png",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/ra-1_4.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#010000",
+        "#710808",
+        "#2F0404",
+        "#B00B0B"
+      ],
+      "amoled": true
     },
     {
       "author": "AKB0N",
@@ -286,7 +554,15 @@
       "name": "REd & Black",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/ra-1_3_-small_thumb.png",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/ra-1_3.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#050505",
+        "#2E2E2E",
+        "#474748",
+        "#900505",
+        "#4E0303"
+      ],
+      "amoled": true
     },
     {
       "author": "AKB0N",
@@ -294,7 +570,14 @@
       "name": "Paint",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/ra-1_2_-small_thumb.png",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/ra-1_2.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#010001",
+        "#2F2A86",
+        "#2956E4",
+        "#0C0C2F",
+        "#E50389"
+      ]
     },
     {
       "author": "AKB0N",
@@ -302,7 +585,15 @@
       "name": "L Letter",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/r_6_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/6.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#040807",
+        "#EDD2B0",
+        "#D3B192",
+        "#71554E",
+        "#313329"
+      ],
+      "amoled": true
     },
     {
       "author": "BuffyWalls",
@@ -310,7 +601,15 @@
       "name": "Amoled Mask",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/20210622_232301_resize_59_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/20210622_232301.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#050608",
+        "#11304B",
+        "#2D5170",
+        "#346B95",
+        "#538BB6"
+      ],
+      "amoled": true
     },
     {
       "author": "BuffyWalls",
@@ -318,7 +617,15 @@
       "name": "Amoled Apple",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/20210622_232223_resize_69_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/20210622_232223.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#010001",
+        "#33070B",
+        "#622C33",
+        "#948C6A",
+        "#736D57"
+      ],
+      "amoled": true
     },
     {
       "author": "BuffyWalls",
@@ -326,7 +633,15 @@
       "name": "Amoled Thought",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/20210622_232059_resize_17_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/20210622_232059.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#010103",
+        "#757686",
+        "#131826",
+        "#565966",
+        "#363747"
+      ],
+      "amoled": true
     },
     {
       "author": "BuffyWalls",
@@ -334,7 +649,15 @@
       "name": "Amoled Car",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/20210622_232328_resize_9_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/20210622_232328.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#010602",
+        "#174B29",
+        "#32724A",
+        "#519069",
+        "#90AA97"
+      ],
+      "amoled": true
     },
     {
       "author": "AKB0N",
@@ -342,7 +665,13 @@
       "name": "Scorpion",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/scorpion-mortal-kombat-dark-minimal-5k-cj-1080x2280-small_thumb.png",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/scorpion-mortal-kombat-dark-minimal-5k-cj-1080x2280.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#1A1A1A",
+        "#4D4D4D",
+        "#686868",
+        "#888989"
+      ]
     },
     {
       "author": "AKB0N",
@@ -350,7 +679,15 @@
       "name": "Rocket space mini",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/rocket-space-minimal-5k-7b-1080x2160-small_thumb.png",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/rocket-space-minimal-5k-7b-1080x2160.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#08070B",
+        "#281330",
+        "#4C1910",
+        "#47454F",
+        "#8D6BB5"
+      ],
+      "amoled": true
     },
     {
       "author": "AKB0N",
@@ -358,7 +695,15 @@
       "name": "Venom",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/venom-amoled-4k-k4-1080x2160-small.png",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/venom-amoled-4k-k4-1080x2160-small.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#080808",
+        "#2D2F2F",
+        "#F7F7F7",
+        "#52504E",
+        "#8F8E8E"
+      ],
+      "amoled": true
     },
     {
       "author": "Justin maller",
@@ -366,7 +711,15 @@
       "name": "Wolf",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/wolf-minimal-justin-maller-4k-at-1080x2160-small_thumb.png",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/wolf-minimal-justin-maller-4k-at-1080x2160.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#010101",
+        "#2E0D0B",
+        "#4E2D27",
+        "#544C4E",
+        "#500F4D"
+      ],
+      "amoled": true
     },
     {
       "author": "Justin maller",
@@ -374,7 +727,15 @@
       "name": "Bear",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/bear-justin-maller-4k-f1-1080x2160-small_thumb.png",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/bear-justin-maller-4k-f1-1080x2160.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#010101",
+        "#2E0B05",
+        "#0C2B16",
+        "#11502E",
+        "#702C0A"
+      ],
+      "amoled": true
     },
     {
       "author": "AKB0N",
@@ -382,7 +743,15 @@
       "name": "Batman",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/batman-amoled-0a-1080x2160-small_thumb.png",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/batman-amoled-0a-1080x2160.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#010101",
+        "#2C3032",
+        "#4C5153",
+        "#6B6E6F",
+        "#8A8C8D"
+      ],
+      "amoled": true
     },
     {
       "author": "AKB0N",
@@ -390,7 +759,14 @@
       "name": "Doctor stranger",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/doctor-strange-minimal-5k-5m-1080x2160-small_thumb.png",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/doctor-strange-minimal-5k-5m-1080x2160.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#181919",
+        "#6F1915",
+        "#AE130E",
+        "#D0362E",
+        "#502F2A"
+      ]
     },
     {
       "author": "AKB0N",
@@ -398,7 +774,15 @@
       "name": "Marshmello",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/marshmello-dark-minimal-5k-81-1080x2160-small_thumb.png",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/marshmello-dark-minimal-5k-81-1080x2160.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#000000",
+        "#53524F",
+        "#706F6D",
+        "#F7F7F5",
+        "#333231"
+      ],
+      "amoled": true
     },
     {
       "author": "Amoled",
@@ -406,7 +790,15 @@
       "name": "Amoled 75",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/40_resize_2_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/40.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#020101",
+        "#322B0A",
+        "#52480F",
+        "#746B32",
+        "#958B4D"
+      ],
+      "amoled": true
     },
     {
       "author": "Amoled",
@@ -414,7 +806,15 @@
       "name": "Amoled 85",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/41_resize_55_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/41.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#020203",
+        "#090D2D",
+        "#07106C",
+        "#6D6F72",
+        "#2D2E32"
+      ],
+      "amoled": true
     },
     {
       "author": "Amoled",
@@ -422,7 +822,15 @@
       "name": "Amoled 74",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/42_resize_1_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/42.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#040202",
+        "#2E0405",
+        "#6E0A0A",
+        "#AE0E0F",
+        "#6A2F2F"
+      ],
+      "amoled": true
     },
     {
       "author": "Amoled",
@@ -430,7 +838,15 @@
       "name": "Amoled 83",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/43_resize_43_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/43.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#020301",
+        "#102F08",
+        "#2D4F25",
+        "#2A902D",
+        "#4F6C03"
+      ],
+      "amoled": true
     },
     {
       "author": "Amoled",
@@ -438,7 +854,15 @@
       "name": "Amoled 82",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/44_resize_93_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/44.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#020203",
+        "#052F0A",
+        "#114F2C",
+        "#2C702F",
+        "#308D50"
+      ],
+      "amoled": true
     },
     {
       "author": "Amoled",
@@ -446,7 +870,15 @@
       "name": "Amoled 81",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/45_resize_35_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/45.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#030202",
+        "#2C0F0A",
+        "#AC958F",
+        "#69120B",
+        "#524E4C"
+      ],
+      "amoled": true
     },
     {
       "author": "Amoled",
@@ -454,7 +886,15 @@
       "name": "Amoled 80",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/46_resize_73_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/46.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#020201",
+        "#4F300C",
+        "#2C0D02",
+        "#6F4D10",
+        "#8D7030"
+      ],
+      "amoled": true
     },
     {
       "author": "Amoled",
@@ -462,7 +902,15 @@
       "name": "Amoled 79",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/47_resize_21_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/47.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#020203",
+        "#020C2C",
+        "#0E4F6F",
+        "#2D7090",
+        "#09304E"
+      ],
+      "amoled": true
     },
     {
       "author": "Amoled",
@@ -470,7 +918,15 @@
       "name": "Amoled 78",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/48_resize_63_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/48.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#040202",
+        "#2F0403",
+        "#6E0C0B",
+        "#AB1411",
+        "#AD4B2E"
+      ],
+      "amoled": true
     },
     {
       "author": "Amoled",
@@ -478,7 +934,15 @@
       "name": "Amoled 77",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/49_resize_1_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/49.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#010301",
+        "#092D09",
+        "#2D6F2E",
+        "#106C0F",
+        "#F6FA30"
+      ],
+      "amoled": true
     },
     {
       "author": "Amoled",
@@ -486,7 +950,15 @@
       "name": "Amoled 76",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/50_resize_36_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/50.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#010001",
+        "#170528",
+        "#4C3251",
+        "#340C49",
+        "#6D5072"
+      ],
+      "amoled": true
     },
     {
       "author": "Amoled",
@@ -494,7 +966,15 @@
       "name": "Amoled 73",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/super_4.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/super_4.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#020202",
+        "#2D2D2C",
+        "#4F4E4D",
+        "#706F6F",
+        "#908E8D"
+      ],
+      "amoled": true
     },
     {
       "author": "Amoled",
@@ -502,7 +982,15 @@
       "name": "Amoled 72",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/amoled_72_resize_91_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/super_7.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#0C0B0B",
+        "#2F2B27",
+        "#6C4B35",
+        "#926B4F",
+        "#B08669"
+      ],
+      "amoled": true
     },
     {
       "author": "Amoled",
@@ -510,7 +998,15 @@
       "name": "Amoled 71",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/amoled_71_resize_28_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/super_8.png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#0B0B0B",
+        "#493353",
+        "#352D2D",
+        "#74558A",
+        "#736852"
+      ],
+      "amoled": true
     },
     {
       "author": "Amoled",
@@ -518,7 +1014,15 @@
       "name": "Amoled 70",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/amoled_70_resize_35_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/dbz_04.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#030203",
+        "#0C1429",
+        "#2E1210",
+        "#6E388D",
+        "#2D2D34"
+      ],
+      "amoled": true
     },
     {
       "author": "Amoled",
@@ -526,7 +1030,15 @@
       "name": "Amoled 69",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/amoled_69_resize_77_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/dbz_07.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#030202",
+        "#2F2F2F",
+        "#4F504F",
+        "#6F6F6E",
+        "#8E8E8B"
+      ],
+      "amoled": true
     },
     {
       "author": "Amoled",
@@ -534,7 +1046,15 @@
       "name": "Amoled 68",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/amoled_68_resize_95_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/dbz_10.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#0E030B",
+        "#30102C",
+        "#512F4B",
+        "#72306A",
+        "#8D6F8F"
+      ],
+      "amoled": true
     },
     {
       "author": "Amoled",
@@ -542,7 +1062,15 @@
       "name": "Amoled 67",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/amoled_67_resize_96_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/dbz_08.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#060201",
+        "#4C0C0B",
+        "#4D332D",
+        "#8B1214",
+        "#F6F6F6"
+      ],
+      "amoled": true
     },
     {
       "author": "Amoled",
@@ -550,7 +1078,15 @@
       "name": "Amoled 66",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/amoled_66_resize_22_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/dbz_06.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#030203",
+        "#2B0C10",
+        "#2E2A31",
+        "#4853CE",
+        "#6D91F0"
+      ],
+      "amoled": true
     },
     {
       "author": "Amoled",
@@ -558,7 +1094,15 @@
       "name": "Amoled 65",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/amoled_65_resize_59_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/dbz_09.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#020203",
+        "#2D2F2F",
+        "#4D4F4F",
+        "#8F9191",
+        "#6F7171"
+      ],
+      "amoled": true
     },
     {
       "author": "Amoled",
@@ -566,7 +1110,15 @@
       "name": "Amoled 64",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/amoled_64_resize_76_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/dbz_11.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#010102",
+        "#F3F5F8",
+        "#334B72",
+        "#2E3133",
+        "#D1D8E8"
+      ],
+      "amoled": true
     },
     {
       "author": "Amoled",
@@ -574,7 +1126,15 @@
       "name": "Amoled 63",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/amoled_63_resize_87_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/dbz_02.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#030101",
+        "#2F0409",
+        "#6D0917",
+        "#B26D74",
+        "#D18B92"
+      ],
+      "amoled": true
     },
     {
       "author": "Amoled",
@@ -582,7 +1142,15 @@
       "name": "Amoled 62",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/amoled_62_resize_85_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/dbz_12.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#040303",
+        "#322E2A",
+        "#534831",
+        "#91746C",
+        "#73674D"
+      ],
+      "amoled": true
     },
     {
       "author": "Amoled",
@@ -590,7 +1158,15 @@
       "name": "Amoled 61",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/amoled_61_resize_5_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/dbz_03.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#020305",
+        "#08AFF8",
+        "#0E2831",
+        "#0A516F",
+        "#0D6F8F"
+      ],
+      "amoled": true
     },
     {
       "author": "Amoled",
@@ -598,7 +1174,15 @@
       "name": "Amoled 60",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/amoled_60_resize_9_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/dbz_01.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#020303",
+        "#2C2F30",
+        "#6D6F71",
+        "#4E5152",
+        "#8B8F90"
+      ],
+      "amoled": true
     },
     {
       "author": "Amoled",
@@ -606,7 +1190,15 @@
       "name": "Amoled 59",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/amoled_59_resize_56_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/dbz_16.jpeg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#020001",
+        "#F86795",
+        "#2F040A",
+        "#B1EFF7",
+        "#D24B74"
+      ],
+      "amoled": true
     },
     {
       "author": "Amoled",
@@ -614,7 +1206,15 @@
       "name": "Amoled 58",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/dbz_13.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/dbz_13.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#020204",
+        "#0E142A",
+        "#2C314E",
+        "#4E4F51",
+        "#F4F8F9"
+      ],
+      "amoled": true
     },
     {
       "author": "Amoled",
@@ -622,7 +1222,15 @@
       "name": "Amoled 57",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/amoled_57_resize_45_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/dbz_15.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#030103",
+        "#2A0D31",
+        "#50106D",
+        "#8F722F",
+        "#AF8D36"
+      ],
+      "amoled": true
     },
     {
       "author": "Amoled",
@@ -630,7 +1238,15 @@
       "name": "Amoled 56",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/amoled_56_resize_56_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/dbz_05.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#030406",
+        "#132732",
+        "#2C4754",
+        "#706F70",
+        "#908F91"
+      ],
+      "amoled": true
     },
     {
       "author": "Amoled ",
@@ -638,7 +1254,15 @@
       "name": "Amoled 55",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/amoled_55_resize_33_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/mickey_mouse-900ef218-11ba-446f-ac26-0972d8bbba9c6450.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#020101",
+        "#D3B796",
+        "#2F2E2D",
+        "#6D584A",
+        "#AA9A88"
+      ],
+      "amoled": true
     },
     {
       "author": "Amoled",
@@ -646,7 +1270,15 @@
       "name": "Amoled 54",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/mickey_mouse-900ef218-11ba-446f-ac26-0972d8bbba9c6450_1.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/mickey_mouse-900ef218-11ba-446f-ac26-0972d8bbba9c6450_1.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#020101",
+        "#D3B795",
+        "#2E2E2D",
+        "#AE9B87",
+        "#766655"
+      ],
+      "amoled": true
     },
     {
       "author": "Amoled",
@@ -654,7 +1286,15 @@
       "name": "Amoled 53",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/amoled_53_resize_99_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/cartoon_1.jpeg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#020202",
+        "#706F6E",
+        "#302F2E",
+        "#51504F",
+        "#92908E"
+      ],
+      "amoled": true
     },
     {
       "author": "Amoled",
@@ -662,7 +1302,15 @@
       "name": "Amoled 52",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/cartoon_3.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/cartoon_3.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#060508",
+        "#2E2D31",
+        "#4C4B4F",
+        "#6D6C70",
+        "#8E8D91"
+      ],
+      "amoled": true
     },
     {
       "author": "Amoled",
@@ -670,7 +1318,15 @@
       "name": "Amoled 51",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/amoled_51_resize_23_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/img_4599.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#010102",
+        "#14292E",
+        "#2A120E",
+        "#53362D",
+        "#6C534B"
+      ],
+      "amoled": true
     },
     {
       "author": "Amoled ",
@@ -678,7 +1334,15 @@
       "name": "Amoled 50",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/amoled_50_resize_90_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/img_5610.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#010101",
+        "#8E6F52",
+        "#FBF9F6",
+        "#B18C6E",
+        "#D3AC90"
+      ],
+      "amoled": true
     },
     {
       "author": "Amoled",
@@ -686,7 +1350,15 @@
       "name": "Amoled 49",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/amoled_49_resize_52_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/superheroes_12.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#060608",
+        "#302F2F",
+        "#504F50",
+        "#6F6F70",
+        "#908E8F"
+      ],
+      "amoled": true
     },
     {
       "author": "Amoled",
@@ -694,7 +1366,15 @@
       "name": "Amoled 48",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/amoled_48_resize_14_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/1_15.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#050506",
+        "#2A2B32",
+        "#4B4A53",
+        "#6C6B75",
+        "#8D8C95"
+      ],
+      "amoled": true
     },
     {
       "author": "Amoled",
@@ -702,7 +1382,15 @@
       "name": "Amoled 47",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/amoled_47_resize_70_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/1_17.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#040807",
+        "#2A2F17",
+        "#4E532F",
+        "#6E7247",
+        "#B1B076"
+      ],
+      "amoled": true
     },
     {
       "author": "Amoled",
@@ -710,7 +1398,15 @@
       "name": "Amoled 46",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/amoled_46_resize_22_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/1_18.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#010102",
+        "#040F2A",
+        "#07334E",
+        "#4EB0CE",
+        "#2E2E31"
+      ],
+      "amoled": true
     },
     {
       "author": "Amoled",
@@ -718,7 +1414,15 @@
       "name": "Amoled 45",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/amoled_45_resize_78_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/1_19.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#010101",
+        "#2F2F2F",
+        "#4F4F4F",
+        "#6E6E6E",
+        "#8E8E8E"
+      ],
+      "amoled": true
     },
     {
       "author": "Amoled",
@@ -726,7 +1430,15 @@
       "name": "Amoled 44",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/amoled_44_resize_24_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/1_22.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#0B0B0B",
+        "#153131",
+        "#2C504E",
+        "#4A756D",
+        "#54A68E"
+      ],
+      "amoled": true
     },
     {
       "author": "Amoled",
@@ -734,7 +1446,15 @@
       "name": "Amoled 43",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/amoled_43_resize_72_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/1_1.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#010101",
+        "#4C526D",
+        "#2D2D34",
+        "#6B7193",
+        "#6E3271"
+      ],
+      "amoled": true
     },
     {
       "author": "Amoled",
@@ -742,7 +1462,15 @@
       "name": "Amoled 42",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/amoled_42_resize_25_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/1_2.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#020302",
+        "#2D3230",
+        "#505351",
+        "#318E74",
+        "#084937"
+      ],
+      "amoled": true
     },
     {
       "author": "Amoled",
@@ -750,7 +1478,15 @@
       "name": "Amoled 41",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/amoled_41_resize_92_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/1_4.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#010101",
+        "#2B2C2D",
+        "#D61317",
+        "#580302",
+        "#47454A"
+      ],
+      "amoled": true
     },
     {
       "author": "Amoled",
@@ -758,7 +1494,15 @@
       "name": "Amoled 40",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/amoled_40_resize_38_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/1_6.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#010002",
+        "#0F0B2D",
+        "#4A0E32",
+        "#6EB16D",
+        "#17314D"
+      ],
+      "amoled": true
     },
     {
       "author": "Amoled",
@@ -766,7 +1510,15 @@
       "name": "Batman 1",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/batman_1_resize_48_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/1_9.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#010101",
+        "#919191",
+        "#AEAEAE",
+        "#4E4E4E",
+        "#6F6F6F"
+      ],
+      "amoled": true
     },
     {
       "author": "Amoled",
@@ -774,7 +1526,15 @@
       "name": "Pikachu",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/pikachu_resize_62_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Amoled/Dropbox/orsrc56215.jpg?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#010102",
+        "#070B30",
+        "#EEB050",
+        "#2F0B0A",
+        "#0E196B"
+      ],
+      "amoled": true
     },
     {
       "author": "Amoled",
@@ -782,7 +1542,15 @@
       "name": "Amoled 39",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/amoled_39_resize_83_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Amoled/Dropbox/RoseLeopard_temp.png?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#010101",
+        "#8E0E15",
+        "#B38B4A",
+        "#906B31",
+        "#2D0904"
+      ],
+      "amoled": true
     },
     {
       "author": "Amoled",
@@ -790,7 +1558,15 @@
       "name": "Amoled 38",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/amoled_38_resize_41_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Amoled/Dropbox/SkullButtefly_temp.png?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#010002",
+        "#B18ECE",
+        "#8F71AF",
+        "#D29AE7",
+        "#6B518E"
+      ],
+      "amoled": true
     },
     {
       "author": "Amoled",
@@ -798,7 +1574,15 @@
       "name": "Amoled 37",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/amoled_37_resize_16_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Amoled/Dropbox/G10.png?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#020000",
+        "#2C0712",
+        "#6E1432",
+        "#8D2649",
+        "#DA2C66"
+      ],
+      "amoled": true
     },
     {
       "author": "Amoled",
@@ -806,7 +1590,15 @@
       "name": "Amoled 34",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/amoled_34_resize_86_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Amoled/Dropbox/G06.png?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#020101",
+        "#30050A",
+        "#71060D",
+        "#A80714",
+        "#511825"
+      ],
+      "amoled": true
     },
     {
       "author": "Amoled",
@@ -814,7 +1606,15 @@
       "name": "Amoled 33",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/amoled_33_resize_34_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Amoled/Dropbox/G05.png?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#020101",
+        "#2D1614",
+        "#51302D",
+        "#91908F",
+        "#535050"
+      ],
+      "amoled": true
     },
     {
       "author": "Amoled",
@@ -822,7 +1622,15 @@
       "name": "Amoled 32",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/amoled_32_resize_91_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Amoled/Dropbox/G04.png?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#020101",
+        "#4E4738",
+        "#2C2619",
+        "#716852",
+        "#978865"
+      ],
+      "amoled": true
     },
     {
       "author": "Amoled",
@@ -830,7 +1638,15 @@
       "name": "Amoled 31",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/amoled_31_resize_43_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Amoled/Dropbox/G03.png?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#010001",
+        "#300A2B",
+        "#4F1548",
+        "#A7478E",
+        "#822D6F"
+      ],
+      "amoled": true
     },
     {
       "author": "Amoled",
@@ -838,7 +1654,15 @@
       "name": "Amoled 30",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/amoled_30_resize_92_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Amoled/Dropbox/G01.png?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#030103",
+        "#290C33",
+        "#451654",
+        "#74318C",
+        "#954DAF"
+      ],
+      "amoled": true
     },
     {
       "author": "Amoled",
@@ -846,7 +1670,15 @@
       "name": "Amoled 28",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/amoled_28_resize_1_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Amoled/Dropbox/G3.png?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#010201",
+        "#102F10",
+        "#2A512C",
+        "#2F8B34",
+        "#0F6E13"
+      ],
+      "amoled": true
     },
     {
       "author": "Amoled",
@@ -854,7 +1686,14 @@
       "name": "Amoled 27",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/amoled_27_resize_51_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Amoled/Dropbox/G4.png?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#020000",
+        "#2F0608",
+        "#6F0913",
+        "#AA081B"
+      ],
+      "amoled": true
     },
     {
       "author": "Amoled",
@@ -862,7 +1701,14 @@
       "name": "Amoled 26",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/amoled_26_resize_1_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Amoled/Dropbox/G0.png?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#020100",
+        "#30070A",
+        "#710912",
+        "#A70715"
+      ],
+      "amoled": true
     },
     {
       "author": "Amoled",
@@ -870,7 +1716,15 @@
       "name": "Amoled 25",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/amoled_25_resize_49_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Amoled/Dropbox/G1.png?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#010202",
+        "#142F29",
+        "#2D554C",
+        "#50AC96",
+        "#347667"
+      ],
+      "amoled": true
     },
     {
       "author": "Amoled",
@@ -878,7 +1732,15 @@
       "name": "Amoled 24",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/amoled_24_resize_11_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/1_7.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#020201",
+        "#2D1609",
+        "#35512B",
+        "#8F4D2B",
+        "#6E2E13"
+      ],
+      "amoled": true
     },
     {
       "author": "Amoled",
@@ -886,7 +1748,15 @@
       "name": "Amoled Lion",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/amoled_lion_resize_96_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/73802.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#01010C",
+        "#02024D",
+        "#300A53",
+        "#51196D",
+        "#2C0E91"
+      ],
+      "amoled": true
     },
     {
       "author": "Amoled",
@@ -894,7 +1764,15 @@
       "name": "Amoled 21",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/amoled_21_resize_31_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Category/Amoled/Dropbox/IMG_20200520_171123_019.jpeg?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#050307",
+        "#52496E",
+        "#37314D",
+        "#77668D",
+        "#9378A8"
+      ],
+      "amoled": true
     },
     {
       "author": "AKB0N",
@@ -902,7 +1780,12 @@
       "name": "Amoled 20",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/amoled_20_resize_82_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/amoled-phone-wallpaper-136-1080x2340.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#050404",
+        "#2E0E0E"
+      ],
+      "amoled": true
     },
     {
       "author": "AKB0N",
@@ -910,7 +1793,15 @@
       "name": "Amoled 19",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/amoled_19_resize_44_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/amoled-phone-wallpaper-114-1080x2340.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#000201",
+        "#376C4B",
+        "#548F69",
+        "#174C2D",
+        "#052A15"
+      ],
+      "amoled": true
     },
     {
       "author": "AKB0N",
@@ -918,7 +1809,15 @@
       "name": "Amoled 18",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/amoled_18_resize_98_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/amoled-phone-wallpaper-111-1080x2340.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#030103",
+        "#2C090B",
+        "#082B0B",
+        "#0B094B",
+        "#6B0E13"
+      ],
+      "amoled": true
     },
     {
       "author": "AKB0N",
@@ -926,7 +1825,15 @@
       "name": "Amoled 17",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/amoled_17_resize_47_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/amoled-phone-wallpaper-103-1080x2340.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#020305",
+        "#272B2F",
+        "#0D2C50",
+        "#0D4993",
+        "#2E4F74"
+      ],
+      "amoled": true
     },
     {
       "author": "AKB0N",
@@ -934,7 +1841,15 @@
       "name": "Amoled 16",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/amoled_16_resize_0_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/amoled-phone-wallpaper-098-1080x2340.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#080609",
+        "#122951",
+        "#0D52AE",
+        "#2E4B6F",
+        "#1390EB"
+      ],
+      "amoled": true
     },
     {
       "author": "AKB0N",
@@ -942,7 +1857,15 @@
       "name": "Amoled 15",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/amoled_15_resize_39_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/amoled-phone-wallpaper-096-1080x2340.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#010003",
+        "#0B092F",
+        "#4E1432",
+        "#522E6D",
+        "#8F2D50"
+      ],
+      "amoled": true
     },
     {
       "author": "AKB0N",
@@ -950,7 +1873,15 @@
       "name": "Amoled 14 ",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/amoled_14_resize_57_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/amoled-phone-wallpaper-083-1080x2340.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#020101",
+        "#B38A08",
+        "#8C720F",
+        "#D6A70C",
+        "#6A550A"
+      ],
+      "amoled": true
     },
     {
       "author": "AKB0N",
@@ -958,7 +1889,13 @@
       "name": " Amoled 13",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/amoled_13_resize_43_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/amoled-phone-wallpaper-077-1080x2340.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#10030B",
+        "#362813",
+        "#524B2C",
+        "#726B46"
+      ]
     },
     {
       "author": "AKB0N",
@@ -966,7 +1903,15 @@
       "name": "Amoled 12",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/amoled_12_resize_75_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/amoled-phone-wallpaper-061-1080x2340.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#030204",
+        "#E96E6F",
+        "#B44C6F",
+        "#8D3755",
+        "#D85088"
+      ],
+      "amoled": true
     },
     {
       "author": "AKB0N",
@@ -974,7 +1919,15 @@
       "name": "Amoled 11",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/amoled_11_resize_21_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/amoled-phone-wallpaper-058-1080x2340.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#050A06",
+        "#362D26",
+        "#AD9789",
+        "#675145",
+        "#766E68"
+      ],
+      "amoled": true
     },
     {
       "author": "AKB0N",
@@ -982,7 +1935,15 @@
       "name": "Amoled 10",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/amoled_10_resize_61_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/amoled-phone-wallpaper-038-1080x2340.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#040203",
+        "#2F0A0C",
+        "#0E2934",
+        "#552618",
+        "#331248"
+      ],
+      "amoled": true
     },
     {
       "author": "AKB0N",
@@ -990,7 +1951,15 @@
       "name": "Amoled 09",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/amoled_09_resize_93_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/amoled-phone-wallpaper-057-1080x2340.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#010101",
+        "#352C25",
+        "#554638",
+        "#786656",
+        "#91530D"
+      ],
+      "amoled": true
     },
     {
       "author": "AKB0N",
@@ -998,7 +1967,15 @@
       "name": "Amoled 08",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/amoled_08_resize_25_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/amoled-phone-wallpaper-037-1080x2340.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#050605",
+        "#292C30",
+        "#4A4E54",
+        "#898E93",
+        "#6B7075"
+      ],
+      "amoled": true
     },
     {
       "author": "AKB0N",
@@ -1006,7 +1983,15 @@
       "name": "Amoled 07 ",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/amoled_07_resize_6_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/amoled-phone-wallpaper-032-1080x2340.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#02060D",
+        "#2A182D",
+        "#50314F",
+        "#6F5070",
+        "#302E6C"
+      ],
+      "amoled": true
     },
     {
       "author": "AKB0N",
@@ -1014,7 +1999,15 @@
       "name": "Amoled 06",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/amoled_06_resize_75_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/amoled-phone-wallpaper-029-1080x2340.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#020102",
+        "#300205",
+        "#AE0809",
+        "#090E2E",
+        "#6F0505"
+      ],
+      "amoled": true
     },
     {
       "author": "AKB0N",
@@ -1022,7 +2015,15 @@
       "name": "Amoled 05",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/amoled_05_resize_35_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/amoled-phone-wallpaper-312-1080x2340.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#020103",
+        "#FCFBFC",
+        "#191128",
+        "#CB0EF2",
+        "#B32BD2"
+      ],
+      "amoled": true
     },
     {
       "author": "AKB0N",
@@ -1030,7 +2031,13 @@
       "name": "Amoled 04",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/amoled_04_resize_81_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/amoled-phone-wallpaper-011-1080x2340.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#050505",
+        "#2C2C2C",
+        "#464646"
+      ],
+      "amoled": true
     },
     {
       "author": "AKB0N",
@@ -1038,7 +2045,11 @@
       "name": "Amoled 03",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/amoled_03_resize_24_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/amoled-phone-wallpaper-003-1080x2340.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#070707"
+      ],
+      "amoled": true
     },
     {
       "author": "AKB0N",
@@ -1046,7 +2057,15 @@
       "name": "Amoled 02",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/amoled_02_resize_73_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/amoled-phone-wallpaper-002-1080x2340.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#010004",
+        "#292B6F",
+        "#0C0C2E",
+        "#6A5590",
+        "#274D95"
+      ],
+      "amoled": true
     },
     {
       "author": "AKB0N",
@@ -1054,7 +2073,15 @@
       "name": "Amoled 01",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/amoled_01_resize_20_thumb.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/Mo-Salah-Wallpapers/master/darkamoled/amoled-phone-wallpaper-001-1080x2340.jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#010201",
+        "#2F6A4A",
+        "#142D29",
+        "#48706D",
+        "#49182B"
+      ],
+      "amoled": true
     }
   ]
 }
