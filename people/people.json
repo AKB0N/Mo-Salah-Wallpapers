@@ -6,7 +6,14 @@
       "name": "Lana Del Rey",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/29%20nov%20(10)%20small.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/29%20nov%20(10).png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#512A13",
+        "#B08A57",
+        "#708F90",
+        "#744B2B",
+        "#C9A976"
+      ]
     },
     {
       "author": "AKB0N",
@@ -14,7 +21,14 @@
       "name": "Camila Cabello",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/29%20nov%20(9)%20small.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/29%20nov%20(9).png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#D7DAD3",
+        "#322E0D",
+        "#120C0A",
+        "#D18E6F",
+        "#E6AB8B"
+      ]
     },
     {
       "author": "AKB0N",
@@ -22,7 +36,14 @@
       "name": "Peyton List",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/amoled_wallpapers/main/jannext%20(13)_resize_85.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/amoled_wallpapers/main/jannext%20(13).jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#B7B2AF",
+        "#D0CDC5",
+        "#CC9276",
+        "#E6B197",
+        "#978C8B"
+      ]
     },
     {
       "author": "AKB0N",
@@ -30,7 +51,14 @@
       "name": "Forspoken",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/amoled_wallpapers/main/jannext%20(2)_resize_0.jpg",
       "url": "https://raw.githubusercontent.com/AKB0N/amoled_wallpapers/main/jannext%20(2).jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#080508",
+        "#1A162A",
+        "#312A4D",
+        "#502D2B",
+        "#564B8C"
+      ]
     },
     {
       "author": "People",
@@ -38,7 +66,14 @@
       "name": "Mask Man",
       "thumbUrl": "https://dl.dropboxusercontent.com/s/s1m0q2d0plagg88/orsrc54352.jpg?dl=0",
       "url": "https://dl.dropboxusercontent.com/s/s1m0q2d0plagg88/orsrc54352.jpg?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#32103B",
+        "#335065",
+        "#4E7175",
+        "#D6E6B6",
+        "#B2CCA9"
+      ]
     },
     {
       "author": "People",
@@ -46,7 +81,14 @@
       "name": "Astronaut",
       "thumbUrl": "https://dl.dropboxusercontent.com/s/bu6q8y648s3ulwm/orsrc56572.jpg?dl=0",
       "url": "https://dl.dropboxusercontent.com/s/bu6q8y648s3ulwm/orsrc56572.jpg?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#F0EBEB",
+        "#292E2F",
+        "#D1D0D3",
+        "#394850",
+        "#536872"
+      ]
     }
   ]
 }
