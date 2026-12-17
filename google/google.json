@@ -6,7 +6,13 @@
       "name": "Pixel 6",
       "thumbUrl": "https://raw.githubusercontent.com/piyushkpv/Google/main/pixel%206%20(31)_resize_97.jpg",
       "url": "https://raw.githubusercontent.com/piyushkpv/Google/main/pixel%206%20(31).png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#D5CACD",
+        "#E69D72",
+        "#ADB8D0",
+        "#E6C499"
+      ]
     },
     {
       "author": "Google",
@@ -14,7 +20,14 @@
       "name": "Pixel 6",
       "thumbUrl": "https://raw.githubusercontent.com/piyushkpv/Google/main/pixel%206%20(30)_resize_60.jpg",
       "url": "https://raw.githubusercontent.com/piyushkpv/Google/main/pixel%206%20(30).png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#CFCBD1",
+        "#D5ACB4",
+        "#A8A7B0",
+        "#756D77",
+        "#4D4B55"
+      ]
     },
     {
       "author": "Google",
@@ -22,7 +35,14 @@
       "name": "Pixel 6",
       "thumbUrl": "https://raw.githubusercontent.com/piyushkpv/Google/main/pixel%206%20(29)_resize_46.jpg",
       "url": "https://raw.githubusercontent.com/piyushkpv/Google/main/pixel%206%20(29).png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#D2C9D5",
+        "#B194AF",
+        "#E694A6",
+        "#EC718C",
+        "#95728E"
+      ]
     },
     {
       "author": "Google",
@@ -30,7 +50,14 @@
       "name": "Pixel 6",
       "thumbUrl": "https://raw.githubusercontent.com/piyushkpv/Google/main/pixel%206%20(28)_resize_22.jpg",
       "url": "https://raw.githubusercontent.com/piyushkpv/Google/main/pixel%206%20(28).png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#D2CCD7",
+        "#CE92B3",
+        "#EFE8E5",
+        "#96A9CA",
+        "#6C6F91"
+      ]
     },
     {
       "author": "Google",
@@ -38,7 +65,12 @@
       "name": "Pixel 6",
       "thumbUrl": "https://raw.githubusercontent.com/piyushkpv/Google/main/pixel%206%20(27)_resize_13.jpg",
       "url": "https://raw.githubusercontent.com/piyushkpv/Google/main/pixel%206%20(27).png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#D88B59",
+        "#CCB1B0",
+        "#D19A89"
+      ]
     },
     {
       "author": "Google",
@@ -46,7 +78,14 @@
       "name": "Pixel 6 Pro",
       "thumbUrl": "https://raw.githubusercontent.com/piyushkpv/Google/main/pixel%206%20(26)_resize_77.jpg",
       "url": "https://raw.githubusercontent.com/piyushkpv/Google/main/pixel%206%20(26).png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#F8435A",
+        "#CEAEB3",
+        "#D4082E",
+        "#E78E94",
+        "#F06A79"
+      ]
     },
     {
       "author": "Google",
@@ -54,7 +93,14 @@
       "name": "Pixel 6",
       "thumbUrl": "https://raw.githubusercontent.com/piyushkpv/Google/main/pixel%206%20(25)_resize_67.jpg",
       "url": "https://raw.githubusercontent.com/piyushkpv/Google/main/pixel%206%20(25).png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#B3C28F",
+        "#5C7226",
+        "#93ADAD",
+        "#C3C5BC",
+        "#738D6F"
+      ]
     },
     {
       "author": "Google",
@@ -62,7 +108,14 @@
       "name": "Pixel 6",
       "thumbUrl": "https://raw.githubusercontent.com/piyushkpv/Google/main/pixel%206%20(24)_resize_73.jpg",
       "url": "https://raw.githubusercontent.com/piyushkpv/Google/main/pixel%206%20(24).jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#6D8F92",
+        "#8EB1B1",
+        "#B3C7CC",
+        "#526F75",
+        "#364C58"
+      ]
     },
     {
       "author": "Google",
@@ -70,7 +123,13 @@
       "name": "Pixel 6",
       "thumbUrl": "https://raw.githubusercontent.com/piyushkpv/Google/main/pixel%206%20(23)_resize_76.jpg",
       "url": "https://raw.githubusercontent.com/piyushkpv/Google/main/pixel%206%20(23).png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#D3D1D6",
+        "#FD716A",
+        "#E3C49A",
+        "#F4918E"
+      ]
     },
     {
       "author": "Google",
@@ -78,7 +137,13 @@
       "name": "Pixel 6",
       "thumbUrl": "https://raw.githubusercontent.com/piyushkpv/Google/main/pixel%206%20(22)_resize_29.jpg",
       "url": "https://raw.githubusercontent.com/piyushkpv/Google/main/pixel%206%20(22).png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#D0D2D2",
+        "#CED4A6",
+        "#73B4DC",
+        "#95ACBC"
+      ]
     },
     {
       "author": "Google",
@@ -86,7 +151,14 @@
       "name": "Pixel 6",
       "thumbUrl": "https://raw.githubusercontent.com/piyushkpv/Google/main/pixel%206%20(21)_resize_68.jpg",
       "url": "https://raw.githubusercontent.com/piyushkpv/Google/main/pixel%206%20(21).png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#E4C5A8",
+        "#74ABD5",
+        "#D1CED0",
+        "#020203",
+        "#ABBAD2"
+      ]
     },
     {
       "author": "Google",
@@ -94,7 +166,14 @@
       "name": "Pixel 6",
       "thumbUrl": "https://raw.githubusercontent.com/piyushkpv/Google/main/pixel%206%20(20)_resize_1.jpg",
       "url": "https://raw.githubusercontent.com/piyushkpv/Google/main/pixel%206%20(20).png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#E5C6A7",
+        "#FC6F68",
+        "#D6D1D1",
+        "#F3958D",
+        "#6F90B9"
+      ]
     },
     {
       "author": "Google",
@@ -102,7 +181,14 @@
       "name": "Pixel 6",
       "thumbUrl": "https://raw.githubusercontent.com/piyushkpv/Google/main/pixel%206%20(19)_resize_55.jpg",
       "url": "https://raw.githubusercontent.com/piyushkpv/Google/main/pixel%206%20(19).png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#CDCFD6",
+        "#E4C4A4",
+        "#06080C",
+        "#1C2430",
+        "#8F96A6"
+      ]
     },
     {
       "author": "Google",
@@ -110,7 +196,14 @@
       "name": "Pixel 6",
       "thumbUrl": "https://raw.githubusercontent.com/piyushkpv/Google/main/pixel%206%20(18)_resize_20.jpg",
       "url": "https://raw.githubusercontent.com/piyushkpv/Google/main/pixel%206%20(18).png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#030303",
+        "#D7D7D7",
+        "#868F9B",
+        "#2A2D32",
+        "#AEB2B8"
+      ]
     },
     {
       "author": "Google",
@@ -118,7 +211,14 @@
       "name": "Pixel 6",
       "thumbUrl": "https://raw.githubusercontent.com/piyushkpv/Google/main/pixel%206%20(17)_resize_11.jpg",
       "url": "https://raw.githubusercontent.com/piyushkpv/Google/main/pixel%206%20(17).jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#B18A71",
+        "#CBAB91",
+        "#DBC5AE",
+        "#9B6E59",
+        "#EEE4D7"
+      ]
     },
     {
       "author": "Google",
@@ -126,7 +226,14 @@
       "name": "Pixel 6",
       "thumbUrl": "https://raw.githubusercontent.com/piyushkpv/Google/main/pixel%206%20(16)_resize_10.jpg",
       "url": "https://raw.githubusercontent.com/piyushkpv/Google/main/pixel%206%20(16).jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#EAEEEA",
+        "#8E9372",
+        "#B0B38F",
+        "#6C7054",
+        "#CACCAA"
+      ]
     },
     {
       "author": "Google",
@@ -134,7 +241,14 @@
       "name": "Pixel 6",
       "thumbUrl": "https://raw.githubusercontent.com/piyushkpv/Google/main/pixel%206%20(15)_resize_99.jpg",
       "url": "https://raw.githubusercontent.com/piyushkpv/Google/main/pixel%206%20(15).jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#4C4745",
+        "#EAE6E2",
+        "#716D70",
+        "#8A878A",
+        "#AFB0B6"
+      ]
     },
     {
       "author": "Google",
@@ -142,7 +256,11 @@
       "name": "Pixel 6",
       "thumbUrl": "https://raw.githubusercontent.com/piyushkpv/Google/main/pixel%206%20(14)_resize_63.jpg",
       "url": "https://raw.githubusercontent.com/piyushkpv/Google/main/pixel%206%20(14).jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#CFAFAC",
+        "#E8D6C7"
+      ]
     },
     {
       "author": "Google",
@@ -150,7 +268,13 @@
       "name": "Pixel 6",
       "thumbUrl": "https://raw.githubusercontent.com/piyushkpv/Google/main/pixel%206%20(13)_resize_46.jpg",
       "url": "https://raw.githubusercontent.com/piyushkpv/Google/main/pixel%206%20(13).jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#8B8975",
+        "#53544E",
+        "#ADAC90",
+        "#9DA24F"
+      ]
     },
     {
       "author": "Google",
@@ -158,7 +282,14 @@
       "name": "Pixel 6",
       "thumbUrl": "https://raw.githubusercontent.com/piyushkpv/Google/main/pixel%206%20(12)_resize_24.jpg",
       "url": "https://raw.githubusercontent.com/piyushkpv/Google/main/pixel%206%20(12).jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#4E4D49",
+        "#979286",
+        "#72706A",
+        "#1E2229",
+        "#B6AFA2"
+      ]
     },
     {
       "author": "Google",
@@ -166,7 +297,11 @@
       "name": "Pixel 6",
       "thumbUrl": "https://raw.githubusercontent.com/piyushkpv/Google/main/pixel%206%20(11)_resize_43.jpg",
       "url": "https://raw.githubusercontent.com/piyushkpv/Google/main/pixel%206%20(11).jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#E7CAAB",
+        "#F3E6CE"
+      ]
     },
     {
       "author": "Google",
@@ -174,7 +309,14 @@
       "name": "Pixel 6",
       "thumbUrl": "https://raw.githubusercontent.com/piyushkpv/Google/main/pixel%206%20(10)_resize_20.jpg",
       "url": "https://raw.githubusercontent.com/piyushkpv/Google/main/pixel%206%20(10).jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#B4B2AD",
+        "#EDEDE8",
+        "#CCCBC9",
+        "#757168",
+        "#5A564E"
+      ]
     },
     {
       "author": "Google",
@@ -182,7 +324,14 @@
       "name": "Pixel 6",
       "thumbUrl": "https://raw.githubusercontent.com/piyushkpv/Google/main/pixel%206%20(9)_resize_49.jpg",
       "url": "https://raw.githubusercontent.com/piyushkpv/Google/main/pixel%206%20(9).jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#756F71",
+        "#585254",
+        "#EBEBE9",
+        "#958F91",
+        "#B3ADAE"
+      ]
     },
     {
       "author": "Google",
@@ -190,7 +339,13 @@
       "name": "Pixel 6",
       "thumbUrl": "https://raw.githubusercontent.com/piyushkpv/Google/main/pixel%206%20(8)_resize_23.jpg",
       "url": "https://raw.githubusercontent.com/piyushkpv/Google/main/pixel%206%20(8).jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#D5D6D0",
+        "#EEEFE9",
+        "#B6B7B1",
+        "#9C9D97"
+      ]
     },
     {
       "author": "Google",
@@ -198,7 +353,14 @@
       "name": "Pixel 6",
       "thumbUrl": "https://raw.githubusercontent.com/piyushkpv/Google/main/pixel%206%20(7)_resize_23.jpg",
       "url": "https://raw.githubusercontent.com/piyushkpv/Google/main/pixel%206%20(7).png",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#B3B3B3",
+        "#262626",
+        "#929292",
+        "#717171",
+        "#4F4F4F"
+      ]
     },
     {
       "author": "Google",
@@ -206,7 +368,13 @@
       "name": "Pixel 6",
       "thumbUrl": "https://raw.githubusercontent.com/piyushkpv/Google/main/pixel%206%20(6)_resize_84.jpg",
       "url": "https://raw.githubusercontent.com/piyushkpv/Google/main/pixel%206%20(6).jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#DACECD",
+        "#B7AAB0",
+        "#9A8A90",
+        "#796D72"
+      ]
     },
     {
       "author": "Google",
@@ -214,7 +382,14 @@
       "name": "Pixel 6",
       "thumbUrl": "https://raw.githubusercontent.com/piyushkpv/Google/main/pixel%206%20(5)_resize_69.jpg",
       "url": "https://raw.githubusercontent.com/piyushkpv/Google/main/pixel%206%20(5).jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#E8F0EE",
+        "#B3C6B7",
+        "#8FA899",
+        "#52736A",
+        "#2F5751"
+      ]
     },
     {
       "author": "Google",
@@ -222,7 +397,14 @@
       "name": "Pixel 6",
       "thumbUrl": "https://raw.githubusercontent.com/piyushkpv/Google/main/pixel%206%20(4)_resize_15.jpg",
       "url": "https://raw.githubusercontent.com/piyushkpv/Google/main/pixel%206%20(4).jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#242424",
+        "#B3B3B3",
+        "#707070",
+        "#909090",
+        "#4F4F4F"
+      ]
     },
     {
       "author": "Google",
@@ -230,7 +412,14 @@
       "name": "Pixel 6",
       "thumbUrl": "https://raw.githubusercontent.com/piyushkpv/Google/main/pixel%206%20(3)_resize_14.jpg",
       "url": "https://raw.githubusercontent.com/piyushkpv/Google/main/pixel%206%20(3).jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#C6B8B3",
+        "#E9E6E4",
+        "#313038",
+        "#4B4A51",
+        "#988989"
+      ]
     },
     {
       "author": "Google",
@@ -238,7 +427,14 @@
       "name": "Google Pixel 6",
       "thumbUrl": "https://raw.githubusercontent.com/piyushkpv/Google/main/pixel%206%20(2)_resize_22.jpg",
       "url": "https://raw.githubusercontent.com/piyushkpv/Google/main/pixel%206%20(2).jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#D6D8DB",
+        "#2B2D32",
+        "#ACB0B8",
+        "#535868",
+        "#717789"
+      ]
     },
     {
       "author": "Google",
@@ -246,7 +442,14 @@
       "name": "Google Pixel 6",
       "thumbUrl": "https://raw.githubusercontent.com/piyushkpv/Google/main/pixel%206%20(1)_resize_96.jpg",
       "url": "https://raw.githubusercontent.com/piyushkpv/Google/main/pixel%206%20(1).jpg",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#282828",
+        "#D2D2D2",
+        "#B1B1B1",
+        "#909090",
+        "#707070"
+      ]
     },
     {
       "author": "Google",
@@ -254,7 +457,14 @@
       "name": "Google Pixel 4A 5G",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Google/Dropbox/Google%20Pixel%204a%205G%20Default%20Wallpaper_resize_60.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Google/Dropbox/Google%20Pixel%204a%205G%20Default%20Wallpaper.png?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#020203",
+        "#028AF4",
+        "#FDB5A7",
+        "#FA372B",
+        "#2AB165"
+      ]
     },
     {
       "author": "Google",
@@ -262,7 +472,14 @@
       "name": "Google Pixel 4A",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Google/Dropbox/Google%20Pixel%204a41631010100_resize_50.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Google/Dropbox/Google%20Pixel%204a41631010100.png?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#0E0302",
+        "#2E282A",
+        "#EF322A",
+        "#EAB436",
+        "#D6B0A8"
+      ]
     },
     {
       "author": "Google",
@@ -270,7 +487,14 @@
       "name": "Google Pixel 4A",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Google/Dropbox/Google%20Pixel%204a41641010100_resize_63.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Google/Dropbox/Google%20Pixel%204a41641010100.png?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#EEC6BE",
+        "#333532",
+        "#FD342C",
+        "#4C8DF1",
+        "#66C164"
+      ]
     },
     {
       "author": "Google",
@@ -278,7 +502,14 @@
       "name": "Google Pixel 4A",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Google/Dropbox/Google%20Pixel%204a41621010100_resize_34.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Google/Dropbox/Google%20Pixel%204a41621010100.png?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#484441",
+        "#EE342C",
+        "#D3AEA7",
+        "#EAB538",
+        "#703430"
+      ]
     },
     {
       "author": "Google",
@@ -286,7 +517,14 @@
       "name": "Google Pixel 4A",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Google/Dropbox/Google%20Pixel%204a41611010100_resize_97.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Google/Dropbox/Google%20Pixel%204a41611010100.png?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#EEC6BD",
+        "#E58785",
+        "#8DB6F6",
+        "#93D492",
+        "#F3D892"
+      ]
     },
     {
       "author": "Google",
@@ -294,7 +532,14 @@
       "name": "Google Pixel 4A",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Google/Dropbox/Google%20Pixel%204a41601010100_resize_89.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Google/Dropbox/Google%20Pixel%204a41601010100.png?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#CBC6C9",
+        "#D28C89",
+        "#E6CF9C",
+        "#7BA6E9",
+        "#A7C79F"
+      ]
     },
     {
       "author": "Google",
@@ -302,7 +547,11 @@
       "name": "Google Pixel 4A",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Google/Dropbox/Google%20Pixel%204a41561010100_resize_42.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Google/Dropbox/Google%20Pixel%204a41561010100.png?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#262626",
+        "#444448"
+      ]
     },
     {
       "author": "Google",
@@ -310,7 +559,11 @@
       "name": "Google Pixel 4A",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Google/Dropbox/Google%20Pixel%204a41591010100_resize_23.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Google/Dropbox/Google%20Pixel%204a41591010100.png?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#252425",
+        "#474451"
+      ]
     },
     {
       "author": "Google",
@@ -318,7 +571,10 @@
       "name": "Google Pixel 4A",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Google/Dropbox/Google%20Pixel%204a41541010100_resize_0.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Google/Dropbox/Google%20Pixel%204a41541010100.png?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#DADADA"
+      ]
     },
     {
       "author": "Google",
@@ -326,7 +582,10 @@
       "name": "Google Pixel 4A",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Google/Dropbox/Google%20Pixel%204a41581010100_resize_56.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Google/Dropbox/Google%20Pixel%204a41581010100.png?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#DADADC"
+      ]
     },
     {
       "author": "Google",
@@ -334,7 +593,10 @@
       "name": "Google Pixel 4A",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Google/Dropbox/Google%20Pixel%204a41571010100.png?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Google/Dropbox/Google%20Pixel%204a41571010100.png?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#C4BFEC"
+      ]
     },
     {
       "author": "Google",
@@ -342,7 +604,10 @@
       "name": "Google Pixel 4A",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Google/Dropbox/Google%20Pixel%204a41571010100_resize_61.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Google/Dropbox/Google%20Pixel%204a41551010100.png?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#C5BFED"
+      ]
     },
     {
       "author": "Google",
@@ -350,7 +615,15 @@
       "name": "Google Pixel 4",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Google/Dropbox/Google%20Pixel%20434311010100_resize_13.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Google/Dropbox/Google%20Pixel%20434311010100.png?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#010101",
+        "#8FC9F6",
+        "#6F7070",
+        "#272828",
+        "#515151"
+      ],
+      "amoled": true
     },
     {
       "author": "Google",
@@ -358,7 +631,14 @@
       "name": "Google Pixel 4",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Google/Dropbox/Google%20Pixel%20434331010100_resize_80.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Google/Dropbox/Google%20Pixel%20434331010100.png?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#272729",
+        "#4F4E4C",
+        "#8888B2",
+        "#BAA398",
+        "#79492F"
+      ]
     },
     {
       "author": "Google",
@@ -366,7 +646,13 @@
       "name": "Google Pixel 4",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Google/Dropbox/Google%20Pixel%20434361010100_resize_32.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Google/Dropbox/Google%20Pixel%20434361010100.png?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#F98A6C",
+        "#F6AC8E",
+        "#F7D4B2",
+        "#C5CBA9"
+      ]
     },
     {
       "author": "Google",
@@ -374,7 +660,14 @@
       "name": "Google Pixel 4",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Google/Dropbox/Google%20Pixel%20434321010100_resize_70.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Google/Dropbox/Google%20Pixel%20434321010100.png?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#222222",
+        "#3ED885",
+        "#717171",
+        "#494949",
+        "#39B370"
+      ]
     },
     {
       "author": "Google",
@@ -382,7 +675,14 @@
       "name": "Google Pixel 4",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Google/Dropbox/Google%20Pixel%20434431010100_resize_19.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Google/Dropbox/Google%20Pixel%20434431010100.png?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#19191B",
+        "#276ED9",
+        "#1C2F4D",
+        "#C0C0C0",
+        "#235095"
+      ]
     },
     {
       "author": "Google",
@@ -390,7 +690,14 @@
       "name": "Google Pixel 4",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Google/Dropbox/Google%20Pixel%20434351010100_resize_74.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Google/Dropbox/Google%20Pixel%20434351010100.png?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#DBD7CE",
+        "#B9B3A5",
+        "#F2E4A7",
+        "#E8B6A9",
+        "#F8936D"
+      ]
     },
     {
       "author": "Google",
@@ -398,7 +705,14 @@
       "name": "Google Pixel 4",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Google/Dropbox/Google%20Pixel%20434341010100_resize_46.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Google/Dropbox/Google%20Pixel%20434341010100.png?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#242424",
+        "#4D4D49",
+        "#B9D0B9",
+        "#F1C4AF",
+        "#8E9488"
+      ]
     },
     {
       "author": "Google",
@@ -406,7 +720,15 @@
       "name": "Google Pixel 4",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Google/Dropbox/Google%20Pixel%20434441010100_resize_2.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Google/Dropbox/Google%20Pixel%20434441010100.png?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#000000",
+        "#BDBDBD",
+        "#6D6D6D",
+        "#2C2C2C",
+        "#8C8C8C"
+      ],
+      "amoled": true
     },
     {
       "author": "Google",
@@ -414,7 +736,14 @@
       "name": "Google Pixel 4",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Google/Dropbox/Google%20Pixel%20434371010100_resize_78.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Google/Dropbox/Google%20Pixel%20434371010100.png?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#2A315E",
+        "#0D0F1C",
+        "#7C413D",
+        "#5B71A2",
+        "#502F31"
+      ]
     },
     {
       "author": "Google",
@@ -422,7 +751,14 @@
       "name": "Google Pixel 4",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Google/Dropbox/Google%20Pixel%20434391010100_resize_78.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Google/Dropbox/Google%20Pixel%20434391010100.png?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#7D93B2",
+        "#174A67",
+        "#8B4545",
+        "#0D0F1C",
+        "#305693"
+      ]
     },
     {
       "author": "Google",
@@ -430,7 +766,15 @@
       "name": "Google Pixel 4",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Google/Dropbox/Google%20Pixel%20434461010100_resize_60.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Google/Dropbox/Google%20Pixel%20434461010100.png?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#070707",
+        "#2A2B2C",
+        "#4D4D4C",
+        "#6B6D6E",
+        "#8D8E8E"
+      ],
+      "amoled": true
     },
     {
       "author": "Google",
@@ -438,7 +782,14 @@
       "name": "Google Pixel 4",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Google/Dropbox/Google%20Pixel%20434381010100_resize_15.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Google/Dropbox/Google%20Pixel%20434381010100.png?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#CF6751",
+        "#8CB293",
+        "#FAE3C3",
+        "#3560A4",
+        "#E4957E"
+      ]
     },
     {
       "author": "Google",
@@ -446,7 +797,14 @@
       "name": "Google Pixel 4",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Google/Dropbox/Google%20Pixel%20434451010100_resize_41.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Google/Dropbox/Google%20Pixel%20434451010100.png?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#D7DBD8",
+        "#93A6B3",
+        "#717473",
+        "#585A5A",
+        "#C3BA99"
+      ]
     },
     {
       "author": "Google",
@@ -454,7 +812,14 @@
       "name": "Google Pixel 4",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Google/Dropbox/20200604_094037_resize_84.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Google/Dropbox/20200604_094037.jpg?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#060F11",
+        "#2F4F50",
+        "#506F6F",
+        "#70898A",
+        "#94A6A6"
+      ]
     },
     {
       "author": "Google",
@@ -462,7 +827,14 @@
       "name": "Google Pixel 3",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Google/Dropbox/20200604_084453_resize_78.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Google/Dropbox/20200604_084453.jpg?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#30304B",
+        "#50516D",
+        "#131A32",
+        "#534F37",
+        "#6F7284"
+      ]
     },
     {
       "author": "Google",
@@ -470,7 +842,14 @@
       "name": "Google Pixel 3",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Google/Dropbox/20200604_084530_resize_31.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Google/Dropbox/20200604_084530.jpg?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#05050E",
+        "#9383E5",
+        "#9272B5",
+        "#2D2950",
+        "#574D8B"
+      ]
     },
     {
       "author": "Google",
@@ -478,7 +857,14 @@
       "name": "Google Pixel 3",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Google/Dropbox/20200604_084537_resize_11.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Google/Dropbox/20200604_084537.jpg?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#0892B0",
+        "#036F90",
+        "#2FB0C9",
+        "#55B2B7",
+        "#004D72"
+      ]
     },
     {
       "author": "Google",
@@ -486,7 +872,14 @@
       "name": "Google Pixel 3",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Google/Dropbox/20200604_084554_resize_39.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Google/Dropbox/20200604_084554.jpg?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#F18F92",
+        "#6F4FCA",
+        "#EA6A70",
+        "#B272AD",
+        "#C45E8B"
+      ]
     },
     {
       "author": "Google",
@@ -494,7 +887,12 @@
       "name": "Google Pixel 3",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Google/Dropbox/20200604_084603_resize_31.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Google/Dropbox/20200604_084603.jpg?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#4B75EF",
+        "#A4BDFA",
+        "#6D94F8"
+      ]
     },
     {
       "author": "Google",
@@ -502,7 +900,13 @@
       "name": "Google Pixel 3",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Google/Dropbox/20200604_084655_resize_3.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Google/Dropbox/20200604_084655.jpg?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#D0CAD7",
+        "#8999F2",
+        "#596DDA",
+        "#ABB0E7"
+      ]
     },
     {
       "author": "Google",
@@ -510,7 +914,12 @@
       "name": "Google Pixel 3",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Google/Dropbox/20200604_084706_resize_97.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Google/Dropbox/20200604_084706.jpg?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#C5E1AD",
+        "#2EC98E",
+        "#94D8A3"
+      ]
     },
     {
       "author": "Google",
@@ -518,7 +927,12 @@
       "name": "Google Pixel 3",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Google/Dropbox/20200604_084712_resize_6.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Google/Dropbox/20200604_084712.jpg?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#FC918B",
+        "#FDB1A7",
+        "#FC5E65"
+      ]
     },
     {
       "author": "Google",
@@ -526,7 +940,14 @@
       "name": "Google Pixel 3XL",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Google/Dropbox/20200604_084521_resize_14.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Google/Dropbox/20200604_084521.jpg?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#EC8C8B",
+        "#4C6BD9",
+        "#CC87A7",
+        "#D27473",
+        "#8B7AC4"
+      ]
     },
     {
       "author": "Google",
@@ -534,7 +955,14 @@
       "name": "Google Pixel 3XL",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Google/Dropbox/20200604_084547_resize_90.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Google/Dropbox/20200604_084547.jpg?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#493531",
+        "#4E7372",
+        "#72544A",
+        "#2F5051",
+        "#116E73"
+      ]
     },
     {
       "author": "Google",
@@ -542,7 +970,14 @@
       "name": "Google Pixel 3XL",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Google/Dropbox/20200604_084724_resize_75.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Google/Dropbox/20200604_084724.jpg?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#0570CB",
+        "#4D4D8C",
+        "#4D8ED1",
+        "#6F5573",
+        "#5569B2"
+      ]
     },
     {
       "author": "Google",
@@ -550,7 +985,14 @@
       "name": "Google Pixel 2/2XL",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Google/Dropbox/20200604_074711_resize_69.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Google/Dropbox/20200604_074711.jpg?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#14536C",
+        "#8F6E4F",
+        "#B38B6A",
+        "#2E3749",
+        "#4E756C"
+      ]
     },
     {
       "author": "Google",
@@ -558,7 +1000,14 @@
       "name": "Google Pixel 2/2XL",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Google/Dropbox/20200604_074720_resize_54.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Google/Dropbox/20200604_074720.jpg?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#102835",
+        "#0D4E6F",
+        "#0C6791",
+        "#324650",
+        "#A9CCE7"
+      ]
     },
     {
       "author": "Google",
@@ -566,7 +1015,14 @@
       "name": "Google Pixel 2/2XL",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Google/Dropbox/20200604_074731_resize_35.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Google/Dropbox/20200604_074731.jpg?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#27372E",
+        "#0A1714",
+        "#AFB2B0",
+        "#8E9491",
+        "#CECECF"
+      ]
     },
     {
       "author": "Google",
@@ -574,7 +1030,15 @@
       "name": "Google Pixel 2/2XL",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Google/Dropbox/20200604_074739_resize_57.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Google/Dropbox/20200604_074739.jpg?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#020203",
+        "#2D2C2F",
+        "#344B6B",
+        "#6A798D",
+        "#8B99A9"
+      ],
+      "amoled": true
     },
     {
       "author": "Google",
@@ -582,7 +1046,10 @@
       "name": "Google Pixel 2/2XL",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Google/Dropbox/20200604_074747_resize_63.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Google/Dropbox/20200604_074747.jpg?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#141414"
+      ]
     },
     {
       "author": "Google",
@@ -590,7 +1057,14 @@
       "name": "Google Pixel 2/2XL",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Google/Dropbox/20200604_074755_resize_17.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Google/Dropbox/20200604_074755.jpg?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#B2694E",
+        "#944B38",
+        "#2F1119",
+        "#53252A",
+        "#C4846F"
+      ]
     },
     {
       "author": "Google",
@@ -598,7 +1072,14 @@
       "name": "Google Pixel 2/2XL",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Google/Dropbox/20200604_074802_resize_91.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Google/Dropbox/20200604_074802.jpg?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#020203",
+        "#324D6C",
+        "#526C8A",
+        "#151B28",
+        "#748495"
+      ]
     },
     {
       "author": "Google",
@@ -606,7 +1087,12 @@
       "name": "Google Pixel 2/2XL",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Google/Dropbox/20200604_074815_resize_20.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Google/Dropbox/20200604_074815.jpg?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#100507",
+        "#512834",
+        "#8E5565"
+      ]
     },
     {
       "author": "Google",
@@ -614,7 +1100,14 @@
       "name": "Google Pixel xL",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Google/Dropbox/Google%20Pixel%20xl7511010100_resize_55.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Google/Dropbox/Google%20Pixel%20xl7511010100.png?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#08344F",
+        "#141715",
+        "#514F29",
+        "#70774C",
+        "#4F726E"
+      ]
     },
     {
       "author": "Google",
@@ -622,7 +1115,14 @@
       "name": "Google Pixel xL",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Google/Dropbox/Google%20Pixel%20xl7411010100_resize_80.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Google/Dropbox/Google%20Pixel%20xl7411010100.png?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#100504",
+        "#4E160B",
+        "#8D2910",
+        "#EDB046",
+        "#D24A19"
+      ]
     },
     {
       "author": "Google",
@@ -630,7 +1130,13 @@
       "name": "Google Pixel xL",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Google/Dropbox/Google%20Pixel%20xl7441010100_resize_54.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Google/Dropbox/Google%20Pixel%20xl7441010100.png?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#496A5B",
+        "#6A926F",
+        "#273738",
+        "#91B882"
+      ]
     },
     {
       "author": "Google",
@@ -638,7 +1144,14 @@
       "name": "Google Pixel xL",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Google/Dropbox/Google%20Pixel%20xl7401010100_resize_11.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Google/Dropbox/Google%20Pixel%20xl7401010100.png?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#B62618",
+        "#CA4D2D",
+        "#E5AC2E",
+        "#B0716C",
+        "#706B6D"
+      ]
     },
     {
       "author": "Google",
@@ -646,7 +1159,14 @@
       "name": "Google Pixel xL",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Google/Dropbox/Google%20Pixel%20xl7461010100_resize_66.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Google/Dropbox/Google%20Pixel%20xl7461010100.png?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#898E97",
+        "#A8AFB6",
+        "#696F77",
+        "#0E0F14",
+        "#C8CCD3"
+      ]
     },
     {
       "author": "Google",
@@ -654,7 +1174,14 @@
       "name": "Google Pixel xL",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Google/Dropbox/Google%20Pixel%20xl7391010100_resize_58.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Google/Dropbox/Google%20Pixel%20xl7391010100.png?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#2F2F2F",
+        "#4F4F4F",
+        "#161616",
+        "#6E6E6E",
+        "#8E8E8E"
+      ]
     },
     {
       "author": "Google",
@@ -662,7 +1189,14 @@
       "name": "Google Pixel xL",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Google/Dropbox/Google%20Pixel%20xl7381010100_resize_43.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Google/Dropbox/Google%20Pixel%20xl7381010100.png?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#0E2833",
+        "#0F0B06",
+        "#CEB38F",
+        "#0B4756",
+        "#D5C8B5"
+      ]
     },
     {
       "author": "Google",
@@ -670,7 +1204,14 @@
       "name": "Google Pixel xL",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Google/Dropbox/Google%20Pixel%20xl7521010100_resize_63.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Google/Dropbox/Google%20Pixel%20xl7521010100.png?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#6A6F54",
+        "#495339",
+        "#898A71",
+        "#1A321D",
+        "#ABA997"
+      ]
     },
     {
       "author": "Google",
@@ -678,7 +1219,14 @@
       "name": "Google Pixel xL",
       "thumbUrl": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Google/Dropbox/Google%20Pixel%20xl7501010100_resize_14.jpg?dl=0",
       "url": "https://raw.githubusercontent.com/AKB0N/BuffyData/main/Stocks/Google/Dropbox/Google%20Pixel%20xl7501010100.png?dl=0",
-      "viewCount": 0
+      "viewCount": 0,
+      "colors": [
+        "#4F6C51",
+        "#CB6D6B",
+        "#8B958A",
+        "#EFE8ED",
+        "#364F33"
+      ]
     }
   ]
 }
